@@ -437,3 +437,6 @@
 | 2026-11-28 | **1** | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | +1372 | 26.8k | `1.00` |
 | 2026-11-28 | **2** | [app-store-compliance](https://github.com/mjmirza/app-store-compliance) | +907 | 8.3k | `0.94` |
 | 2026-11-28 | **3** | [superpowers](https://github.com/obra/superpowers) | +809 | 328.7k | `1.00` |
+| 2026-11-29 | **1** | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | +1219 | 28.0k | `1.00` |
+| 2026-11-29 | **2** | [superpowers](https://github.com/obra/superpowers) | +825 | 329.5k | `1.00` |
+| 2026-11-29 | **3** | [app-store-compliance](https://github.com/mjmirza/app-store-compliance) | +717 | 9.0k | `0.93` |
