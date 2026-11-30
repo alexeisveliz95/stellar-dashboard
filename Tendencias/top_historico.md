@@ -440,3 +440,6 @@
 | 2026-11-29 | **1** | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | +1219 | 28.0k | `1.00` |
 | 2026-11-29 | **2** | [superpowers](https://github.com/obra/superpowers) | +825 | 329.5k | `1.00` |
 | 2026-11-29 | **3** | [app-store-compliance](https://github.com/mjmirza/app-store-compliance) | +717 | 9.0k | `0.93` |
+| 2026-11-30 | **1** | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | +1514 | 29.7k | `1.00` |
+| 2026-11-30 | **2** | [superpowers](https://github.com/obra/superpowers) | +910 | 330.5k | `1.00` |
+| 2026-11-30 | **3** | [Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | +815 | 21.8k | `1.00` |
