@@ -443,3 +443,6 @@
 | 2026-11-30 | **1** | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | +1514 | 29.7k | `1.00` |
 | 2026-11-30 | **2** | [superpowers](https://github.com/obra/superpowers) | +910 | 330.5k | `1.00` |
 | 2026-11-30 | **3** | [Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | +815 | 21.8k | `1.00` |
+| 2026-12-01 | **1** | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | +1590 | 31.7k | `1.00` |
+| 2026-12-01 | **2** | [superpowers](https://github.com/obra/superpowers) | +1020 | 330.5k | `1.00` |
+| 2026-12-01 | **3** | [diagram-design](https://github.com/cathrynlavery/diagram-design) | +893 | 77.1k | `1.00` |
