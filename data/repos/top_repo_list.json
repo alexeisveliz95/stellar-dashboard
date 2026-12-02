@@ -4,8 +4,8 @@
     "name": "elementalsouls/Claude-BugHunter",
     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
     "url": "https://github.com/elementalsouls/Claude-BugHunter",
-    "stars": 29703,
-    "growth": 1514,
+    "stars": 31678,
+    "growth": 1590,
     "score": 1.0,
     "categories": [
       "Cybersecurity & Hacking"
@@ -40,8 +40,8 @@
     "name": "obra/superpowers",
     "description": "An agentic skills framework & software development methodology that works.",
     "url": "https://github.com/obra/superpowers",
-    "stars": 330502,
-    "growth": 910,
+    "stars": 330541,
+    "growth": 1020,
     "score": 1.0,
     "categories": [
       "Python & Backend"
@@ -68,8 +68,8 @@
     "name": "HKUDS/CLI-Anything",
     "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
     "url": "https://github.com/HKUDS/CLI-Anything",
-    "stars": 68650,
-    "growth": 724,
+    "stars": 69404,
+    "growth": 617,
     "score": 1.0,
     "categories": [
       "Mobile Development"
@@ -86,8 +86,8 @@
     "name": "jingyaogong/minimind",
     "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
     "url": "https://github.com/jingyaogong/minimind",
-    "stars": 73535,
-    "growth": 683,
+    "stars": 74265,
+    "growth": 696,
     "score": 1.0,
     "categories": [
       "AI & Data Science"
@@ -106,18 +106,18 @@
   {
     "id": "github_trending_firecrawl_firecrawl",
     "name": "firecrawl/firecrawl",
-    "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "url": "https://github.com/firecrawl/firecrawl",
-    "stars": 213510,
-    "growth": 796,
+    "stars": 214484,
+    "growth": 814,
     "score": 1.0,
     "categories": [
-      "Python & Backend"
+      "Web Development"
     ],
     "source": "github_trending",
     "language": "TypeScript",
     "tags": [
-      "nlp:python-backend"
+      "nlp:web-development"
     ],
     "raw_topics": [
       "ai",
@@ -145,10 +145,10 @@
   {
     "id": "github_trending_cathrynlavery_diagram-design",
     "name": "cathrynlavery/diagram-design",
-    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
     "url": "https://github.com/cathrynlavery/diagram-design",
-    "stars": 76004,
-    "growth": 685,
+    "stars": 77134,
+    "growth": 893,
     "score": 1.0,
     "categories": [
       "Web Development"
@@ -175,8 +175,8 @@
     "name": "mvanhorn/last30days-skill",
     "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
     "url": "https://github.com/mvanhorn/last30days-skill",
-    "stars": 78001,
-    "growth": 768,
+    "stars": 78908,
+    "growth": 754,
     "score": 1.0,
     "categories": [
       "Web Development"
@@ -215,8 +215,8 @@
     "name": "google-labs-code/stitch-skills",
     "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
     "url": "https://github.com/google-labs-code/stitch-skills",
-    "stars": 14747,
-    "growth": 571,
+    "stars": 15258,
+    "growth": 468,
     "score": 1.0,
     "categories": [
       "Automation & DevOps"
@@ -233,8 +233,8 @@
     "name": "toeverything/AFFiNE",
     "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
     "url": "https://github.com/toeverything/AFFiNE",
-    "stars": 80701,
-    "growth": 535,
+    "stars": 81278,
+    "growth": 489,
     "score": 1.0,
     "categories": [
       "Otros"
@@ -268,8 +268,8 @@
     "name": "XiaoYouChR/Ghost-Downloader-3",
     "description": "The only downloader you need. 下载器的集大成者。",
     "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-    "stars": 21775,
-    "growth": 815,
+    "stars": 22682,
+    "growth": 826,
     "score": 1.0,
     "categories": [
       "Otros"
@@ -304,8 +304,8 @@
     "name": "zhouxiaoka/autoclip",
     "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
     "url": "https://github.com/zhouxiaoka/autoclip",
-    "stars": 19274,
-    "growth": 737,
+    "stars": 20168,
+    "growth": 796,
     "score": 1.0,
     "categories": [
       "AI & Data Science"
@@ -344,9 +344,9 @@
     "name": "Tracer-Cloud/opensre",
     "description": "The open-source agent for CI/CD reliability.",
     "url": "https://github.com/Tracer-Cloud/opensre",
-    "stars": 16924,
-    "growth": 319,
-    "score": 0.9659,
+    "stars": 17311,
+    "growth": 316,
+    "score": 0.9644,
     "categories": [
       "Automation & DevOps"
     ],
@@ -379,9 +379,9 @@
     "name": "mjmirza/app-store-compliance",
     "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
     "url": "https://github.com/mjmirza/app-store-compliance",
-    "stars": 9599,
-    "growth": 539,
-    "score": 0.933,
+    "stars": 10178,
+    "growth": 569,
+    "score": 0.9329,
     "categories": [
       "Mobile Development"
     ],
@@ -419,7 +419,7 @@
     "name": "nginx/nginx",
     "description": "The official NGINX Open Source repository.",
     "url": "https://github.com/nginx/nginx",
-    "stars": 33971,
+    "stars": 34141,
     "growth": 145,
     "score": 0.8516,
     "categories": [
@@ -451,9 +451,9 @@
     "name": "openvinotoolkit/openvino",
     "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
     "url": "https://github.com/openvinotoolkit/openvino",
-    "stars": 13257,
-    "growth": 144,
-    "score": 0.8403,
+    "stars": 13467,
+    "growth": 165,
+    "score": 0.8509,
     "categories": [
       "AI & Data Science"
     ],
@@ -490,9 +490,9 @@
     "name": "cursor/plugins",
     "description": "Cursor plugin specification and official plugins",
     "url": "https://github.com/cursor/plugins",
-    "stars": 20552,
-    "growth": 249,
-    "score": 0.8179,
+    "stars": 20843,
+    "growth": 231,
+    "score": 0.8088,
     "categories": [
       "Otros"
     ],
