@@ -446,3 +446,6 @@
 | 2026-12-01 | **1** | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | +1590 | 31.7k | `1.00` |
 | 2026-12-01 | **2** | [superpowers](https://github.com/obra/superpowers) | +1020 | 330.5k | `1.00` |
 | 2026-12-01 | **3** | [diagram-design](https://github.com/cathrynlavery/diagram-design) | +893 | 77.1k | `1.00` |
+| 2026-12-03 | **1** | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | +1595 | 33.4k | `1.00` |
+| 2026-12-03 | **2** | [superpowers](https://github.com/obra/superpowers) | +973 | 331.6k | `1.00` |
+| 2026-12-03 | **3** | [firecrawl](https://github.com/firecrawl/firecrawl) | +839 | 215.6k | `1.00` |

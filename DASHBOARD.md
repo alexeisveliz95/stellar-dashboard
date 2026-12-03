@@ -1,8 +1,8 @@
 # 🚀 Stellar Content Engine — Dashboard
 
 > [!tip] **Estado del Sistema**
-> 🕒 Última actualización: `2026-12-02 01:51`
-> 📦 **49** proyectos curados en **9** categorías
+> 🕒 Última actualización: `2026-12-03 04:26`
+> 📦 **22** proyectos curados en **9** categorías
 
 ---
 
@@ -12,16 +12,16 @@
 
 | # | Repositorio | ⭐ Stars | 📈 Growth | 🌐 Lang |
 | :---: | :--- | ---: | ---: | :--- |
-| 1 | [**Claude-BugHunter**](https://github.com/elementalsouls/Claude-BugHunter) | 31.7k | +1.6k | Python |
-| 2 | [**superpowers**](https://github.com/obra/superpowers) | 330.5k | +1.0k | Shell |
-| 3 | [**diagram-design**](https://github.com/cathrynlavery/diagram-design) | 77.1k | +893 | HTML |
-| 4 | [**Ghost-Downloader-3**](https://github.com/XiaoYouChR/Ghost-Downloader-3) | 22.7k | +826 | Python |
-| 5 | [**firecrawl**](https://github.com/firecrawl/firecrawl) | 214.5k | +814 | TypeScript |
-| 6 | [**autoclip**](https://github.com/zhouxiaoka/autoclip) | 20.2k | +796 | Python |
-| 7 | [**last30days-skill**](https://github.com/mvanhorn/last30days-skill) | 78.9k | +754 | Python |
-| 8 | [**minimind**](https://github.com/jingyaogong/minimind) | 74.3k | +696 | Python |
-| 9 | [**CLI-Anything**](https://github.com/HKUDS/CLI-Anything) | 69.4k | +617 | Python |
-| 10 | [**app-store-compliance**](https://github.com/mjmirza/app-store-compliance) | 10.2k | +569 | Shell |
+| 1 | [**Claude-BugHunter**](https://github.com/elementalsouls/Claude-BugHunter) | 33.4k | +1.6k | Python |
+| 2 | [**superpowers**](https://github.com/obra/superpowers) | 331.6k | +973 | Shell |
+| 3 | [**firecrawl**](https://github.com/firecrawl/firecrawl) | 215.6k | +839 | TypeScript |
+| 4 | [**diagram-design**](https://github.com/cathrynlavery/diagram-design) | 78.0k | +809 | HTML |
+| 5 | [**autoclip**](https://github.com/zhouxiaoka/autoclip) | 21.1k | +790 | Python |
+| 6 | [**Ghost-Downloader-3**](https://github.com/XiaoYouChR/Ghost-Downloader-3) | 23.7k | +771 | Python |
+| 7 | [**last30days-skill**](https://github.com/mvanhorn/last30days-skill) | 79.7k | +693 | Python |
+| 8 | [**CLI-Anything**](https://github.com/HKUDS/CLI-Anything) | 70.1k | +577 | Python |
+| 9 | [**minimind**](https://github.com/jingyaogong/minimind) | 74.9k | +557 | Python |
+| 10 | [**AFFiNE**](https://github.com/toeverything/AFFiNE) | 81.8k | +463 | TypeScript |
 
 ---
 
@@ -31,16 +31,16 @@
 
 | # | Repositorio | Score | ⭐ Stars | 🏷️ Category |
 | :---: | :--- | ---: | ---: | :--- |
-| 🥇 | [**Claude-BugHunter**](https://github.com/elementalsouls/Claude-BugHunter) | **1.00** | 31.7k | Cybersecurity & Hacking |
-| 🥈 | [**superpowers**](https://github.com/obra/superpowers) | **1.00** | 330.5k | Python & Backend |
-| 🥉 | [**CLI-Anything**](https://github.com/HKUDS/CLI-Anything) | **1.00** | 69.4k | Mobile Development |
-| 4 | [**minimind**](https://github.com/jingyaogong/minimind) | **1.00** | 74.3k | AI & Data Science |
-| 5 | [**firecrawl**](https://github.com/firecrawl/firecrawl) | **1.00** | 214.5k | Web Development |
-| 6 | [**diagram-design**](https://github.com/cathrynlavery/diagram-design) | **1.00** | 77.1k | Web Development |
-| 7 | [**last30days-skill**](https://github.com/mvanhorn/last30days-skill) | **1.00** | 78.9k | Web Development |
-| 8 | [**stitch-skills**](https://github.com/google-labs-code/stitch-skills) | **1.00** | 15.3k | Automation & DevOps |
-| 9 | [**AFFiNE**](https://github.com/toeverything/AFFiNE) | **1.00** | 81.3k | Otros |
-| 10 | [**Ghost-Downloader-3**](https://github.com/XiaoYouChR/Ghost-Downloader-3) | **1.00** | 22.7k | Otros |
+| 🥇 | [**Claude-BugHunter**](https://github.com/elementalsouls/Claude-BugHunter) | **1.00** | 33.4k | Cybersecurity & Hacking |
+| 🥈 | [**superpowers**](https://github.com/obra/superpowers) | **1.00** | 331.6k | Python & Backend |
+| 🥉 | [**CLI-Anything**](https://github.com/HKUDS/CLI-Anything) | **1.00** | 70.1k | Mobile Development |
+| 4 | [**minimind**](https://github.com/jingyaogong/minimind) | **1.00** | 74.9k | AI & Data Science |
+| 5 | [**firecrawl**](https://github.com/firecrawl/firecrawl) | **1.00** | 215.6k | Web Development |
+| 6 | [**diagram-design**](https://github.com/cathrynlavery/diagram-design) | **1.00** | 78.0k | Web Development |
+| 7 | [**last30days-skill**](https://github.com/mvanhorn/last30days-skill) | **1.00** | 79.7k | AI & Data Science |
+| 8 | [**stitch-skills**](https://github.com/google-labs-code/stitch-skills) | **1.00** | 15.8k | Automation & DevOps |
+| 9 | [**AFFiNE**](https://github.com/toeverything/AFFiNE) | **1.00** | 81.8k | Otros |
+| 10 | [**Ghost-Downloader-3**](https://github.com/XiaoYouChR/Ghost-Downloader-3) | **1.00** | 23.7k | Otros |
 
 ---
 
@@ -87,14 +87,14 @@
 
 | Categoría | Proyectos | Mejor Score |
 | :--- | ---: | ---: |
-| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 21 | **0.78** |
-| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 4 | **0.73** |
-| [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 5 | **0.75** |
-| [**Mobile Development**](Categorias/Mobile_Development.md) | 5 | **0.50** |
-| [**Otros**](Categorias/Otros.md) | 6 | **0.83** |
+| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 4 | **1.00** |
+| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 2 | **1.00** |
+| [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 1 | **1.00** |
+| [**Mobile Development**](Categorias/Mobile_Development.md) | 2 | **1.00** |
+| [**Otros**](Categorias/Otros.md) | 4 | **1.00** |
 | [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **0.34** |
-| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.40** |
-| [**Web Development**](Categorias/Web_Development.md) | 1 | **0.80** |
+| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **1.00** |
+| [**Web Development**](Categorias/Web_Development.md) | 2 | **1.00** |
 | [**Web3 & Blockchain**](Categorias/Web3_&_Blockchain.md) | 4 | **0.50** |
 
 ---
