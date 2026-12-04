@@ -1,8 +1,8 @@
 # 📂 Web Development
 
 > [!info] Resumen de Categoría
-> **1 proyectos** · ⭐ Mejor score: **0.80** · Estrellas totales: **91.8k**
-> Actualizado: `2026-05-18 08:39`
+> **2 proyectos** · ⭐ Mejor score: **1.00** · Estrellas totales: **295.2k**
+> Actualizado: `2026-12-04 05:42`
 
 ---
 
@@ -10,6 +10,7 @@
 
 | Proyecto | Score | Stars | Momentum | Descripción |
 | :--- | ---: | ---: | ---: | :--- |
-| [**bun**](https://github.com/oven-sh/bun) | **0.80** | 91.8k | `██████████` | Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one |
+| [**firecrawl**](https://github.com/firecrawl/firecrawl) | **1.00** | 216.4k | `█████░░░░░` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents… |
+| [**diagram-design**](https://github.com/cathrynlavery/diagram-design) | **1.00** | 78.7k | `██████████` | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder,… |
 
 ---
