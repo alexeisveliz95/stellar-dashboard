@@ -1,311 +1,51 @@
 [
   {
-    "id": "github_trending_elementalsouls_Claude-BugHunter",
-    "name": "elementalsouls/Claude-BugHunter",
-    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-    "url": "https://github.com/elementalsouls/Claude-BugHunter",
-    "stars": 34687,
-    "growth": 1422,
-    "score": 1.0,
-    "categories": [
-      "Cybersecurity & Hacking"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "vulnerability"
-    ],
-    "raw_topics": [
-      "ai-security",
-      "anthropic",
-      "application-security",
-      "bug-bounty",
-      "bugbounty",
-      "bugcrowd",
-      "claude",
-      "claude-code",
-      "claude-skills",
-      "ethical-hacking",
-      "hackerone",
-      "offensive-security",
-      "pentesting",
-      "red-team",
-      "security-tools",
-      "web-security"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_obra_superpowers",
-    "name": "obra/superpowers",
-    "description": "An agentic skills framework & software development methodology that works.",
-    "url": "https://github.com/obra/superpowers",
-    "stars": 332393,
-    "growth": 904,
-    "score": 1.0,
-    "categories": [
-      "Python & Backend"
-    ],
-    "source": "github_trending",
-    "language": "Shell",
-    "tags": [
-      "nlp:python-backend"
-    ],
-    "raw_topics": [
-      "ai",
-      "brainstorming",
-      "coding",
-      "obra",
-      "sdlc",
-      "skills",
-      "subagent-driven-development",
-      "superpowers"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_HKUDS_CLI-Anything",
-    "name": "HKUDS/CLI-Anything",
-    "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
-    "url": "https://github.com/HKUDS/CLI-Anything",
-    "stars": 70680,
-    "growth": 585,
-    "score": 1.0,
-    "categories": [
-      "Mobile Development"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "nlp:mobile-development"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_jingyaogong_minimind",
-    "name": "jingyaogong/minimind",
-    "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-    "url": "https://github.com/jingyaogong/minimind",
-    "stars": 75400,
+    "id": "github_trending_Infisical_infisical",
+    "name": "Infisical/infisical",
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "url": "https://github.com/Infisical/infisical",
+    "stars": 31660,
     "growth": 513,
     "score": 1.0,
     "categories": [
       "AI & Data Science"
     ],
     "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "llm"
-    ],
-    "raw_topics": [
-      "artificial-intelligence",
-      "large-language-model"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_firecrawl_firecrawl",
-    "name": "firecrawl/firecrawl",
-    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-    "url": "https://github.com/firecrawl/firecrawl",
-    "stars": 216444,
-    "growth": 966,
-    "score": 1.0,
-    "categories": [
-      "Web Development"
-    ],
-    "source": "github_trending",
     "language": "TypeScript",
-    "tags": [
-      "nlp:web-development"
-    ],
-    "raw_topics": [
-      "ai",
-      "ai-agents",
-      "ai-crawler",
-      "ai-scraping",
-      "ai-search",
-      "crawler",
-      "data-extraction",
-      "html-to-markdown",
-      "llm",
-      "markdown",
-      "scraper",
-      "scraping",
-      "web-crawler",
-      "web-data",
-      "web-data-extraction",
-      "web-scraper",
-      "web-scraping",
-      "web-search",
-      "webscraping"
-    ],
-    "raw_license": "AGPL-3.0"
-  },
-  {
-    "id": "github_trending_cathrynlavery_diagram-design",
-    "name": "cathrynlavery/diagram-design",
-    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-    "url": "https://github.com/cathrynlavery/diagram-design",
-    "stars": 78715,
-    "growth": 759,
-    "score": 1.0,
-    "categories": [
-      "Web Development"
-    ],
-    "source": "github_trending",
-    "language": "HTML",
-    "tags": [
-      "nlp:web-development"
-    ],
-    "raw_topics": [
-      "agent-skills",
-      "claude-code",
-      "codex",
-      "data-visualization",
-      "diagrams",
-      "drawio",
-      "mermaid",
-      "svg"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_mvanhorn_last30days-skill",
-    "name": "mvanhorn/last30days-skill",
-    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-    "url": "https://github.com/mvanhorn/last30days-skill",
-    "stars": 80361,
-    "growth": 689,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Python",
     "tags": [
       "ai"
     ],
     "raw_topics": [
-      "agent-skills",
-      "artificial-intelligence",
-      "automation",
-      "bot",
-      "command-line",
-      "data-science",
-      "dsh",
-      "dsh-plugin",
-      "golang",
-      "instagram",
-      "llms",
-      "nlp",
-      "osint",
-      "polymarket",
-      "python3",
-      "reddit",
-      "terminal",
-      "tiktok",
-      "twitter",
-      "youtube"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_google-labs-code_stitch-skills",
-    "name": "google-labs-code/stitch-skills",
-    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-    "url": "https://github.com/google-labs-code/stitch-skills",
-    "stars": 16235,
-    "growth": 490,
-    "score": 1.0,
-    "categories": [
-      "Automation & DevOps"
-    ],
-    "source": "github_trending",
-    "language": "TypeScript",
-    "tags": [
-      "cli"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_toeverything_AFFiNE",
-    "name": "toeverything/AFFiNE",
-    "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-    "url": "https://github.com/toeverything/AFFiNE",
-    "stars": 82231,
-    "growth": 446,
-    "score": 1.0,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "TypeScript",
-    "raw_topics": [
-      "app",
-      "crdt",
-      "editor",
-      "electron",
-      "knowledge-base",
-      "markdown",
-      "miro",
-      "notes",
-      "notion",
-      "notion-alternative",
-      "rust",
-      "rust-lang",
-      "rust-language",
-      "table",
-      "tableview",
-      "whiteboard",
-      "wiki",
-      "workspace"
+      "acme",
+      "agents",
+      "ai-agents",
+      "certificate-management",
+      "devsecops",
+      "environment-variables",
+      "kubernetes",
+      "open-source",
+      "pam",
+      "pki",
+      "postgres",
+      "private-ca",
+      "privileged-access-management",
+      "secret-management",
+      "secret-manager",
+      "secrets",
+      "secrets-management",
+      "security",
+      "security-tools",
+      "vault"
     ],
     "raw_license": "NOASSERTION"
   },
   {
-    "id": "github_trending_XiaoYouChR_Ghost-Downloader-3",
-    "name": "XiaoYouChR/Ghost-Downloader-3",
-    "description": "The only downloader you need. 下载器的集大成者。",
-    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-    "stars": 24419,
-    "growth": 833,
-    "score": 1.0,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "raw_topics": [
-      "async",
-      "asyncio",
-      "bittorent",
-      "bt",
-      "cross-platform",
-      "download-manager",
-      "downloader",
-      "fluent-design",
-      "ftp",
-      "http3",
-      "magnet",
-      "pyqt",
-      "pyside6",
-      "python",
-      "qt",
-      "quic",
-      "react",
-      "software",
-      "streaming"
-    ],
-    "raw_license": "GPL-3.0"
-  },
-  {
-    "id": "github_trending_zhouxiaoka_autoclip",
-    "name": "zhouxiaoka/autoclip",
-    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-    "url": "https://github.com/zhouxiaoka/autoclip",
-    "stars": 21737,
-    "growth": 694,
+    "id": "github_trending_unslothai_unsloth",
+    "name": "unslothai/unsloth",
+    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "url": "https://github.com/unslothai/unsloth",
+    "stars": 80996,
+    "growth": 175,
     "score": 1.0,
     "categories": [
       "AI & Data Science"
@@ -313,154 +53,214 @@
     "source": "github_trending",
     "language": "Python",
     "tags": [
-      "ai"
+      "nlp:ai-data-science"
     ],
     "raw_topics": [
-      "ai-agent",
-      "ai-video-editor",
-      "claude-code",
-      "content-repurposing",
-      "desktop-app",
-      "douyin",
-      "instagram-reels",
-      "local-first",
-      "mcp",
-      "mcp-server",
-      "open-source",
-      "opusclip-alternative",
-      "podcast",
-      "subtitles",
-      "tiktok",
-      "video-clipping",
-      "video-editing-software",
-      "whisper",
-      "xiaohongshu",
-      "youtube-shorts"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_Tracer-Cloud_opensre",
-    "name": "Tracer-Cloud/opensre",
-    "description": "The open-source agent for CI/CD reliability.",
-    "url": "https://github.com/Tracer-Cloud/opensre",
-    "stars": 18090,
-    "growth": 365,
-    "score": 0.989,
-    "categories": [
-      "Automation & DevOps"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "nlp:automation-devops"
-    ],
-    "raw_topics": [
-      "alerting",
-      "ci-cd",
-      "cli",
-      "datadog",
-      "devops",
-      "gitlab-ci",
-      "grafana",
-      "incident-management",
+      "agent",
+      "ai",
+      "chatgpt",
+      "deepseek",
+      "fine-tuning",
+      "gemma",
+      "image-generation",
+      "llama",
       "llm",
-      "observability",
-      "ollama",
-      "remediation",
-      "root-cause-analysis",
-      "site-reliability-engineering",
-      "slack"
+      "llms",
+      "openai",
+      "python",
+      "qwen",
+      "reinforcement-learning",
+      "self-hosted",
+      "stable-diffusion",
+      "text-to-speech",
+      "tts",
+      "ui",
+      "unsloth"
     ],
     "raw_license": "Apache-2.0"
   },
   {
-    "id": "github_trending_mjmirza_app-store-compliance",
-    "name": "mjmirza/app-store-compliance",
-    "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-    "url": "https://github.com/mjmirza/app-store-compliance",
-    "stars": 11036,
-    "growth": 402,
-    "score": 0.8825,
+    "id": "github_trending_mattpocock_skills",
+    "name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "url": "https://github.com/mattpocock/skills",
+    "stars": 340068,
+    "growth": 1117,
+    "score": 1.0,
     "categories": [
-      "Mobile Development"
+      "Otros"
     ],
     "source": "github_trending",
     "language": "Shell",
-    "tags": [
-      "nlp:mobile-development"
-    ],
-    "raw_topics": [
-      "accessibility",
-      "ai-agents",
-      "android",
-      "app-review-guidelines",
-      "app-store",
-      "app-store-connect",
-      "app-store-rejection",
-      "app-store-review",
-      "claude-code",
-      "coppa",
-      "data-safety",
-      "eu-ai-act",
-      "gdpr",
-      "google-play",
-      "google-play-policy",
-      "ios",
-      "mobile-compliance",
-      "play-console",
-      "pre-submission-checklist",
-      "privacy-manifest"
-    ],
-    "raw_license": "NOASSERTION"
+    "raw_license": "MIT"
   },
   {
-    "id": "github_trending_openvinotoolkit_openvino",
-    "name": "openvinotoolkit/openvino",
-    "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-    "url": "https://github.com/openvinotoolkit/openvino",
-    "stars": 13772,
-    "growth": 126,
-    "score": 0.8312,
+    "id": "github_trending_bitcoin_bitcoin",
+    "name": "bitcoin/bitcoin",
+    "description": "Bitcoin Core integration/staging tree",
+    "url": "https://github.com/bitcoin/bitcoin",
+    "stars": 91193,
+    "growth": 309,
+    "score": 1.0,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "C++",
+    "raw_topics": [
+      "bitcoin",
+      "c-plus-plus",
+      "cryptocurrency",
+      "cryptography",
+      "p2p"
+    ],
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_Niko1221_Strata",
+    "name": "Niko1221/Strata",
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "url": "https://github.com/Niko1221/Strata",
+    "stars": 51546,
+    "growth": 787,
+    "score": 1.0,
+    "categories": [
+      "PlayStation Homebrew & Linux"
+    ],
+    "source": "github_trending",
+    "language": "C++",
+    "tags": [
+      "nlp:playstation-homebrew-linux"
+    ],
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_ggml-org_llama_cpp",
+    "name": "ggml-org/llama.cpp",
+    "description": "LLM inference in C/C++",
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "stars": 137438,
+    "growth": 169,
+    "score": 1.0,
     "categories": [
       "AI & Data Science"
     ],
     "source": "github_trending",
     "language": "C++",
     "tags": [
-      "ai"
+      "llm"
     ],
     "raw_topics": [
-      "ai",
-      "computer-vision",
-      "deep-learning",
-      "deploy-ai",
-      "diffusion-models",
-      "generative-ai",
-      "good-first-issue",
-      "inference",
-      "llm-inference",
-      "natural-language-processing",
-      "nlp",
-      "openvino",
-      "optimize-ai",
-      "performance-boost",
-      "recommendation-system",
-      "speech-recognition",
-      "stable-diffusion",
-      "transformers",
-      "yolo"
+      "ggml"
+    ],
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_Alishahryar1_free-claude-code",
+    "name": "Alishahryar1/free-claude-code",
+    "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+    "url": "https://github.com/Alishahryar1/free-claude-code",
+    "stars": 76933,
+    "growth": 388,
+    "score": 1.0,
+    "categories": [
+      "Web Development"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "nlp:web-development"
+    ],
+    "raw_license": "NOASSERTION"
+  },
+  {
+    "id": "github_trending_VoltAgent_awesome-design-md",
+    "name": "VoltAgent/awesome-design-md",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "url": "https://github.com/VoltAgent/awesome-design-md",
+    "stars": 134138,
+    "growth": 687,
+    "score": 1.0,
+    "categories": [
+      "Web Development"
+    ],
+    "source": "github_trending",
+    "tags": [
+      "nlp:web-development"
+    ],
+    "raw_topics": [
+      "awesome-list",
+      "design-md",
+      "design-system",
+      "design-tokens",
+      "figma",
+      "landing-page",
+      "vibe-coding",
+      "vibe-design",
+      "vibecoding"
+    ],
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_ChromeDevTools_chrome-devtools-mcp",
+    "name": "ChromeDevTools/chrome-devtools-mcp",
+    "description": "Chrome DevTools for coding agents",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "stars": 60815,
+    "growth": 346,
+    "score": 0.9549,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "TypeScript",
+    "raw_topics": [
+      "browser",
+      "chrome",
+      "chrome-devtools",
+      "debugging",
+      "devtools",
+      "mcp",
+      "mcp-server",
+      "puppeteer"
     ],
     "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_thesysdev_openui",
+    "name": "thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "url": "https://github.com/thesysdev/openui",
+    "stars": 17773,
+    "growth": 969,
+    "score": 0.9284,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "TypeScript",
+    "raw_topics": [
+      "ag-ui",
+      "agent",
+      "agents",
+      "ai",
+      "generative-ui",
+      "javascript",
+      "langchain",
+      "llm",
+      "mastra",
+      "react"
+    ],
+    "raw_license": "MIT"
   },
   {
     "id": "github_trending_cursor_plugins",
     "name": "cursor/plugins",
     "description": "Cursor plugin specification and official plugins",
     "url": "https://github.com/cursor/plugins",
-    "stars": 21442,
-    "growth": 290,
-    "score": 0.8198,
+    "stars": 21790,
+    "growth": 276,
+    "score": 0.8047,
     "categories": [
       "Otros"
     ],
@@ -468,35 +268,79 @@
     "language": "TypeScript"
   },
   {
-    "id": "github_trending_nginx_nginx",
-    "name": "nginx/nginx",
-    "description": "The official NGINX Open Source repository.",
-    "url": "https://github.com/nginx/nginx",
-    "stars": 34382,
-    "growth": 119,
-    "score": 0.8198,
+    "id": "github_trending_jundot_omlx",
+    "name": "jundot/omlx",
+    "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "url": "https://github.com/jundot/omlx",
+    "stars": 24336,
+    "growth": 75,
+    "score": 0.7749,
+    "categories": [
+      "Python & Backend"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "nlp:python-backend"
+    ],
+    "raw_topics": [
+      "apple-silicon",
+      "inference-server",
+      "llm",
+      "macos",
+      "mlx",
+      "openai-api"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_ArnasDon_wacrm",
+    "name": "ArnasDon/wacrm",
+    "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "url": "https://github.com/ArnasDon/wacrm",
+    "stars": 3100,
+    "growth": 156,
+    "score": 0.7246,
     "categories": [
       "Otros"
     ],
     "source": "github_trending",
-    "language": "C",
+    "language": "TypeScript",
     "raw_topics": [
-      "content-cache",
-      "http",
-      "http2",
-      "http3",
-      "https",
-      "load-balancer",
-      "mail-proxy-server",
-      "nginx",
-      "quic",
-      "reverse-proxy",
-      "security",
-      "tcp-proxy-server",
-      "tls",
-      "udp-proxy-server",
-      "web-server"
+      "crm",
+      "crm-template",
+      "mcp-server",
+      "nextjs",
+      "no-code",
+      "open-source-crm",
+      "sales-pipeline",
+      "self-hosted",
+      "shared-inbox",
+      "supabase",
+      "team-inbox",
+      "typescript",
+      "whatsapp",
+      "whatsapp-business-api",
+      "whatsapp-cloud-api",
+      "whatsapp-crm"
     ],
-    "raw_license": "BSD-2-Clause"
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_figma_mcp-server-guide",
+    "name": "figma/mcp-server-guide",
+    "description": "A guide on how to use the Figma MCP server",
+    "url": "https://github.com/figma/mcp-server-guide",
+    "stars": 2304,
+    "growth": 7,
+    "score": 0.5852,
+    "categories": [
+      "Python & Backend"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "nlp:python-backend"
+    ]
   }
 ]
