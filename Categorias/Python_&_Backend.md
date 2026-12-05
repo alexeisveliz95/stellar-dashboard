@@ -1,8 +1,8 @@
 # 📂 Python & Backend
 
 > [!info] Resumen de Categoría
-> **1 proyectos** · ⭐ Mejor score: **0.40** · Estrellas totales: **37.2k**
-> Actualizado: `2026-05-17 09:29`
+> **2 proyectos** · ⭐ Mejor score: **0.77** · Estrellas totales: **26.6k**
+> Actualizado: `2026-12-05 13:56`
 
 ---
 
@@ -10,6 +10,7 @@
 
 | Proyecto | Score | Stars | Momentum | Descripción |
 | :--- | ---: | ---: | ---: | :--- |
-| [**drawdb**](https://github.com/drawdb-io/drawdb) | **0.40** | 37.2k | `░░░░░░░░░░` | Free, simple, and intuitive online database diagram editor and SQL generator. |
+| [**omlx**](https://github.com/jundot/omlx) | **0.77** | 24.3k | `██████████` | LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from… |
+| [**mcp-server-guide**](https://github.com/figma/mcp-server-guide) | **0.59** | 2.3k | `██████████` | A guide on how to use the Figma MCP server |
 
 ---

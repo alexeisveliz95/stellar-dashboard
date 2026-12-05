@@ -1,8 +1,8 @@
 # 🚀 Stellar Content Engine — Dashboard
 
 > [!tip] **Estado del Sistema**
-> 🕒 Última actualización: `2026-12-04 14:35`
-> 📦 **49** proyectos curados en **9** categorías
+> 🕒 Última actualización: `2026-12-05 13:56`
+> 📦 **32** proyectos curados en **9** categorías
 
 ---
 
@@ -12,16 +12,16 @@
 
 | # | Repositorio | ⭐ Stars | 📈 Growth | 🌐 Lang |
 | :---: | :--- | ---: | ---: | :--- |
-| 1 | [**Claude-BugHunter**](https://github.com/elementalsouls/Claude-BugHunter) | 34.7k | +1.4k | Python |
-| 2 | [**firecrawl**](https://github.com/firecrawl/firecrawl) | 216.4k | +966 | TypeScript |
-| 3 | [**superpowers**](https://github.com/obra/superpowers) | 332.4k | +904 | Shell |
-| 4 | [**Ghost-Downloader-3**](https://github.com/XiaoYouChR/Ghost-Downloader-3) | 24.4k | +833 | Python |
-| 5 | [**diagram-design**](https://github.com/cathrynlavery/diagram-design) | 78.7k | +759 | HTML |
-| 6 | [**autoclip**](https://github.com/zhouxiaoka/autoclip) | 21.7k | +694 | Python |
-| 7 | [**last30days-skill**](https://github.com/mvanhorn/last30days-skill) | 80.4k | +689 | Python |
-| 8 | [**CLI-Anything**](https://github.com/HKUDS/CLI-Anything) | 70.7k | +585 | Python |
-| 9 | [**minimind**](https://github.com/jingyaogong/minimind) | 75.4k | +513 | Python |
-| 10 | [**stitch-skills**](https://github.com/google-labs-code/stitch-skills) | 16.2k | +490 | TypeScript |
+| 1 | [**skills**](https://github.com/mattpocock/skills) | 340.1k | +1.1k | Shell |
+| 2 | [**openui**](https://github.com/thesysdev/openui) | 17.8k | +969 | TypeScript |
+| 3 | [**Strata**](https://github.com/Niko1221/Strata) | 51.5k | +787 | C++ |
+| 4 | [**awesome-design-md**](https://github.com/VoltAgent/awesome-design-md) | 134.1k | +687 | — |
+| 5 | [**infisical**](https://github.com/Infisical/infisical) | 31.7k | +513 | TypeScript |
+| 6 | [**free-claude-code**](https://github.com/Alishahryar1/free-claude-code) | 76.9k | +388 | Python |
+| 7 | [**chrome-devtools-mcp**](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 60.8k | +346 | TypeScript |
+| 8 | [**bitcoin**](https://github.com/bitcoin/bitcoin) | 91.2k | +309 | C++ |
+| 9 | [**plugins**](https://github.com/cursor/plugins) | 21.8k | +276 | TypeScript |
+| 10 | [**unsloth**](https://github.com/unslothai/unsloth) | 81.0k | +175 | Python |
 
 ---
 
@@ -31,16 +31,16 @@
 
 | # | Repositorio | Score | ⭐ Stars | 🏷️ Category |
 | :---: | :--- | ---: | ---: | :--- |
-| 🥇 | [**Claude-BugHunter**](https://github.com/elementalsouls/Claude-BugHunter) | **1.00** | 34.7k | Cybersecurity & Hacking |
-| 🥈 | [**superpowers**](https://github.com/obra/superpowers) | **1.00** | 332.4k | Python & Backend |
-| 🥉 | [**CLI-Anything**](https://github.com/HKUDS/CLI-Anything) | **1.00** | 70.7k | Mobile Development |
-| 4 | [**minimind**](https://github.com/jingyaogong/minimind) | **1.00** | 75.4k | AI & Data Science |
-| 5 | [**firecrawl**](https://github.com/firecrawl/firecrawl) | **1.00** | 216.4k | Web Development |
-| 6 | [**diagram-design**](https://github.com/cathrynlavery/diagram-design) | **1.00** | 78.7k | Web Development |
-| 7 | [**last30days-skill**](https://github.com/mvanhorn/last30days-skill) | **1.00** | 80.4k | AI & Data Science |
-| 8 | [**stitch-skills**](https://github.com/google-labs-code/stitch-skills) | **1.00** | 16.2k | Automation & DevOps |
-| 9 | [**AFFiNE**](https://github.com/toeverything/AFFiNE) | **1.00** | 82.2k | Otros |
-| 10 | [**Ghost-Downloader-3**](https://github.com/XiaoYouChR/Ghost-Downloader-3) | **1.00** | 24.4k | Otros |
+| 🥇 | [**infisical**](https://github.com/Infisical/infisical) | **1.00** | 31.7k | AI & Data Science |
+| 🥈 | [**unsloth**](https://github.com/unslothai/unsloth) | **1.00** | 81.0k | AI & Data Science |
+| 🥉 | [**skills**](https://github.com/mattpocock/skills) | **1.00** | 340.1k | Otros |
+| 4 | [**bitcoin**](https://github.com/bitcoin/bitcoin) | **1.00** | 91.2k | Otros |
+| 5 | [**Strata**](https://github.com/Niko1221/Strata) | **1.00** | 51.5k | PlayStation Homebrew & Linux |
+| 6 | [**llama.cpp**](https://github.com/ggml-org/llama.cpp) | **1.00** | 137.4k | AI & Data Science |
+| 7 | [**free-claude-code**](https://github.com/Alishahryar1/free-claude-code) | **1.00** | 76.9k | Web Development |
+| 8 | [**awesome-design-md**](https://github.com/VoltAgent/awesome-design-md) | **1.00** | 134.1k | Web Development |
+| 9 | [**chrome-devtools-mcp**](https://github.com/ChromeDevTools/chrome-devtools-mcp) | **0.95** | 60.8k | Otros |
+| 10 | [**openui**](https://github.com/thesysdev/openui) | **0.93** | 17.8k | Otros |
 
 ---
 
@@ -87,14 +87,14 @@
 
 | Categoría | Proyectos | Mejor Score |
 | :--- | ---: | ---: |
-| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 21 | **0.78** |
+| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 3 | **1.00** |
 | [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 4 | **0.73** |
 | [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 5 | **0.75** |
 | [**Mobile Development**](Categorias/Mobile_Development.md) | 5 | **0.50** |
-| [**Otros**](Categorias/Otros.md) | 6 | **0.83** |
-| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **0.34** |
-| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.40** |
-| [**Web Development**](Categorias/Web_Development.md) | 1 | **0.80** |
+| [**Otros**](Categorias/Otros.md) | 6 | **1.00** |
+| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 1 | **1.00** |
+| [**Python & Backend**](Categorias/Python_&_Backend.md) | 2 | **0.77** |
+| [**Web Development**](Categorias/Web_Development.md) | 2 | **1.00** |
 | [**Web3 & Blockchain**](Categorias/Web3_&_Blockchain.md) | 4 | **0.50** |
 
 ---

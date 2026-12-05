@@ -452,3 +452,6 @@
 | 2026-12-04 | **1** | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | +1422 | 34.7k | `1.00` |
 | 2026-12-04 | **2** | [firecrawl](https://github.com/firecrawl/firecrawl) | +966 | 216.4k | `1.00` |
 | 2026-12-04 | **3** | [superpowers](https://github.com/obra/superpowers) | +904 | 332.4k | `1.00` |
+| 2026-12-05 | **1** | [skills](https://github.com/mattpocock/skills) | +1117 | 340.1k | `1.00` |
+| 2026-12-05 | **2** | [openui](https://github.com/thesysdev/openui) | +969 | 17.8k | `0.93` |
+| 2026-12-05 | **3** | [Strata](https://github.com/Niko1221/Strata) | +787 | 51.5k | `1.00` |
