@@ -455,3 +455,6 @@
 | 2026-12-05 | **1** | [skills](https://github.com/mattpocock/skills) | +1117 | 340.1k | `1.00` |
 | 2026-12-05 | **2** | [openui](https://github.com/thesysdev/openui) | +969 | 17.8k | `0.93` |
 | 2026-12-05 | **3** | [Strata](https://github.com/Niko1221/Strata) | +787 | 51.5k | `1.00` |
+| 2026-12-06 | **1** | [icm-architect](https://github.com/RinDig/icm-architect) | +2810 | 6.7k | `0.97` |
+| 2026-12-06 | **2** | [Strata](https://github.com/Niko1221/Strata) | +1171 | 52.9k | `1.00` |
+| 2026-12-06 | **3** | [openui](https://github.com/thesysdev/openui) | +1055 | 18.8k | `0.95` |
