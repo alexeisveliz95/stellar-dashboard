@@ -1,11 +1,51 @@
 [
   {
+    "id": "github_trending_Niko1221_Strata",
+    "name": "Niko1221/Strata",
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "url": "https://github.com/Niko1221/Strata",
+    "stars": 52858,
+    "growth": 1171,
+    "score": 1.0,
+    "categories": [
+      "PlayStation Homebrew & Linux"
+    ],
+    "source": "github_trending",
+    "language": "C++",
+    "tags": [
+      "nlp:playstation-homebrew-linux"
+    ],
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_bitcoin_bitcoin",
+    "name": "bitcoin/bitcoin",
+    "description": "Bitcoin Core integration/staging tree",
+    "url": "https://github.com/bitcoin/bitcoin",
+    "stars": 91470,
+    "growth": 276,
+    "score": 1.0,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "C++",
+    "raw_topics": [
+      "bitcoin",
+      "c-plus-plus",
+      "cryptocurrency",
+      "cryptography",
+      "p2p"
+    ],
+    "raw_license": "MIT"
+  },
+  {
     "id": "github_trending_Infisical_infisical",
     "name": "Infisical/infisical",
     "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
     "url": "https://github.com/Infisical/infisical",
-    "stars": 31660,
-    "growth": 513,
+    "stars": 32324,
+    "growth": 702,
     "score": 1.0,
     "categories": [
       "AI & Data Science"
@@ -40,12 +80,76 @@
     "raw_license": "NOASSERTION"
   },
   {
+    "id": "github_trending_ChromeDevTools_chrome-devtools-mcp",
+    "name": "ChromeDevTools/chrome-devtools-mcp",
+    "description": "Chrome DevTools for coding agents",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "stars": 61198,
+    "growth": 405,
+    "score": 1.0,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "TypeScript",
+    "raw_topics": [
+      "browser",
+      "chrome",
+      "chrome-devtools",
+      "debugging",
+      "devtools",
+      "mcp",
+      "mcp-server",
+      "puppeteer"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_debpalash_VoiceStudio",
+    "name": "debpalash/VoiceStudio",
+    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+    "url": "https://github.com/debpalash/VoiceStudio",
+    "stars": 123942,
+    "growth": 756,
+    "score": 1.0,
+    "categories": [
+      "Web Development"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "nlp:web-development"
+    ],
+    "raw_topics": [
+      "ai",
+      "audiobook",
+      "cuda",
+      "dubbing",
+      "elevenlabs-alternative",
+      "huggingface",
+      "local-first",
+      "mlx",
+      "omnivoice-studio",
+      "speech-to-text",
+      "text-to-speech",
+      "transcription",
+      "translate",
+      "tts",
+      "voice-ai",
+      "voice-cloning",
+      "voice-generation",
+      "voicestudio",
+      "workflow"
+    ],
+    "raw_license": "AGPL-3.0"
+  },
+  {
     "id": "github_trending_unslothai_unsloth",
     "name": "unslothai/unsloth",
     "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
     "url": "https://github.com/unslothai/unsloth",
-    "stars": 80996,
-    "growth": 175,
+    "stars": 81472,
+    "growth": 476,
     "score": 1.0,
     "categories": [
       "AI & Data Science"
@@ -80,89 +184,13 @@
     "raw_license": "Apache-2.0"
   },
   {
-    "id": "github_trending_mattpocock_skills",
-    "name": "mattpocock/skills",
-    "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "url": "https://github.com/mattpocock/skills",
-    "stars": 340068,
-    "growth": 1117,
-    "score": 1.0,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "Shell",
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_bitcoin_bitcoin",
-    "name": "bitcoin/bitcoin",
-    "description": "Bitcoin Core integration/staging tree",
-    "url": "https://github.com/bitcoin/bitcoin",
-    "stars": 91193,
-    "growth": 309,
-    "score": 1.0,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "C++",
-    "raw_topics": [
-      "bitcoin",
-      "c-plus-plus",
-      "cryptocurrency",
-      "cryptography",
-      "p2p"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_Niko1221_Strata",
-    "name": "Niko1221/Strata",
-    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-    "url": "https://github.com/Niko1221/Strata",
-    "stars": 51546,
-    "growth": 787,
-    "score": 1.0,
-    "categories": [
-      "PlayStation Homebrew & Linux"
-    ],
-    "source": "github_trending",
-    "language": "C++",
-    "tags": [
-      "nlp:playstation-homebrew-linux"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_ggml-org_llama_cpp",
-    "name": "ggml-org/llama.cpp",
-    "description": "LLM inference in C/C++",
-    "url": "https://github.com/ggml-org/llama.cpp",
-    "stars": 137438,
-    "growth": 169,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "C++",
-    "tags": [
-      "llm"
-    ],
-    "raw_topics": [
-      "ggml"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_Alishahryar1_free-claude-code",
-    "name": "Alishahryar1/free-claude-code",
-    "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-    "url": "https://github.com/Alishahryar1/free-claude-code",
-    "stars": 76933,
-    "growth": 388,
-    "score": 1.0,
+    "id": "github_trending_RinDig_icm-architect",
+    "name": "RinDig/icm-architect",
+    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "url": "https://github.com/RinDig/icm-architect",
+    "stars": 6739,
+    "growth": 2810,
+    "score": 0.9658,
     "categories": [
       "Web Development"
     ],
@@ -171,69 +199,16 @@
     "tags": [
       "nlp:web-development"
     ],
-    "raw_license": "NOASSERTION"
-  },
-  {
-    "id": "github_trending_VoltAgent_awesome-design-md",
-    "name": "VoltAgent/awesome-design-md",
-    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-    "url": "https://github.com/VoltAgent/awesome-design-md",
-    "stars": 134138,
-    "growth": 687,
-    "score": 1.0,
-    "categories": [
-      "Web Development"
-    ],
-    "source": "github_trending",
-    "tags": [
-      "nlp:web-development"
-    ],
-    "raw_topics": [
-      "awesome-list",
-      "design-md",
-      "design-system",
-      "design-tokens",
-      "figma",
-      "landing-page",
-      "vibe-coding",
-      "vibe-design",
-      "vibecoding"
-    ],
     "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_ChromeDevTools_chrome-devtools-mcp",
-    "name": "ChromeDevTools/chrome-devtools-mcp",
-    "description": "Chrome DevTools for coding agents",
-    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-    "stars": 60815,
-    "growth": 346,
-    "score": 0.9549,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "TypeScript",
-    "raw_topics": [
-      "browser",
-      "chrome",
-      "chrome-devtools",
-      "debugging",
-      "devtools",
-      "mcp",
-      "mcp-server",
-      "puppeteer"
-    ],
-    "raw_license": "Apache-2.0"
   },
   {
     "id": "github_trending_thesysdev_openui",
     "name": "thesysdev/openui",
     "description": "The Open Standard for Generative UI",
     "url": "https://github.com/thesysdev/openui",
-    "stars": 17773,
-    "growth": 969,
-    "score": 0.9284,
+    "stars": 18816,
+    "growth": 1055,
+    "score": 0.946,
     "categories": [
       "Otros"
     ],
@@ -254,27 +229,13 @@
     "raw_license": "MIT"
   },
   {
-    "id": "github_trending_cursor_plugins",
-    "name": "cursor/plugins",
-    "description": "Cursor plugin specification and official plugins",
-    "url": "https://github.com/cursor/plugins",
-    "stars": 21790,
-    "growth": 276,
-    "score": 0.8047,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "TypeScript"
-  },
-  {
     "id": "github_trending_jundot_omlx",
     "name": "jundot/omlx",
     "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
     "url": "https://github.com/jundot/omlx",
-    "stars": 24336,
-    "growth": 75,
-    "score": 0.7749,
+    "stars": 24626,
+    "growth": 307,
+    "score": 0.9208,
     "categories": [
       "Python & Backend"
     ],
@@ -294,13 +255,28 @@
     "raw_license": "Apache-2.0"
   },
   {
+    "id": "github_trending_andrewyng_openworker",
+    "name": "andrewyng/openworker",
+    "description": "",
+    "url": "https://github.com/andrewyng/openworker",
+    "stars": 21102,
+    "growth": 423,
+    "score": 0.8821,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "raw_license": "MIT"
+  },
+  {
     "id": "github_trending_ArnasDon_wacrm",
     "name": "ArnasDon/wacrm",
     "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
     "url": "https://github.com/ArnasDon/wacrm",
-    "stars": 3100,
-    "growth": 156,
-    "score": 0.7246,
+    "stars": 3432,
+    "growth": 357,
+    "score": 0.8136,
     "categories": [
       "Otros"
     ],
@@ -325,22 +301,5 @@
       "whatsapp-crm"
     ],
     "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_figma_mcp-server-guide",
-    "name": "figma/mcp-server-guide",
-    "description": "A guide on how to use the Figma MCP server",
-    "url": "https://github.com/figma/mcp-server-guide",
-    "stars": 2304,
-    "growth": 7,
-    "score": 0.5852,
-    "categories": [
-      "Python & Backend"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "nlp:python-backend"
-    ]
   }
 ]
