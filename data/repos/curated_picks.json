@@ -1,7 +1,114 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T03:54:46.117046+00:00",
+  "updated_at": "2026-12-07T03:58:01.473981+00:00",
   "weeks": [
+    {
+      "week_id": "2026-W50",
+      "week_start": "2026-12-07",
+      "generated_at": "2026-12-07T03:58:01.473981+00:00",
+      "picks": [
+        {
+          "name": "llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "score": 0.73,
+          "stars": 137400,
+          "growth": 169,
+          "momentum": 0.1,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "icm-architect",
+          "url": "https://github.com/RinDig/icm-architect",
+          "score": 0.0,
+          "stars": 6700,
+          "growth": 2810,
+          "momentum": 1.0,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "score": 0.0,
+          "stars": 33400,
+          "growth": 1595,
+          "momentum": 1.0,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "score": 0.0,
+          "stars": 52900,
+          "growth": 1171,
+          "momentum": 0.1,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "skills",
+          "url": "https://github.com/mattpocock/skills",
+          "score": 0.0,
+          "stars": 340100,
+          "growth": 1117,
+          "momentum": 0.1,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "openui",
+          "url": "https://github.com/thesysdev/openui",
+          "score": 0.0,
+          "stars": 18800,
+          "growth": 1055,
+          "momentum": 0.1,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "score": 0.0,
+          "stars": 330500,
+          "growth": 1020,
+          "momentum": 0.1,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "score": 0.0,
+          "stars": 216400,
+          "growth": 966,
+          "momentum": 0.1,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "score": 0.0,
+          "stars": 77100,
+          "growth": 893,
+          "momentum": 0.2,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "Ghost-Downloader-3",
+          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+          "score": 0.0,
+          "stars": 24400,
+          "growth": 833,
+          "momentum": 0.8,
+          "language": null,
+          "description": null
+        }
+      ]
+    },
     {
       "week_id": "2026-W49",
       "week_start": "2026-11-30",
@@ -317,113 +424,6 @@
           "score": 0.0,
           "stars": 69800,
           "growth": 960,
-          "momentum": 0.1,
-          "language": null,
-          "description": null
-        }
-      ]
-    },
-    {
-      "week_id": "2026-W46",
-      "week_start": "2026-11-09",
-      "generated_at": "2026-11-09T02:20:57.179413+00:00",
-      "picks": [
-        {
-          "name": "MoneyPrinterTurbo",
-          "url": "https://github.com/harry0703/MoneyPrinterTurbo",
-          "score": 0.73,
-          "stars": 138600,
-          "growth": 615,
-          "momentum": 0.1,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "Kronos",
-          "url": "https://github.com/shiyu-coder/Kronos",
-          "score": 0.71,
-          "stars": 45800,
-          "growth": 855,
-          "momentum": 0.1,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "agent-desktop",
-          "url": "https://github.com/vercel-labs/agent-desktop",
-          "score": 0.0,
-          "stars": 11600,
-          "growth": 3792,
-          "momentum": 1.0,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "t3code",
-          "url": "https://github.com/pingdotgg/t3code",
-          "score": 0.0,
-          "stars": 40000,
-          "growth": 3216,
-          "momentum": 0.3,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "auto-ontology",
-          "url": "https://github.com/NVIDIA/auto-ontology",
-          "score": 0.0,
-          "stars": 6400,
-          "growth": 2707,
-          "momentum": 1.0,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "security-audit-skill",
-          "url": "https://github.com/cloudflare/security-audit-skill",
-          "score": 0.0,
-          "stars": 64700,
-          "growth": 2548,
-          "momentum": 0.1,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "skills",
-          "url": "https://github.com/mattpocock/skills",
-          "score": 0.0,
-          "stars": 316100,
-          "growth": 2058,
-          "momentum": 0.1,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "Scrapling",
-          "url": "https://github.com/D4Vinci/Scrapling",
-          "score": 0.0,
-          "stars": 95800,
-          "growth": 2006,
-          "momentum": 0.1,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "OpenMausBot",
-          "url": "https://github.com/milind-soni/OpenMausBot",
-          "score": 0.0,
-          "stars": 16200,
-          "growth": 1986,
-          "momentum": 0.3,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "claude-mem",
-          "url": "https://github.com/thedotmack/claude-mem",
-          "score": 0.0,
-          "stars": 110300,
-          "growth": 1799,
           "momentum": 0.1,
           "language": null,
           "description": null
