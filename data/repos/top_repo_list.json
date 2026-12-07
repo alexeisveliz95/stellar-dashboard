@@ -4,8 +4,8 @@
     "name": "Niko1221/Strata",
     "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
     "url": "https://github.com/Niko1221/Strata",
-    "stars": 52858,
-    "growth": 1171,
+    "stars": 55771,
+    "growth": 2847,
     "score": 1.0,
     "categories": [
       "PlayStation Homebrew & Linux"
@@ -22,8 +22,8 @@
     "name": "bitcoin/bitcoin",
     "description": "Bitcoin Core integration/staging tree",
     "url": "https://github.com/bitcoin/bitcoin",
-    "stars": 91470,
-    "growth": 276,
+    "stars": 92003,
+    "growth": 573,
     "score": 1.0,
     "categories": [
       "Otros"
@@ -44,8 +44,8 @@
     "name": "Infisical/infisical",
     "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
     "url": "https://github.com/Infisical/infisical",
-    "stars": 32324,
-    "growth": 702,
+    "stars": 32933,
+    "growth": 582,
     "score": 1.0,
     "categories": [
       "AI & Data Science"
@@ -80,76 +80,12 @@
     "raw_license": "NOASSERTION"
   },
   {
-    "id": "github_trending_ChromeDevTools_chrome-devtools-mcp",
-    "name": "ChromeDevTools/chrome-devtools-mcp",
-    "description": "Chrome DevTools for coding agents",
-    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-    "stars": 61198,
-    "growth": 405,
-    "score": 1.0,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "TypeScript",
-    "raw_topics": [
-      "browser",
-      "chrome",
-      "chrome-devtools",
-      "debugging",
-      "devtools",
-      "mcp",
-      "mcp-server",
-      "puppeteer"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_debpalash_VoiceStudio",
-    "name": "debpalash/VoiceStudio",
-    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-    "url": "https://github.com/debpalash/VoiceStudio",
-    "stars": 123942,
-    "growth": 756,
-    "score": 1.0,
-    "categories": [
-      "Web Development"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "nlp:web-development"
-    ],
-    "raw_topics": [
-      "ai",
-      "audiobook",
-      "cuda",
-      "dubbing",
-      "elevenlabs-alternative",
-      "huggingface",
-      "local-first",
-      "mlx",
-      "omnivoice-studio",
-      "speech-to-text",
-      "text-to-speech",
-      "transcription",
-      "translate",
-      "tts",
-      "voice-ai",
-      "voice-cloning",
-      "voice-generation",
-      "voicestudio",
-      "workflow"
-    ],
-    "raw_license": "AGPL-3.0"
-  },
-  {
     "id": "github_trending_unslothai_unsloth",
     "name": "unslothai/unsloth",
     "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
     "url": "https://github.com/unslothai/unsloth",
-    "stars": 81472,
-    "growth": 476,
+    "stars": 81994,
+    "growth": 483,
     "score": 1.0,
     "categories": [
       "AI & Data Science"
@@ -184,31 +120,137 @@
     "raw_license": "Apache-2.0"
   },
   {
-    "id": "github_trending_RinDig_icm-architect",
-    "name": "RinDig/icm-architect",
-    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-    "url": "https://github.com/RinDig/icm-architect",
-    "stars": 6739,
-    "growth": 2810,
-    "score": 0.9658,
+    "id": "github_trending_lukasz-madon_awesome-remote-job",
+    "name": "lukasz-madon/awesome-remote-job",
+    "description": "A curated list of awesome remote jobs and resources. Inspired byhttps://github.com/vinta/awesome-python",
+    "url": "https://github.com/lukasz-madon/awesome-remote-job",
+    "stars": 53871,
+    "growth": 1076,
+    "score": 1.0,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "raw_topics": [
+      "awesome",
+      "awesome-list",
+      "list"
+    ]
+  },
+  {
+    "id": "github_trending_ChromeDevTools_chrome-devtools-mcp",
+    "name": "ChromeDevTools/chrome-devtools-mcp",
+    "description": "Chrome DevTools for coding agents",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "stars": 61668,
+    "growth": 432,
+    "score": 1.0,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "TypeScript",
+    "raw_topics": [
+      "browser",
+      "chrome",
+      "chrome-devtools",
+      "debugging",
+      "devtools",
+      "mcp",
+      "mcp-server",
+      "puppeteer"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_avelino_awesome-go",
+    "name": "avelino/awesome-go",
+    "description": "A curated list of awesome Go frameworks, libraries and software",
+    "url": "https://github.com/avelino/awesome-go",
+    "stars": 198074,
+    "growth": 210,
+    "score": 1.0,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "Go",
+    "raw_topics": [
+      "awesome",
+      "awesome-list",
+      "go",
+      "golang",
+      "golang-library",
+      "hacktoberfest"
+    ],
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_tt-a1i_archify",
+    "name": "tt-a1i/archify",
+    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "url": "https://github.com/tt-a1i/archify",
+    "stars": 105100,
+    "growth": 713,
+    "score": 1.0,
     "categories": [
       "Web Development"
     ],
     "source": "github_trending",
-    "language": "Python",
+    "language": "JavaScript",
     "tags": [
       "nlp:web-development"
     ],
-    "raw_license": "MIT"
+    "raw_topics": [
+      "agent-skills",
+      "ai-agents",
+      "architecture-diagram",
+      "claude-code",
+      "claude-skills",
+      "code-analysis",
+      "codex",
+      "coding-agents",
+      "deepseek-harness",
+      "developer-tools",
+      "diagrams",
+      "diagrams-as-code",
+      "dsh-plugin",
+      "flowchart",
+      "llm",
+      "mermaid",
+      "opencode",
+      "software-architecture",
+      "system-design",
+      "visualization"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_magnitudedev_magnitude",
+    "name": "magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "stars": 11385,
+    "growth": 1026,
+    "score": 0.9805,
+    "categories": [
+      "PlayStation Homebrew & Linux"
+    ],
+    "source": "github_trending",
+    "language": "Rust",
+    "tags": [
+      "nlp:playstation-homebrew-linux"
+    ],
+    "raw_license": "Apache-2.0"
   },
   {
     "id": "github_trending_thesysdev_openui",
     "name": "thesysdev/openui",
     "description": "The Open Standard for Generative UI",
     "url": "https://github.com/thesysdev/openui",
-    "stars": 18816,
-    "growth": 1055,
-    "score": 0.946,
+    "stars": 20262,
+    "growth": 1306,
+    "score": 0.9773,
     "categories": [
       "Otros"
     ],
@@ -229,13 +271,90 @@
     "raw_license": "MIT"
   },
   {
+    "id": "github_trending_jackwener_OpenCLI",
+    "name": "jackwener/OpenCLI",
+    "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+    "url": "https://github.com/jackwener/OpenCLI",
+    "stars": 32048,
+    "growth": 138,
+    "score": 0.9493,
+    "categories": [
+      "AI & Data Science"
+    ],
+    "source": "github_trending",
+    "language": "JavaScript",
+    "tags": [
+      "ai"
+    ],
+    "raw_topics": [
+      "ai-agent",
+      "ai-agents",
+      "ai-tools",
+      "browser-automation",
+      "browser-use",
+      "cli",
+      "playwright"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_RinDig_icm-architect",
+    "name": "RinDig/icm-architect",
+    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "url": "https://github.com/RinDig/icm-architect",
+    "stars": 8267,
+    "growth": 1292,
+    "score": 0.948,
+    "categories": [
+      "Web Development"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "nlp:web-development"
+    ],
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_BitterSecurity_Decepticon",
+    "name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "stars": 8342,
+    "growth": 751,
+    "score": 0.9418,
+    "categories": [
+      "PlayStation Homebrew & Linux"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "nlp:playstation-homebrew-linux"
+    ],
+    "raw_topics": [
+      "agent",
+      "ai",
+      "ai-penetration-testing",
+      "autonomous-exploit-testing",
+      "cybersecurity",
+      "generative-ai",
+      "hacking",
+      "langchain",
+      "langgraph",
+      "llm",
+      "pentest",
+      "pentesting"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
     "id": "github_trending_jundot_omlx",
     "name": "jundot/omlx",
     "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
     "url": "https://github.com/jundot/omlx",
-    "stars": 24626,
-    "growth": 307,
-    "score": 0.9208,
+    "stars": 24959,
+    "growth": 305,
+    "score": 0.9147,
     "categories": [
       "Python & Backend"
     ],
@@ -255,51 +374,58 @@
     "raw_license": "Apache-2.0"
   },
   {
-    "id": "github_trending_andrewyng_openworker",
-    "name": "andrewyng/openworker",
-    "description": "",
-    "url": "https://github.com/andrewyng/openworker",
-    "stars": 21102,
-    "growth": 423,
-    "score": 0.8821,
+    "id": "github_trending_flectar_mail",
+    "name": "flectar/mail",
+    "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+    "url": "https://github.com/flectar/mail",
+    "stars": 2709,
+    "growth": 268,
+    "score": 0.7902,
     "categories": [
-      "Otros"
+      "Mobile Development"
     ],
     "source": "github_trending",
-    "language": "Python",
-    "raw_license": "MIT"
+    "language": "Rust",
+    "tags": [
+      "nlp:mobile-development"
+    ],
+    "raw_topics": [
+      "android",
+      "caldav",
+      "calendar",
+      "contacts",
+      "cross-platform",
+      "desktop-app",
+      "email",
+      "email-client",
+      "groupware",
+      "imap",
+      "ios",
+      "jmap",
+      "lightweight",
+      "linux",
+      "macos",
+      "mail-client",
+      "rust",
+      "slint",
+      "smtp",
+      "windows"
+    ],
+    "raw_license": "AGPL-3.0"
   },
   {
-    "id": "github_trending_ArnasDon_wacrm",
-    "name": "ArnasDon/wacrm",
-    "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-    "url": "https://github.com/ArnasDon/wacrm",
-    "stars": 3432,
-    "growth": 357,
-    "score": 0.8136,
+    "id": "github_trending_jesdga95_basalt",
+    "name": "jesdga95/basalt",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "url": "https://github.com/jesdga95/basalt",
+    "stars": 3884,
+    "growth": 304,
+    "score": 0.7854,
     "categories": [
       "Otros"
     ],
     "source": "github_trending",
-    "language": "TypeScript",
-    "raw_topics": [
-      "crm",
-      "crm-template",
-      "mcp-server",
-      "nextjs",
-      "no-code",
-      "open-source-crm",
-      "sales-pipeline",
-      "self-hosted",
-      "shared-inbox",
-      "supabase",
-      "team-inbox",
-      "typescript",
-      "whatsapp",
-      "whatsapp-business-api",
-      "whatsapp-cloud-api",
-      "whatsapp-crm"
-    ],
+    "language": "C++",
     "raw_license": "MIT"
   }
 ]
