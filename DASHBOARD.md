@@ -1,8 +1,8 @@
 # 🚀 Stellar Content Engine — Dashboard
 
 > [!tip] **Estado del Sistema**
-> 🕒 Última actualización: `2026-12-07 18:55`
-> 📦 **49** proyectos curados en **9** categorías
+> 🕒 Última actualización: `2026-12-08 16:02`
+> 📦 **35** proyectos curados en **9** categorías
 
 ---
 
@@ -12,16 +12,16 @@
 
 | # | Repositorio | ⭐ Stars | 📈 Growth | 🌐 Lang |
 | :---: | :--- | ---: | ---: | :--- |
-| 1 | [**Strata**](https://github.com/Niko1221/Strata) | 55.8k | +2.8k | C++ |
-| 2 | [**openui**](https://github.com/thesysdev/openui) | 20.3k | +1.3k | TypeScript |
-| 3 | [**icm-architect**](https://github.com/RinDig/icm-architect) | 8.3k | +1.3k | Python |
-| 4 | [**awesome-remote-job**](https://github.com/lukasz-madon/awesome-remote-job) | 53.9k | +1.1k | — |
-| 5 | [**magnitude**](https://github.com/magnitudedev/magnitude) | 11.4k | +1.0k | Rust |
-| 6 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | 8.3k | +751 | Python |
-| 7 | [**archify**](https://github.com/tt-a1i/archify) | 105.1k | +713 | JavaScript |
-| 8 | [**infisical**](https://github.com/Infisical/infisical) | 32.9k | +582 | TypeScript |
-| 9 | [**bitcoin**](https://github.com/bitcoin/bitcoin) | 92.0k | +573 | C++ |
-| 10 | [**unsloth**](https://github.com/unslothai/unsloth) | 82.0k | +483 | Python |
+| 1 | [**icm-architect**](https://github.com/RinDig/icm-architect) | 9.8k | +1.7k | Python |
+| 2 | [**magnitude**](https://github.com/magnitudedev/magnitude) | 12.7k | +1.4k | Rust |
+| 3 | [**openui**](https://github.com/thesysdev/openui) | 21.3k | +1.2k | TypeScript |
+| 4 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | 9.0k | +713 | Python |
+| 5 | [**basalt**](https://github.com/jesdga95/basalt) | 4.5k | +616 | C++ |
+| 6 | [**OpenCLI**](https://github.com/jackwener/OpenCLI) | 32.6k | +576 | JavaScript |
+| 7 | [**unsloth**](https://github.com/unslothai/unsloth) | 82.4k | +464 | Python |
+| 8 | [**chrome-devtools-mcp**](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 62.1k | +400 | TypeScript |
+| 9 | [**openworker**](https://github.com/andrewyng/openworker) | 22.1k | +241 | Python |
+| 10 | [**ai-engineering-from-scratch**](https://github.com/rohitg00/ai-engineering-from-scratch) | 82.3k | +219 | Python |
 
 ---
 
@@ -31,16 +31,16 @@
 
 | # | Repositorio | Score | ⭐ Stars | 🏷️ Category |
 | :---: | :--- | ---: | ---: | :--- |
-| 🥇 | [**Strata**](https://github.com/Niko1221/Strata) | **1.00** | 55.8k | PlayStation Homebrew & Linux |
-| 🥈 | [**bitcoin**](https://github.com/bitcoin/bitcoin) | **1.00** | 92.0k | Otros |
-| 🥉 | [**infisical**](https://github.com/Infisical/infisical) | **1.00** | 32.9k | AI & Data Science |
-| 4 | [**unsloth**](https://github.com/unslothai/unsloth) | **1.00** | 82.0k | AI & Data Science |
-| 5 | [**awesome-remote-job**](https://github.com/lukasz-madon/awesome-remote-job) | **1.00** | 53.9k | Otros |
-| 6 | [**chrome-devtools-mcp**](https://github.com/ChromeDevTools/chrome-devtools-mcp) | **1.00** | 61.7k | Otros |
-| 7 | [**awesome-go**](https://github.com/avelino/awesome-go) | **1.00** | 198.1k | Otros |
-| 8 | [**archify**](https://github.com/tt-a1i/archify) | **1.00** | 105.1k | Web Development |
-| 9 | [**magnitude**](https://github.com/magnitudedev/magnitude) | **0.98** | 11.4k | PlayStation Homebrew & Linux |
-| 10 | [**openui**](https://github.com/thesysdev/openui) | **0.98** | 20.3k | Otros |
+| 🥇 | [**chrome-devtools-mcp**](https://github.com/ChromeDevTools/chrome-devtools-mcp) | **1.00** | 62.1k | Otros |
+| 🥈 | [**ruflo**](https://github.com/ruvnet/ruflo) | **1.00** | 83.3k | AI & Data Science |
+| 🥉 | [**ai-engineering-from-scratch**](https://github.com/rohitg00/ai-engineering-from-scratch) | **1.00** | 82.3k | AI & Data Science |
+| 4 | [**unsloth**](https://github.com/unslothai/unsloth) | **1.00** | 82.4k | AI & Data Science |
+| 5 | [**OpenCLI**](https://github.com/jackwener/OpenCLI) | **1.00** | 32.6k | AI & Data Science |
+| 6 | [**magnitude**](https://github.com/magnitudedev/magnitude) | **0.97** | 12.7k | PlayStation Homebrew & Linux |
+| 7 | [**icm-architect**](https://github.com/RinDig/icm-architect) | **0.96** | 9.8k | Web Development |
+| 8 | [**openui**](https://github.com/thesysdev/openui) | **0.96** | 21.3k | Otros |
+| 9 | [**node**](https://github.com/nodejs/node) | **0.95** | 123.7k | Python & Backend |
+| 10 | [**harbor**](https://github.com/goharbor/harbor) | **0.92** | 29.9k | Automation & DevOps |
 
 ---
 
@@ -87,14 +87,14 @@
 
 | Categoría | Proyectos | Mejor Score |
 | :--- | ---: | ---: |
-| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 21 | **0.78** |
-| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 4 | **0.73** |
+| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 4 | **1.00** |
+| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 4 | **0.92** |
 | [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 5 | **0.75** |
 | [**Mobile Development**](Categorias/Mobile_Development.md) | 5 | **0.50** |
-| [**Otros**](Categorias/Otros.md) | 6 | **0.83** |
-| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **0.34** |
-| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.40** |
-| [**Web Development**](Categorias/Web_Development.md) | 1 | **0.80** |
+| [**Otros**](Categorias/Otros.md) | 8 | **1.00** |
+| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **0.97** |
+| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.95** |
+| [**Web Development**](Categorias/Web_Development.md) | 2 | **0.96** |
 | [**Web3 & Blockchain**](Categorias/Web3_&_Blockchain.md) | 4 | **0.50** |
 
 ---

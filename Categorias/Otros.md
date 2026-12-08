@@ -1,8 +1,8 @@
 # 📂 Otros
 
 > [!info] Resumen de Categoría
-> **6 proyectos** · ⭐ Mejor score: **0.83** · Estrellas totales: **130.3k**
-> Actualizado: `2026-05-19 08:19`
+> **8 proyectos** · ⭐ Mejor score: **1.00** · Estrellas totales: **339.3k**
+> Actualizado: `2026-12-08 16:02`
 
 ---
 
@@ -10,11 +10,13 @@
 
 | Proyecto | Score | Stars | Momentum | Descripción |
 | :--- | ---: | ---: | ---: | :--- |
-| [**academic-research-skills**](https://github.com/Imbad0202/academic-research-skills) | **0.83** | 12.9k | `██████████` | Academic Research Skills for Claude Code: research → write → review → revise → finalize |
-| [**CloakBrowser**](https://github.com/CloakHQ/CloakBrowser) | **0.83** | 15.7k | `████████░░` | Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with… |
-| [**Sana**](https://github.com/NVlabs/Sana) | **0.82** | 6.8k | `█████░░░░░` | SANA: Efficient High-Resolution Image Synthesis with Linear Diffusion Transformer |
-| [**analytics**](https://github.com/plausible/analytics) | **0.81** | 26.1k | `██░░░░░░░░` | Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics… |
-| [**RuView**](https://github.com/ruvnet/RuView) | **0.80** | 60.2k | `█░░░░░░░░░` | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign… |
-| [**supertonic**](https://github.com/supertone-inc/supertonic) | **0.73** | 8.5k | `████████░░` | Lightning-Fast, On-Device, Multilingual TTS — running natively via ONNX. |
+| [**chrome-devtools-mcp**](https://github.com/ChromeDevTools/chrome-devtools-mcp) | **1.00** | 62.1k | `█░░░░░░░░░` | Chrome DevTools for coding agents |
+| [**openui**](https://github.com/thesysdev/openui) | **0.96** | 21.3k | `████░░░░░░` | The Open Standard for Generative UI |
+| [**prometheus**](https://github.com/prometheus/prometheus) | **0.88** | 68.3k | `█░░░░░░░░░` | The Prometheus monitoring system and time series database. |
+| [**elasticsearch**](https://github.com/elastic/elasticsearch) | **0.87** | 79.0k | `█░░░░░░░░░` | Free and Open Source, Distributed, RESTful Search Engine |
+| [**basalt**](https://github.com/jesdga95/basalt) | **0.86** | 4.5k | `██████████` | Local inference engine optimized for NVIDIA Blackwell |
+| [**prettier**](https://github.com/prettier/prettier) | **0.84** | 52.6k | `█░░░░░░░░░` | Prettier is an opinionated code formatter. |
+| [**openworker**](https://github.com/andrewyng/openworker) | **0.80** | 22.1k | `█░░░░░░░░░` | Sin descripción |
+| [**loki**](https://github.com/grafana/loki) | **0.79** | 29.4k | `█░░░░░░░░░` | Like Prometheus, but for logs. |
 
 ---
