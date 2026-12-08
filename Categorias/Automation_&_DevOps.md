@@ -1,8 +1,8 @@
 # 📂 Automation & DevOps
 
 > [!info] Resumen de Categoría
-> **4 proyectos** · ⭐ Mejor score: **0.92** · Estrellas totales: **95.4k**
-> Actualizado: `2026-12-08 16:02`
+> **4 proyectos** · ⭐ Mejor score: **0.73** · Estrellas totales: **344.1k**
+> Actualizado: `2026-07-06 18:15`
 
 ---
 
@@ -10,9 +10,9 @@
 
 | Proyecto | Score | Stars | Momentum | Descripción |
 | :--- | ---: | ---: | ---: | :--- |
-| [**harbor**](https://github.com/goharbor/harbor) | **0.92** | 29.9k | `██████████` | Harbor is a CNCF graduated open-source container registry to manage container images and other… |
-| [**helm**](https://github.com/helm/helm) | **0.91** | 30.7k | `█████████░` | The Kubernetes Package Manager |
-| [**rancher**](https://github.com/rancher/rancher) | **0.86** | 26.2k | `█░░░░░░░░░` | Complete container management platform |
-| [**flux2**](https://github.com/fluxcd/flux2) | **0.76** | 8.6k | `█████████░` | Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit. |
+| [**tradingview-mcp**](https://github.com/tradesdontlie/tradingview-mcp) | **0.73** | 4.2k | `░░░░░░░░░░` | AI-assisted TradingView chart analysis — connect Claude Code to your TradingView Desktop for… |
+| [**n8n**](https://github.com/n8n-io/n8n) | **0.73** | 195.4k | `░░░░░░░░░░` | Fair-code workflow automation platform with native AI capabilities. Combine visual building… |
+| [**uptime-kuma**](https://github.com/louislam/uptime-kuma) | **0.73** | 88.8k | `░░░░░░░░░░` | A fancy self-hosted monitoring tool |
+| [**n8n-workflows**](https://github.com/Zie619/n8n-workflows) | **0.71** | 55.6k | `░░░░░░░░░░` | all of the workflows of n8n i could find (also from the site itself) |
 
 ---
