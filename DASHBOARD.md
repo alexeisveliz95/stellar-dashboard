@@ -1,8 +1,8 @@
 # 🚀 Stellar Content Engine — Dashboard
 
 > [!tip] **Estado del Sistema**
-> 🕒 Última actualización: `2026-12-08 17:58`
-> 📦 **49** proyectos curados en **9** categorías
+> 🕒 Última actualización: `2026-12-09 18:33`
+> 📦 **23** proyectos curados en **9** categorías
 
 ---
 
@@ -12,16 +12,16 @@
 
 | # | Repositorio | ⭐ Stars | 📈 Growth | 🌐 Lang |
 | :---: | :--- | ---: | ---: | :--- |
-| 1 | [**icm-architect**](https://github.com/RinDig/icm-architect) | 9.8k | +1.7k | Python |
-| 2 | [**magnitude**](https://github.com/magnitudedev/magnitude) | 12.7k | +1.4k | Rust |
-| 3 | [**openui**](https://github.com/thesysdev/openui) | 21.3k | +1.2k | TypeScript |
-| 4 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | 9.0k | +713 | Python |
-| 5 | [**basalt**](https://github.com/jesdga95/basalt) | 4.5k | +616 | C++ |
-| 6 | [**OpenCLI**](https://github.com/jackwener/OpenCLI) | 32.6k | +576 | JavaScript |
-| 7 | [**unsloth**](https://github.com/unslothai/unsloth) | 82.4k | +464 | Python |
-| 8 | [**chrome-devtools-mcp**](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 62.1k | +400 | TypeScript |
-| 9 | [**openworker**](https://github.com/andrewyng/openworker) | 22.1k | +241 | Python |
-| 10 | [**ai-engineering-from-scratch**](https://github.com/rohitg00/ai-engineering-from-scratch) | 82.3k | +219 | Python |
+| 1 | [**magnitude**](https://github.com/magnitudedev/magnitude) | 14.5k | +1.6k | Rust |
+| 2 | [**hindsight**](https://github.com/hindsightai/hindsight) | 68.2k | +1.6k | Python |
+| 3 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | 9.7k | +602 | Python |
+| 4 | [**ruflo**](https://github.com/ruvnet/ruflo) | 83.7k | +470 | TypeScript |
+| 5 | [**locally-uncensored**](https://github.com/PurpleDoubleD/locally-uncensored) | 6.1k | +463 | TypeScript |
+| 6 | [**LangBot**](https://github.com/langbot-app/LangBot) | 20.5k | +387 | Python |
+| 7 | [**unsloth**](https://github.com/unslothai/unsloth) | 82.8k | +344 | Python |
+| 8 | [**sellbird**](https://github.com/ethanplusai/sellbird) | 9.6k | +241 | Python |
+| 9 | [**ai-money-maker-handbook**](https://github.com/XiaomingX/ai-money-maker-handbook) | 9.6k | +217 | CSS |
+| 10 | [**elasticsearch**](https://github.com/elastic/elasticsearch) | 79.2k | +196 | Java |
 
 ---
 
@@ -31,16 +31,16 @@
 
 | # | Repositorio | Score | ⭐ Stars | 🏷️ Category |
 | :---: | :--- | ---: | ---: | :--- |
-| 🥇 | [**chrome-devtools-mcp**](https://github.com/ChromeDevTools/chrome-devtools-mcp) | **1.00** | 62.1k | Otros |
-| 🥈 | [**ruflo**](https://github.com/ruvnet/ruflo) | **1.00** | 83.3k | AI & Data Science |
-| 🥉 | [**ai-engineering-from-scratch**](https://github.com/rohitg00/ai-engineering-from-scratch) | **1.00** | 82.3k | AI & Data Science |
-| 4 | [**unsloth**](https://github.com/unslothai/unsloth) | **1.00** | 82.4k | AI & Data Science |
-| 5 | [**OpenCLI**](https://github.com/jackwener/OpenCLI) | **1.00** | 32.6k | AI & Data Science |
-| 6 | [**magnitude**](https://github.com/magnitudedev/magnitude) | **0.97** | 12.7k | PlayStation Homebrew & Linux |
-| 7 | [**icm-architect**](https://github.com/RinDig/icm-architect) | **0.96** | 9.8k | Web Development |
-| 8 | [**openui**](https://github.com/thesysdev/openui) | **0.96** | 21.3k | Otros |
-| 9 | [**node**](https://github.com/nodejs/node) | **0.95** | 123.7k | Python & Backend |
-| 10 | [**harbor**](https://github.com/goharbor/harbor) | **0.92** | 29.9k | Automation & DevOps |
+| 🥇 | [**magnitude**](https://github.com/magnitudedev/magnitude) | **1.00** | 14.5k | PlayStation Homebrew & Linux |
+| 🥈 | [**unsloth**](https://github.com/unslothai/unsloth) | **1.00** | 82.8k | AI & Data Science |
+| 🥉 | [**hindsight**](https://github.com/hindsightai/hindsight) | **1.00** | 68.2k | Otros |
+| 4 | [**ruflo**](https://github.com/ruvnet/ruflo) | **1.00** | 83.7k | AI & Data Science |
+| 5 | [**context-mode**](https://github.com/mksglu/context-mode) | **1.00** | 35.3k | Automation & DevOps |
+| 6 | [**locally-uncensored**](https://github.com/PurpleDoubleD/locally-uncensored) | **1.00** | 6.1k | Automation & DevOps |
+| 7 | [**LangBot**](https://github.com/langbot-app/LangBot) | **1.00** | 20.5k | Mobile Development |
+| 8 | [**rancher**](https://github.com/rancher/rancher) | **0.99** | 26.3k | Automation & DevOps |
+| 9 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | **0.98** | 9.7k | PlayStation Homebrew & Linux |
+| 10 | [**elasticsearch**](https://github.com/elastic/elasticsearch) | **0.96** | 79.2k | Otros |
 
 ---
 
@@ -87,12 +87,12 @@
 
 | Categoría | Proyectos | Mejor Score |
 | :--- | ---: | ---: |
-| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 21 | **0.78** |
-| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 4 | **0.73** |
+| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 3 | **1.00** |
+| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 3 | **1.00** |
 | [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 5 | **0.75** |
-| [**Mobile Development**](Categorias/Mobile_Development.md) | 5 | **0.50** |
-| [**Otros**](Categorias/Otros.md) | 6 | **0.83** |
-| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **0.34** |
+| [**Mobile Development**](Categorias/Mobile_Development.md) | 1 | **1.00** |
+| [**Otros**](Categorias/Otros.md) | 3 | **1.00** |
+| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **1.00** |
 | [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.40** |
 | [**Web Development**](Categorias/Web_Development.md) | 1 | **0.80** |
 | [**Web3 & Blockchain**](Categorias/Web3_&_Blockchain.md) | 4 | **0.50** |

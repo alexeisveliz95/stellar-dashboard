@@ -464,3 +464,6 @@
 | 2026-12-08 | **1** | [icm-architect](https://github.com/RinDig/icm-architect) | +1704 | 9.8k | `0.96` |
 | 2026-12-08 | **2** | [magnitude](https://github.com/magnitudedev/magnitude) | +1416 | 12.7k | `0.97` |
 | 2026-12-08 | **3** | [openui](https://github.com/thesysdev/openui) | +1182 | 21.3k | `0.96` |
+| 2026-12-09 | **1** | [magnitude](https://github.com/magnitudedev/magnitude) | +1585 | 14.5k | `1.00` |
+| 2026-12-09 | **2** | [hindsight](https://github.com/hindsightai/hindsight) | +1563 | 68.2k | `1.00` |
+| 2026-12-09 | **3** | [Decepticon](https://github.com/BitterSecurity/Decepticon) | +602 | 9.7k | `0.98` |
