@@ -1,116 +1,29 @@
 [
   {
-    "id": "github_trending_ChromeDevTools_chrome-devtools-mcp",
-    "name": "ChromeDevTools/chrome-devtools-mcp",
-    "description": "Chrome DevTools for coding agents",
-    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-    "stars": 62088,
-    "growth": 400,
+    "id": "github_trending_magnitudedev_magnitude",
+    "name": "magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "stars": 14488,
+    "growth": 1585,
     "score": 1.0,
     "categories": [
-      "Otros"
+      "PlayStation Homebrew & Linux"
     ],
     "source": "github_trending",
-    "language": "TypeScript",
-    "raw_topics": [
-      "browser",
-      "chrome",
-      "chrome-devtools",
-      "debugging",
-      "devtools",
-      "mcp",
-      "mcp-server",
-      "puppeteer"
+    "language": "Rust",
+    "tags": [
+      "nlp:playstation-homebrew-linux"
     ],
     "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_ruvnet_ruflo",
-    "name": "ruvnet/ruflo",
-    "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-    "url": "https://github.com/ruvnet/ruflo",
-    "stars": 83267,
-    "growth": 135,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "TypeScript",
-    "tags": [
-      "nlp:ai-data-science"
-    ],
-    "raw_topics": [
-      "agent-memory",
-      "agent-orchestration",
-      "agentic-ai",
-      "agentic-workflow",
-      "ai-agents",
-      "autonomous-agents",
-      "claude",
-      "claude-code",
-      "codex",
-      "hnsw",
-      "mcp",
-      "mcp-server",
-      "multi-agent",
-      "multi-agent-systems",
-      "plugins",
-      "rvf",
-      "swarm",
-      "swarm-intelligence",
-      "typescript",
-      "vector-search"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_rohitg00_ai-engineering-from-scratch",
-    "name": "rohitg00/ai-engineering-from-scratch",
-    "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-    "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-    "stars": 82251,
-    "growth": 219,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "ai"
-    ],
-    "raw_topics": [
-      "agents",
-      "ai",
-      "ai-agents",
-      "ai-engineering",
-      "computer-vision",
-      "course",
-      "deep-learning",
-      "dsh",
-      "from-scratch",
-      "generative-ai",
-      "llm",
-      "machine-learning",
-      "mcp",
-      "python",
-      "rea",
-      "reinforcement-learning",
-      "rust",
-      "transformers",
-      "tutorial",
-      "typescript"
-    ],
-    "raw_license": "MIT"
   },
   {
     "id": "github_trending_unslothai_unsloth",
     "name": "unslothai/unsloth",
     "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
     "url": "https://github.com/unslothai/unsloth",
-    "stars": 82421,
-    "growth": 464,
+    "stars": 82788,
+    "growth": 344,
     "score": 1.0,
     "categories": [
       "AI & Data Science"
@@ -145,173 +58,194 @@
     "raw_license": "Apache-2.0"
   },
   {
-    "id": "github_trending_jackwener_OpenCLI",
-    "name": "jackwener/OpenCLI",
-    "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-    "url": "https://github.com/jackwener/OpenCLI",
-    "stars": 32633,
-    "growth": 576,
+    "id": "github_trending_hindsightai_hindsight",
+    "name": "hindsightai/hindsight",
+    "description": "Hindsight: Agent Memory That Learns",
+    "url": "https://github.com/hindsightai/hindsight",
+    "stars": 68205,
+    "growth": 1563,
+    "score": 1.0,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "raw_topics": [
+      "agentic-ai",
+      "agents",
+      "ai-memory",
+      "memory"
+    ],
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_ruvnet_ruflo",
+    "name": "ruvnet/ruflo",
+    "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+    "url": "https://github.com/ruvnet/ruflo",
+    "stars": 83732,
+    "growth": 470,
     "score": 1.0,
     "categories": [
       "AI & Data Science"
     ],
     "source": "github_trending",
-    "language": "JavaScript",
-    "tags": [
-      "ai"
-    ],
-    "raw_topics": [
-      "agent-browser",
-      "ai-agent",
-      "ai-agents",
-      "ai-tools",
-      "automation",
-      "browser-automation",
-      "browser-use",
-      "chrome-extension",
-      "claude-code",
-      "cli",
-      "cursor",
-      "developer-tools",
-      "mcp",
-      "opencli",
-      "playwright",
-      "web-automation"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_magnitudedev_magnitude",
-    "name": "magnitudedev/magnitude",
-    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-    "url": "https://github.com/magnitudedev/magnitude",
-    "stars": 12693,
-    "growth": 1416,
-    "score": 0.9741,
-    "categories": [
-      "PlayStation Homebrew & Linux"
-    ],
-    "source": "github_trending",
-    "language": "Rust",
-    "tags": [
-      "nlp:playstation-homebrew-linux"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_RinDig_icm-architect",
-    "name": "RinDig/icm-architect",
-    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-    "url": "https://github.com/RinDig/icm-architect",
-    "stars": 9760,
-    "growth": 1704,
-    "score": 0.9645,
-    "categories": [
-      "Web Development"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "nlp:web-development"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_thesysdev_openui",
-    "name": "thesysdev/openui",
-    "description": "The Open Standard for Generative UI",
-    "url": "https://github.com/thesysdev/openui",
-    "stars": 21301,
-    "growth": 1182,
-    "score": 0.9642,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
     "language": "TypeScript",
+    "tags": [
+      "nlp:ai-data-science"
+    ],
     "raw_topics": [
-      "ag-ui",
-      "agent",
-      "agents",
-      "ai",
-      "generative-ui",
-      "javascript",
-      "langchain",
-      "llm",
-      "mastra",
-      "react"
+      "agent-memory",
+      "agent-orchestration",
+      "agentic-ai",
+      "agentic-workflow",
+      "ai-agents",
+      "autonomous-agents",
+      "claude",
+      "claude-code",
+      "codex",
+      "hnsw",
+      "mcp",
+      "mcp-server",
+      "multi-agent",
+      "multi-agent-systems",
+      "plugins",
+      "rvf",
+      "swarm",
+      "swarm-intelligence",
+      "typescript",
+      "vector-search"
     ],
     "raw_license": "MIT"
   },
   {
-    "id": "github_trending_nodejs_node",
-    "name": "nodejs/node",
-    "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-    "url": "https://github.com/nodejs/node",
-    "stars": 123695,
-    "growth": 79,
-    "score": 0.9495,
+    "id": "github_trending_mksglu_context-mode",
+    "name": "mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "url": "https://github.com/mksglu/context-mode",
+    "stars": 35314,
+    "growth": 175,
+    "score": 1.0,
     "categories": [
-      "Python & Backend"
+      "Automation & DevOps"
     ],
     "source": "github_trending",
     "language": "JavaScript",
     "tags": [
-      "nlp:python-backend"
+      "cli"
     ],
     "raw_topics": [
-      "javascript",
-      "js",
-      "linux",
-      "macos",
-      "mit",
-      "node",
-      "nodejs",
-      "runtime",
-      "windows"
+      "antigravity",
+      "claude",
+      "claude-code",
+      "claude-code-hooks",
+      "claude-code-plugins",
+      "claude-code-skill",
+      "codex",
+      "codex-cli",
+      "context-mode",
+      "copilot",
+      "cursor-plugin",
+      "kiro",
+      "mcp",
+      "mcp-server",
+      "mcp-tools",
+      "openclaw",
+      "opencode",
+      "pi-agent",
+      "skills",
+      "zed-extension"
     ],
     "raw_license": "NOASSERTION"
   },
   {
-    "id": "github_trending_goharbor_harbor",
-    "name": "goharbor/harbor",
-    "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
-    "url": "https://github.com/goharbor/harbor",
-    "stars": 29945,
-    "growth": 22,
-    "score": 0.9182,
+    "id": "github_trending_PurpleDoubleD_locally-uncensored",
+    "name": "PurpleDoubleD/locally-uncensored",
+    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+    "stars": 6106,
+    "growth": 463,
+    "score": 1.0,
     "categories": [
       "Automation & DevOps"
     ],
     "source": "github_trending",
-    "language": "Go",
+    "language": "TypeScript",
     "tags": [
       "nlp:automation-devops"
     ],
     "raw_topics": [
-      "cloud-native",
-      "cncf",
-      "cncf-project",
-      "container",
-      "container-management",
-      "container-registry",
-      "containers",
-      "docker",
-      "hacktoberfest",
-      "helm",
-      "kubernetes",
-      "registry"
+      "agent",
+      "ai-chat",
+      "ai-studio",
+      "all-in-one",
+      "coding-agent",
+      "desktop-app",
+      "flux",
+      "image-generation",
+      "linux",
+      "llm",
+      "local-ai",
+      "local-llm",
+      "open-source",
+      "privacy",
+      "self-hosted",
+      "stable-diffusion",
+      "uncensored",
+      "uncensored-ai",
+      "video-generation",
+      "windows"
+    ],
+    "raw_license": "AGPL-3.0"
+  },
+  {
+    "id": "github_trending_langbot-app_LangBot",
+    "name": "langbot-app/LangBot",
+    "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+    "url": "https://github.com/langbot-app/LangBot",
+    "stars": 20476,
+    "growth": 387,
+    "score": 1.0,
+    "categories": [
+      "Mobile Development"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "nlp:mobile-development"
+    ],
+    "raw_topics": [
+      "agent",
+      "coze",
+      "deepseek",
+      "dify",
+      "dingtalk",
+      "discord",
+      "feishu",
+      "kook",
+      "langbot",
+      "lark",
+      "line",
+      "llm",
+      "n8n",
+      "ollama",
+      "openai",
+      "plugins",
+      "qq",
+      "rag",
+      "telegram",
+      "wechat"
     ],
     "raw_license": "Apache-2.0"
   },
   {
-    "id": "github_trending_helm_helm",
-    "name": "helm/helm",
-    "description": "The Kubernetes Package Manager",
-    "url": "https://github.com/helm/helm",
-    "stars": 30678,
-    "growth": 17,
-    "score": 0.91,
+    "id": "github_trending_rancher_rancher",
+    "name": "rancher/rancher",
+    "description": "Complete container management platform",
+    "url": "https://github.com/rancher/rancher",
+    "stars": 26344,
+    "growth": 168,
+    "score": 0.9895,
     "categories": [
       "Automation & DevOps"
     ],
@@ -321,11 +255,12 @@
       "nlp:automation-devops"
     ],
     "raw_topics": [
-      "chart",
-      "charts",
-      "cncf",
-      "helm",
-      "kubernetes"
+      "cattle",
+      "containers",
+      "docker",
+      "kubernetes",
+      "orchestration",
+      "rancher"
     ],
     "raw_license": "Apache-2.0"
   },
@@ -334,9 +269,9 @@
     "name": "BitterSecurity/Decepticon",
     "description": "Autonomous Hacking Agent for Red Team",
     "url": "https://github.com/BitterSecurity/Decepticon",
-    "stars": 9020,
-    "growth": 713,
-    "score": 0.9088,
+    "stars": 9728,
+    "growth": 602,
+    "score": 0.9846,
     "categories": [
       "PlayStation Homebrew & Linux"
     ],
@@ -362,37 +297,13 @@
     "raw_license": "Apache-2.0"
   },
   {
-    "id": "github_trending_prometheus_prometheus",
-    "name": "prometheus/prometheus",
-    "description": "The Prometheus monitoring system and time series database.",
-    "url": "https://github.com/prometheus/prometheus",
-    "stars": 68345,
-    "growth": 42,
-    "score": 0.8796,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "Go",
-    "raw_topics": [
-      "alerting",
-      "graphing",
-      "hacktoberfest",
-      "metrics",
-      "monitoring",
-      "prometheus",
-      "time-series"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
     "id": "github_trending_elastic_elasticsearch",
     "name": "elastic/elasticsearch",
     "description": "Free and Open Source, Distributed, RESTful Search Engine",
     "url": "https://github.com/elastic/elasticsearch",
-    "stars": 79039,
-    "growth": 40,
-    "score": 0.8729,
+    "stars": 79176,
+    "growth": 196,
+    "score": 0.9582,
     "categories": [
       "Otros"
     ],
@@ -406,169 +317,59 @@
     "raw_license": "NOASSERTION"
   },
   {
-    "id": "github_trending_jesdga95_basalt",
-    "name": "jesdga95/basalt",
-    "description": "Local inference engine optimized for NVIDIA Blackwell",
-    "url": "https://github.com/jesdga95/basalt",
-    "stars": 4455,
-    "growth": 616,
-    "score": 0.8647,
+    "id": "github_trending_XiaomingX_ai-money-maker-handbook",
+    "name": "XiaomingX/ai-money-maker-handbook",
+    "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+    "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+    "stars": 9568,
+    "growth": 217,
+    "score": 0.9402,
     "categories": [
-      "Otros"
+      "AI & Data Science"
     ],
     "source": "github_trending",
-    "language": "C++",
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_rancher_rancher",
-    "name": "rancher/rancher",
-    "description": "Complete container management platform",
-    "url": "https://github.com/rancher/rancher",
-    "stars": 26169,
-    "growth": 2,
-    "score": 0.8596,
-    "categories": [
-      "Automation & DevOps"
-    ],
-    "source": "github_trending",
-    "language": "Go",
+    "language": "CSS",
     "tags": [
-      "nlp:automation-devops"
+      "ai"
     ],
     "raw_topics": [
-      "cattle",
-      "containers",
-      "docker",
-      "kubernetes",
-      "orchestration",
-      "rancher"
+      "awesome",
+      "jobleap"
     ],
     "raw_license": "Apache-2.0"
   },
   {
-    "id": "github_trending_prettier_prettier",
-    "name": "prettier/prettier",
-    "description": "Prettier is an opinionated code formatter.",
-    "url": "https://github.com/prettier/prettier",
-    "stars": 52578,
-    "growth": 17,
-    "score": 0.8385,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "JavaScript",
-    "raw_topics": [
-      "angular",
-      "ast",
-      "css",
-      "flow",
-      "formatter",
-      "graphql",
-      "html",
-      "javascript",
-      "json",
-      "jsx",
-      "less",
-      "markdown",
-      "prettier",
-      "printer",
-      "scss",
-      "typescript",
-      "vue",
-      "yaml"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_andrewyng_openworker",
-    "name": "andrewyng/openworker",
-    "description": "",
-    "url": "https://github.com/andrewyng/openworker",
-    "stars": 22067,
+    "id": "github_trending_ethanplusai_sellbird",
+    "name": "ethanplusai/sellbird",
+    "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+    "url": "https://github.com/ethanplusai/sellbird",
+    "stars": 9604,
     "growth": 241,
-    "score": 0.7956,
+    "score": 0.8574,
     "categories": [
       "Otros"
     ],
     "source": "github_trending",
     "language": "Python",
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_grafana_loki",
-    "name": "grafana/loki",
-    "description": "Like Prometheus, but for logs.",
-    "url": "https://github.com/grafana/loki",
-    "stars": 29449,
-    "growth": 28,
-    "score": 0.7869,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "Go",
     "raw_topics": [
-      "cloudnative",
-      "grafana",
-      "hacktoberfest",
-      "logging",
-      "loki",
-      "prometheus"
+      "ai-agent",
+      "autonomous-agent",
+      "claude",
+      "claude-code",
+      "codex",
+      "cold-email",
+      "email-verification",
+      "grok",
+      "grok-bot",
+      "harvey",
+      "lead-generation",
+      "outreach",
+      "prospecting",
+      "python",
+      "sales-agent",
+      "sales-automation",
+      "sellbird"
     ],
     "raw_license": "AGPL-3.0"
-  },
-  {
-    "id": "github_trending_fluxcd_flux2",
-    "name": "fluxcd/flux2",
-    "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
-    "url": "https://github.com/fluxcd/flux2",
-    "stars": 8632,
-    "growth": 5,
-    "score": 0.7611,
-    "categories": [
-      "Automation & DevOps"
-    ],
-    "source": "github_trending",
-    "language": "Go",
-    "tags": [
-      "nlp:automation-devops"
-    ],
-    "raw_topics": [
-      "continuous-delivery",
-      "gitops",
-      "gitops-toolkit",
-      "helm",
-      "kubernetes",
-      "kustomize"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_zeux_meshoptimizer",
-    "name": "zeux/meshoptimizer",
-    "description": "Mesh optimization library that makes meshes smaller and faster to render",
-    "url": "https://github.com/zeux/meshoptimizer",
-    "stars": 9251,
-    "growth": 60,
-    "score": 0.6976,
-    "categories": [
-      "Web Development"
-    ],
-    "source": "github_trending",
-    "language": "C++",
-    "tags": [
-      "nlp:web-development"
-    ],
-    "raw_topics": [
-      "compression",
-      "gltf",
-      "gpu",
-      "mesh-processing",
-      "optimization",
-      "simplification"
-    ],
-    "raw_license": "MIT"
   }
 ]
