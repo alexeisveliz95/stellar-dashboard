@@ -467,3 +467,6 @@
 | 2026-12-09 | **1** | [magnitude](https://github.com/magnitudedev/magnitude) | +1585 | 14.5k | `1.00` |
 | 2026-12-09 | **2** | [hindsight](https://github.com/hindsightai/hindsight) | +1563 | 68.2k | `1.00` |
 | 2026-12-09 | **3** | [Decepticon](https://github.com/BitterSecurity/Decepticon) | +602 | 9.7k | `0.98` |
+| 2026-12-10 | **1** | [hindsight](https://github.com/hindsightai/hindsight) | +2236 | 69.6k | `1.00` |
+| 2026-12-10 | **2** | [magnitude](https://github.com/magnitudedev/magnitude) | +1750 | 16.2k | `1.00` |
+| 2026-12-10 | **3** | [ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | +1193 | 10.9k | `1.00` |

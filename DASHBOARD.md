@@ -1,8 +1,8 @@
 # 🚀 Stellar Content Engine — Dashboard
 
 > [!tip] **Estado del Sistema**
-> 🕒 Última actualización: `2026-12-09 20:23`
-> 📦 **49** proyectos curados en **9** categorías
+> 🕒 Última actualización: `2026-12-10 20:26`
+> 📦 **22** proyectos curados en **9** categorías
 
 ---
 
@@ -12,16 +12,16 @@
 
 | # | Repositorio | ⭐ Stars | 📈 Growth | 🌐 Lang |
 | :---: | :--- | ---: | ---: | :--- |
-| 1 | [**magnitude**](https://github.com/magnitudedev/magnitude) | 14.5k | +1.6k | Rust |
-| 2 | [**hindsight**](https://github.com/hindsightai/hindsight) | 68.2k | +1.6k | Python |
-| 3 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | 9.7k | +602 | Python |
-| 4 | [**ruflo**](https://github.com/ruvnet/ruflo) | 83.7k | +470 | TypeScript |
-| 5 | [**locally-uncensored**](https://github.com/PurpleDoubleD/locally-uncensored) | 6.1k | +463 | TypeScript |
-| 6 | [**LangBot**](https://github.com/langbot-app/LangBot) | 20.5k | +387 | Python |
-| 7 | [**unsloth**](https://github.com/unslothai/unsloth) | 82.8k | +344 | Python |
-| 8 | [**sellbird**](https://github.com/ethanplusai/sellbird) | 9.6k | +241 | Python |
-| 9 | [**ai-money-maker-handbook**](https://github.com/XiaomingX/ai-money-maker-handbook) | 9.6k | +217 | CSS |
-| 10 | [**elasticsearch**](https://github.com/elastic/elasticsearch) | 79.2k | +196 | Java |
+| 1 | [**hindsight**](https://github.com/hindsightai/hindsight) | 69.6k | +2.2k | Python |
+| 2 | [**magnitude**](https://github.com/magnitudedev/magnitude) | 16.2k | +1.8k | Rust |
+| 3 | [**ai-money-maker-handbook**](https://github.com/XiaomingX/ai-money-maker-handbook) | 10.9k | +1.2k | CSS |
+| 4 | [**locally-uncensored**](https://github.com/PurpleDoubleD/locally-uncensored) | 7.2k | +1.1k | TypeScript |
+| 5 | [**gpui**](https://github.com/zed-industries/gpui) | 4.4k | +918 | Rust |
+| 6 | [**LangBot**](https://github.com/langbot-app/LangBot) | 21.6k | +845 | Python |
+| 7 | [**context-mode**](https://github.com/mksglu/context-mode) | 35.8k | +438 | JavaScript |
+| 8 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | 270.1k | +376 | Python |
+| 9 | [**worldmonitor**](https://github.com/koala73/worldmonitor) | 92.2k | +357 | TypeScript |
+| 10 | [**elasticsearch**](https://github.com/elastic/elasticsearch) | 79.4k | +233 | Java |
 
 ---
 
@@ -31,16 +31,16 @@
 
 | # | Repositorio | Score | ⭐ Stars | 🏷️ Category |
 | :---: | :--- | ---: | ---: | :--- |
-| 🥇 | [**magnitude**](https://github.com/magnitudedev/magnitude) | **1.00** | 14.5k | PlayStation Homebrew & Linux |
-| 🥈 | [**unsloth**](https://github.com/unslothai/unsloth) | **1.00** | 82.8k | AI & Data Science |
-| 🥉 | [**hindsight**](https://github.com/hindsightai/hindsight) | **1.00** | 68.2k | Otros |
-| 4 | [**ruflo**](https://github.com/ruvnet/ruflo) | **1.00** | 83.7k | AI & Data Science |
-| 5 | [**context-mode**](https://github.com/mksglu/context-mode) | **1.00** | 35.3k | Automation & DevOps |
-| 6 | [**locally-uncensored**](https://github.com/PurpleDoubleD/locally-uncensored) | **1.00** | 6.1k | Automation & DevOps |
-| 7 | [**LangBot**](https://github.com/langbot-app/LangBot) | **1.00** | 20.5k | Mobile Development |
-| 8 | [**rancher**](https://github.com/rancher/rancher) | **0.99** | 26.3k | Automation & DevOps |
-| 9 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | **0.98** | 9.7k | PlayStation Homebrew & Linux |
-| 10 | [**elasticsearch**](https://github.com/elastic/elasticsearch) | **0.96** | 79.2k | Otros |
+| 🥇 | [**LangBot**](https://github.com/langbot-app/LangBot) | **1.00** | 21.6k | AI & Data Science |
+| 🥈 | [**magnitude**](https://github.com/magnitudedev/magnitude) | **1.00** | 16.2k | PlayStation Homebrew & Linux |
+| 🥉 | [**context-mode**](https://github.com/mksglu/context-mode) | **1.00** | 35.8k | Automation & DevOps |
+| 4 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | **1.00** | 270.1k | Otros |
+| 5 | [**hindsight**](https://github.com/hindsightai/hindsight) | **1.00** | 69.6k | Otros |
+| 6 | [**ai-money-maker-handbook**](https://github.com/XiaomingX/ai-money-maker-handbook) | **1.00** | 10.9k | AI & Data Science |
+| 7 | [**worldmonitor**](https://github.com/koala73/worldmonitor) | **1.00** | 92.2k | Python & Backend |
+| 8 | [**locally-uncensored**](https://github.com/PurpleDoubleD/locally-uncensored) | **1.00** | 7.2k | Automation & DevOps |
+| 9 | [**elasticsearch**](https://github.com/elastic/elasticsearch) | **0.98** | 79.4k | Otros |
+| 10 | [**gpui**](https://github.com/zed-industries/gpui) | **0.92** | 4.4k | Mobile Development |
 
 ---
 
@@ -87,13 +87,13 @@
 
 | Categoría | Proyectos | Mejor Score |
 | :--- | ---: | ---: |
-| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 21 | **0.78** |
-| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 4 | **0.73** |
+| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 4 | **1.00** |
+| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 2 | **1.00** |
 | [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 5 | **0.75** |
-| [**Mobile Development**](Categorias/Mobile_Development.md) | 5 | **0.50** |
-| [**Otros**](Categorias/Otros.md) | 6 | **0.83** |
-| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **0.34** |
-| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.40** |
+| [**Mobile Development**](Categorias/Mobile_Development.md) | 1 | **0.92** |
+| [**Otros**](Categorias/Otros.md) | 3 | **1.00** |
+| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 1 | **1.00** |
+| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **1.00** |
 | [**Web Development**](Categorias/Web_Development.md) | 1 | **0.80** |
 | [**Web3 & Blockchain**](Categorias/Web3_&_Blockchain.md) | 4 | **0.50** |
 
