@@ -470,3 +470,6 @@
 | 2026-12-10 | **1** | [hindsight](https://github.com/hindsightai/hindsight) | +2236 | 69.6k | `1.00` |
 | 2026-12-10 | **2** | [magnitude](https://github.com/magnitudedev/magnitude) | +1750 | 16.2k | `1.00` |
 | 2026-12-10 | **3** | [ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | +1193 | 10.9k | `1.00` |
+| 2026-12-11 | **1** | [LangBot](https://github.com/langbot-app/LangBot) | +1555 | 23.0k | `1.00` |
+| 2026-12-11 | **2** | [ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | +1312 | 12.1k | `1.00` |
+| 2026-12-11 | **3** | [hindsight](https://github.com/hindsightai/hindsight) | +1288 | 70.7k | `1.00` |
