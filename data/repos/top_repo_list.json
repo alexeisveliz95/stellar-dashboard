@@ -4,8 +4,8 @@
     "name": "mksglu/context-mode",
     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "url": "https://github.com/mksglu/context-mode",
-    "stars": 36641,
-    "growth": 469,
+    "stars": 37765,
+    "growth": 1273,
     "score": 1.0,
     "categories": [
       "Automation & DevOps"
@@ -40,30 +40,12 @@
     "raw_license": "NOASSERTION"
   },
   {
-    "id": "github_trending_cloudflare_security-audit-skill",
-    "name": "cloudflare/security-audit-skill",
-    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-    "url": "https://github.com/cloudflare/security-audit-skill",
-    "stars": 85052,
-    "growth": 453,
-    "score": 1.0,
-    "categories": [
-      "Cybersecurity & Hacking"
-    ],
-    "source": "github_trending",
-    "language": "JavaScript",
-    "tags": [
-      "nlp:cybersecurity-hacking"
-    ],
-    "raw_license": "MIT"
-  },
-  {
     "id": "github_trending_langbot-app_LangBot",
     "name": "langbot-app/LangBot",
-    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
     "url": "https://github.com/langbot-app/LangBot",
-    "stars": 22961,
-    "growth": 1555,
+    "stars": 23819,
+    "growth": 926,
     "score": 1.0,
     "categories": [
       "AI & Data Science"
@@ -98,12 +80,70 @@
     "raw_license": "Apache-2.0"
   },
   {
+    "id": "github_trending_BaaRai_ARTEX",
+    "name": "BaaRai/ARTEX",
+    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "stars": 38971,
+    "growth": 1068,
+    "score": 1.0,
+    "categories": [
+      "Cybersecurity & Hacking"
+    ],
+    "source": "github_trending",
+    "language": "Go",
+    "tags": [
+      "nlp:cybersecurity-hacking"
+    ],
+    "raw_topics": [
+      "ai",
+      "ai-agents",
+      "artex",
+      "autonomous-agents",
+      "bug-bounty",
+      "docker",
+      "golang",
+      "linux",
+      "llm",
+      "mcp",
+      "nextjs",
+      "penetration-testing",
+      "pentest",
+      "postgresql",
+      "rea",
+      "red-team",
+      "security",
+      "security-automation",
+      "sqlite",
+      "typescript"
+    ],
+    "raw_license": "AGPL-3.0"
+  },
+  {
+    "id": "github_trending_cloudflare_security-audit-skill",
+    "name": "cloudflare/security-audit-skill",
+    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "url": "https://github.com/cloudflare/security-audit-skill",
+    "stars": 86159,
+    "growth": 1418,
+    "score": 1.0,
+    "categories": [
+      "Cybersecurity & Hacking"
+    ],
+    "source": "github_trending",
+    "language": "JavaScript",
+    "tags": [
+      "nlp:cybersecurity-hacking"
+    ],
+    "raw_license": "MIT"
+  },
+  {
     "id": "github_trending_koala73_worldmonitor",
     "name": "koala73/worldmonitor",
     "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
     "url": "https://github.com/koala73/worldmonitor",
-    "stars": 92870,
-    "growth": 673,
+    "stars": 93424,
+    "growth": 608,
     "score": 1.0,
     "categories": [
       "Python & Backend"
@@ -131,41 +171,12 @@
     "raw_license": "AGPL-3.0"
   },
   {
-    "id": "github_trending_KKKKhazix_khazix-skills",
-    "name": "KKKKhazix/khazix-skills",
-    "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-    "url": "https://github.com/KKKKhazix/khazix-skills",
-    "stars": 23433,
-    "growth": 175,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "ai"
-    ],
-    "raw_topics": [
-      "agent-skills",
-      "ai-agents",
-      "claude",
-      "claude-code",
-      "codex",
-      "developer-tools",
-      "llm",
-      "skills",
-      "vibe-coding"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_hindsightai_hindsight",
-    "name": "hindsightai/hindsight",
-    "description": "Hindsight: Agent Memory That Learns",
-    "url": "https://github.com/hindsightai/hindsight",
-    "stars": 70749,
-    "growth": 1288,
+    "id": "github_trending_NousResearch_hermes-agent",
+    "name": "NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "stars": 271041,
+    "growth": 336,
     "score": 1.0,
     "categories": [
       "Otros"
@@ -173,43 +184,29 @@
     "source": "github_trending",
     "language": "Python",
     "raw_topics": [
-      "agentic-ai",
-      "agents",
-      "ai-memory",
-      "memory"
+      "ai",
+      "ai-agent",
+      "ai-agents",
+      "anthropic",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "codex",
+      "hermes",
+      "hermes-agent",
+      "llm",
+      "nous-research",
+      "openai"
     ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_MiniMax-AI_minimax-code",
-    "name": "MiniMax-AI/minimax-code",
-    "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-    "url": "https://github.com/MiniMax-AI/minimax-code",
-    "stars": 3302,
-    "growth": 413,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "TypeScript",
-    "tags": [
-      "nlp:ai-data-science"
-    ],
-    "raw_topics": [
-      "coding-agents",
-      "harness",
-      "minimax"
-    ],
-    "raw_license": "MIT"
+    "raw_license": "NOASSERTION"
   },
   {
     "id": "github_trending_DietrichGebert_ponytail",
     "name": "DietrichGebert/ponytail",
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "url": "https://github.com/DietrichGebert/ponytail",
-    "stars": 209262,
-    "growth": 645,
+    "stars": 210406,
+    "growth": 1110,
     "score": 1.0,
     "categories": [
       "AI & Data Science"
@@ -234,61 +231,85 @@
     "raw_license": "MIT"
   },
   {
-    "id": "github_trending_XiaomingX_ai-money-maker-handbook",
-    "name": "XiaomingX/ai-money-maker-handbook",
-    "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-    "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-    "stars": 12070,
-    "growth": 1312,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "CSS",
-    "tags": [
-      "ai"
-    ],
-    "raw_topics": [
-      "awesome",
-      "jobleap"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_xtool-org_xtool",
-    "name": "xtool-org/xtool",
-    "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
-    "url": "https://github.com/xtool-org/xtool",
-    "stars": 17407,
-    "growth": 531,
+    "id": "github_trending_twobirdsfly_Hentai-Park",
+    "name": "twobirdsfly/Hentai-Park",
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "url": "https://github.com/twobirdsfly/Hentai-Park",
+    "stars": 9682,
+    "growth": 1638,
     "score": 1.0,
     "categories": [
       "Mobile Development"
     ],
     "source": "github_trending",
-    "language": "Swift",
+    "language": "TypeScript",
     "tags": [
       "nlp:mobile-development"
     ],
+    "raw_license": "AGPL-3.0"
+  },
+  {
+    "id": "github_trending_CopilotKit_OpenBot",
+    "name": "CopilotKit/OpenBot",
+    "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+    "url": "https://github.com/CopilotKit/OpenBot",
+    "stars": 15461,
+    "growth": 223,
+    "score": 0.9876,
+    "categories": [
+      "AI & Data Science"
+    ],
+    "source": "github_trending",
+    "language": "TypeScript",
+    "tags": [
+      "nlp:ai-data-science"
+    ],
     "raw_topics": [
-      "ios",
-      "linux",
-      "swift",
-      "swift-package-manager",
-      "windows",
-      "xcode"
+      "ag-ui",
+      "agent-governance",
+      "ai-agents",
+      "browser-automation",
+      "copilotkit",
+      "generative-ui",
+      "mcp"
     ],
     "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_weave-os_router",
+    "name": "weave-os/router",
+    "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+    "url": "https://github.com/weave-os/router",
+    "stars": 6240,
+    "growth": 293,
+    "score": 0.955,
+    "categories": [
+      "AI & Data Science"
+    ],
+    "source": "github_trending",
+    "language": "Go",
+    "tags": [
+      "nlp:ai-data-science"
+    ],
+    "raw_topics": [
+      "agentic-coding",
+      "ai-gateway",
+      "anthropic",
+      "claude-code",
+      "codex",
+      "model-router",
+      "openai-compatible"
+    ],
+    "raw_license": "Apache-2.0"
   },
   {
     "id": "github_trending_zed-industries_gpui",
     "name": "zed-industries/gpui",
     "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
     "url": "https://github.com/zed-industries/gpui",
-    "stars": 5330,
-    "growth": 1078,
-    "score": 0.9252,
+    "stars": 5906,
+    "growth": 648,
+    "score": 0.9382,
     "categories": [
       "Mobile Development"
     ],
@@ -312,97 +333,13 @@
     "raw_license": "NOASSERTION"
   },
   {
-    "id": "github_trending_MervinPraison_PraisonAI",
-    "name": "MervinPraison/PraisonAI",
-    "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-    "url": "https://github.com/MervinPraison/PraisonAI",
-    "stars": 10020,
-    "growth": 24,
-    "score": 0.8822,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "nlp:ai-data-science"
-    ],
-    "raw_topics": [
-      "agents",
-      "ai",
-      "ai-agent-framework",
-      "ai-agent-sdk",
-      "ai-agents",
-      "ai-agents-sdk",
-      "aiagents",
-      "air-gapped",
-      "framework",
-      "llm",
-      "multi-agent",
-      "multi-agent-system",
-      "multi-agents",
-      "on-premise",
-      "openclaw",
-      "private-ai",
-      "python",
-      "regulated-industries",
-      "self-hosted"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_weave-os_router",
-    "name": "weave-os/router",
-    "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-    "url": "https://github.com/weave-os/router",
-    "stars": 5981,
-    "growth": 93,
-    "score": 0.8777,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Go",
-    "tags": [
-      "nlp:ai-data-science"
-    ],
-    "raw_topics": [
-      "agentic-coding",
-      "ai-gateway",
-      "anthropic",
-      "claude-code",
-      "codex",
-      "model-router",
-      "openai-compatible"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_forcedotcom_sf-skills",
-    "name": "forcedotcom/sf-skills",
-    "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-    "url": "https://github.com/forcedotcom/sf-skills",
-    "stars": 1492,
-    "growth": 213,
-    "score": 0.8672,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "ai"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
     "id": "github_trending_PathOfBuildingCommunity_PathOfBuilding-PoE2",
     "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
     "description": "",
     "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-    "stars": 2081,
-    "growth": 47,
-    "score": 0.6252,
+    "stars": 2176,
+    "growth": 108,
+    "score": 0.6427,
     "categories": [
       "Otros"
     ],
