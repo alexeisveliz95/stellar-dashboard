@@ -473,3 +473,6 @@
 | 2026-12-11 | **1** | [LangBot](https://github.com/langbot-app/LangBot) | +1555 | 23.0k | `1.00` |
 | 2026-12-11 | **2** | [ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | +1312 | 12.1k | `1.00` |
 | 2026-12-11 | **3** | [hindsight](https://github.com/hindsightai/hindsight) | +1288 | 70.7k | `1.00` |
+| 2026-12-12 | **1** | [Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | +1638 | 9.7k | `1.00` |
+| 2026-12-12 | **2** | [security-audit-skill](https://github.com/cloudflare/security-audit-skill) | +1418 | 86.2k | `1.00` |
+| 2026-12-12 | **3** | [context-mode](https://github.com/mksglu/context-mode) | +1273 | 37.8k | `1.00` |
