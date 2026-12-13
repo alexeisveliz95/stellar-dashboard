@@ -1,8 +1,8 @@
 # 📂 Web Development
 
 > [!info] Resumen de Categoría
-> **1 proyectos** · ⭐ Mejor score: **0.80** · Estrellas totales: **91.8k**
-> Actualizado: `2026-05-18 08:39`
+> **2 proyectos** · ⭐ Mejor score: **0.89** · Estrellas totales: **57.4k**
+> Actualizado: `2026-12-13 19:38`
 
 ---
 
@@ -10,6 +10,7 @@
 
 | Proyecto | Score | Stars | Momentum | Descripción |
 | :--- | ---: | ---: | ---: | :--- |
-| [**bun**](https://github.com/oven-sh/bun) | **0.80** | 91.8k | `██████████` | Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one |
+| [**shannon**](https://github.com/KeygraphHQ/shannon) | **0.89** | 53.3k | `█░░░░░░░░░` | Shannon is an AI pentester for web applications and APIs. It analyzes your source code,… |
+| [**libredesk**](https://github.com/abhinavxd/libredesk) | **0.78** | 4.1k | `██████████` | Open-source, self-hosted customer support desk in a single binary. A lightweight alternative… |
 
 ---

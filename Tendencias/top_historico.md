@@ -476,3 +476,6 @@
 | 2026-12-12 | **1** | [Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | +1638 | 9.7k | `1.00` |
 | 2026-12-12 | **2** | [security-audit-skill](https://github.com/cloudflare/security-audit-skill) | +1418 | 86.2k | `1.00` |
 | 2026-12-12 | **3** | [context-mode](https://github.com/mksglu/context-mode) | +1273 | 37.8k | `1.00` |
+| 2026-12-13 | **1** | [Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | +1651 | 11.5k | `1.00` |
+| 2026-12-13 | **2** | [ponytail](https://github.com/DietrichGebert/ponytail) | +1323 | 211.7k | `1.00` |
+| 2026-12-13 | **3** | [context-mode](https://github.com/mksglu/context-mode) | +1067 | 38.8k | `1.00` |

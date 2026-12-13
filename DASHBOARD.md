@@ -1,8 +1,8 @@
 # 🚀 Stellar Content Engine — Dashboard
 
 > [!tip] **Estado del Sistema**
-> 🕒 Última actualización: `2026-12-12 21:53`
-> 📦 **49** proyectos curados en **9** categorías
+> 🕒 Última actualización: `2026-12-13 19:38`
+> 📦 **16** proyectos curados en **9** categorías
 
 ---
 
@@ -12,16 +12,16 @@
 
 | # | Repositorio | ⭐ Stars | 📈 Growth | 🌐 Lang |
 | :---: | :--- | ---: | ---: | :--- |
-| 1 | [**Hentai-Park**](https://github.com/twobirdsfly/Hentai-Park) | 9.7k | +1.6k | TypeScript |
-| 2 | [**security-audit-skill**](https://github.com/cloudflare/security-audit-skill) | 86.2k | +1.4k | JavaScript |
-| 3 | [**context-mode**](https://github.com/mksglu/context-mode) | 37.8k | +1.3k | JavaScript |
-| 4 | [**ponytail**](https://github.com/DietrichGebert/ponytail) | 210.4k | +1.1k | JavaScript |
-| 5 | [**ARTEX**](https://github.com/BaaRai/ARTEX) | 39.0k | +1.1k | Go |
-| 6 | [**LangBot**](https://github.com/langbot-app/LangBot) | 23.8k | +926 | Python |
-| 7 | [**gpui**](https://github.com/zed-industries/gpui) | 5.9k | +648 | Rust |
-| 8 | [**worldmonitor**](https://github.com/koala73/worldmonitor) | 93.4k | +608 | TypeScript |
-| 9 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | 271.0k | +336 | Python |
-| 10 | [**router**](https://github.com/weave-os/router) | 6.2k | +293 | Go |
+| 1 | [**Hentai-Park**](https://github.com/twobirdsfly/Hentai-Park) | 11.5k | +1.7k | TypeScript |
+| 2 | [**ponytail**](https://github.com/DietrichGebert/ponytail) | 211.7k | +1.3k | JavaScript |
+| 3 | [**context-mode**](https://github.com/mksglu/context-mode) | 38.8k | +1.1k | JavaScript |
+| 4 | [**security-audit-skill**](https://github.com/cloudflare/security-audit-skill) | 86.9k | +835 | JavaScript |
+| 5 | [**worldmonitor**](https://github.com/koala73/worldmonitor) | 94.0k | +606 | TypeScript |
+| 6 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | 271.5k | +579 | Python |
+| 7 | [**libredesk**](https://github.com/abhinavxd/libredesk) | 4.1k | +247 | Go |
+| 8 | [**llmfit**](https://github.com/AlexsJones/llmfit) | 40.1k | +193 | Rust |
+| 9 | [**shannon**](https://github.com/KeygraphHQ/shannon) | 53.3k | +78 | TypeScript |
+| 10 | [**Kronos**](https://github.com/shiyu-coder/Kronos) | 49.0k | +65 | Python |
 
 ---
 
@@ -31,16 +31,16 @@
 
 | # | Repositorio | Score | ⭐ Stars | 🏷️ Category |
 | :---: | :--- | ---: | ---: | :--- |
-| 🥇 | [**context-mode**](https://github.com/mksglu/context-mode) | **1.00** | 37.8k | Automation & DevOps |
-| 🥈 | [**LangBot**](https://github.com/langbot-app/LangBot) | **1.00** | 23.8k | AI & Data Science |
-| 🥉 | [**ARTEX**](https://github.com/BaaRai/ARTEX) | **1.00** | 39.0k | Cybersecurity & Hacking |
-| 4 | [**security-audit-skill**](https://github.com/cloudflare/security-audit-skill) | **1.00** | 86.2k | Cybersecurity & Hacking |
-| 5 | [**worldmonitor**](https://github.com/koala73/worldmonitor) | **1.00** | 93.4k | Python & Backend |
-| 6 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | **1.00** | 271.0k | Otros |
-| 7 | [**ponytail**](https://github.com/DietrichGebert/ponytail) | **1.00** | 210.4k | AI & Data Science |
-| 8 | [**Hentai-Park**](https://github.com/twobirdsfly/Hentai-Park) | **1.00** | 9.7k | Mobile Development |
-| 9 | [**OpenBot**](https://github.com/CopilotKit/OpenBot) | **0.99** | 15.5k | AI & Data Science |
-| 10 | [**router**](https://github.com/weave-os/router) | **0.95** | 6.2k | AI & Data Science |
+| 🥇 | [**context-mode**](https://github.com/mksglu/context-mode) | **1.00** | 38.8k | Automation & DevOps |
+| 🥈 | [**ponytail**](https://github.com/DietrichGebert/ponytail) | **1.00** | 211.7k | AI & Data Science |
+| 🥉 | [**security-audit-skill**](https://github.com/cloudflare/security-audit-skill) | **1.00** | 86.9k | Cybersecurity & Hacking |
+| 4 | [**Hentai-Park**](https://github.com/twobirdsfly/Hentai-Park) | **1.00** | 11.5k | Mobile Development |
+| 5 | [**worldmonitor**](https://github.com/koala73/worldmonitor) | **1.00** | 94.0k | Python & Backend |
+| 6 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | **1.00** | 271.5k | Otros |
+| 7 | [**Kronos**](https://github.com/shiyu-coder/Kronos) | **0.92** | 49.0k | AI & Data Science |
+| 8 | [**shannon**](https://github.com/KeygraphHQ/shannon) | **0.89** | 53.3k | Web Development |
+| 9 | [**llmfit**](https://github.com/AlexsJones/llmfit) | **0.88** | 40.1k | PlayStation Homebrew & Linux |
+| 10 | [**PraisonAI**](https://github.com/MervinPraison/PraisonAI) | **0.81** | 10.2k | AI & Data Science |
 
 ---
 
@@ -87,14 +87,14 @@
 
 | Categoría | Proyectos | Mejor Score |
 | :--- | ---: | ---: |
-| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 21 | **0.78** |
-| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 4 | **0.73** |
-| [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 5 | **0.75** |
-| [**Mobile Development**](Categorias/Mobile_Development.md) | 5 | **0.50** |
-| [**Otros**](Categorias/Otros.md) | 6 | **0.83** |
-| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **0.34** |
-| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.40** |
-| [**Web Development**](Categorias/Web_Development.md) | 1 | **0.80** |
+| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 3 | **1.00** |
+| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 1 | **1.00** |
+| [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 2 | **1.00** |
+| [**Mobile Development**](Categorias/Mobile_Development.md) | 1 | **1.00** |
+| [**Otros**](Categorias/Otros.md) | 1 | **1.00** |
+| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 1 | **0.88** |
+| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **1.00** |
+| [**Web Development**](Categorias/Web_Development.md) | 2 | **0.89** |
 | [**Web3 & Blockchain**](Categorias/Web3_&_Blockchain.md) | 4 | **0.50** |
 
 ---
