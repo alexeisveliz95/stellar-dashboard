@@ -1,8 +1,8 @@
 # 🚀 Stellar Content Engine — Dashboard
 
 > [!tip] **Estado del Sistema**
-> 🕒 Última actualización: `2026-12-14 10:24`
-> 📦 **49** proyectos curados en **9** categorías
+> 🕒 Última actualización: `2026-12-14 21:49`
+> 📦 **23** proyectos curados en **9** categorías
 
 ---
 
@@ -12,16 +12,16 @@
 
 | # | Repositorio | ⭐ Stars | 📈 Growth | 🌐 Lang |
 | :---: | :--- | ---: | ---: | :--- |
-| 1 | [**Hentai-Park**](https://github.com/twobirdsfly/Hentai-Park) | 11.5k | +1.7k | TypeScript |
-| 2 | [**ponytail**](https://github.com/DietrichGebert/ponytail) | 211.7k | +1.3k | JavaScript |
-| 3 | [**context-mode**](https://github.com/mksglu/context-mode) | 38.8k | +1.1k | JavaScript |
-| 4 | [**security-audit-skill**](https://github.com/cloudflare/security-audit-skill) | 86.9k | +835 | JavaScript |
-| 5 | [**worldmonitor**](https://github.com/koala73/worldmonitor) | 94.0k | +606 | TypeScript |
-| 6 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | 271.5k | +579 | Python |
-| 7 | [**libredesk**](https://github.com/abhinavxd/libredesk) | 4.1k | +247 | Go |
-| 8 | [**llmfit**](https://github.com/AlexsJones/llmfit) | 40.1k | +193 | Rust |
-| 9 | [**shannon**](https://github.com/KeygraphHQ/shannon) | 53.3k | +78 | TypeScript |
-| 10 | [**Kronos**](https://github.com/shiyu-coder/Kronos) | 49.0k | +65 | Python |
+| 1 | [**Hentai-Park**](https://github.com/twobirdsfly/Hentai-Park) | 14.8k | +3.4k | TypeScript |
+| 2 | [**hyperframes**](https://github.com/heygen-com/hyperframes) | 103.9k | +1.9k | TypeScript |
+| 3 | [**context-mode**](https://github.com/mksglu/context-mode) | 40.2k | +1.5k | JavaScript |
+| 4 | [**libredesk**](https://github.com/abhinavxd/libredesk) | 4.9k | +773 | Go |
+| 5 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | 272.2k | +676 | Python |
+| 6 | [**shannon**](https://github.com/KeygraphHQ/shannon) | 54.0k | +672 | TypeScript |
+| 7 | [**llmfit**](https://github.com/AlexsJones/llmfit) | 40.7k | +553 | Rust |
+| 8 | [**free-claude-code**](https://github.com/Alishahryar1/free-claude-code) | 80.0k | +500 | Python |
+| 9 | [**scrcpy**](https://github.com/Genymobile/scrcpy) | 157.7k | +310 | C |
+| 10 | [**skills**](https://github.com/openai/skills) | 29.8k | +185 | Python |
 
 ---
 
@@ -31,16 +31,16 @@
 
 | # | Repositorio | Score | ⭐ Stars | 🏷️ Category |
 | :---: | :--- | ---: | ---: | :--- |
-| 🥇 | [**context-mode**](https://github.com/mksglu/context-mode) | **1.00** | 38.8k | Automation & DevOps |
-| 🥈 | [**ponytail**](https://github.com/DietrichGebert/ponytail) | **1.00** | 211.7k | AI & Data Science |
-| 🥉 | [**security-audit-skill**](https://github.com/cloudflare/security-audit-skill) | **1.00** | 86.9k | Cybersecurity & Hacking |
-| 4 | [**Hentai-Park**](https://github.com/twobirdsfly/Hentai-Park) | **1.00** | 11.5k | Mobile Development |
-| 5 | [**worldmonitor**](https://github.com/koala73/worldmonitor) | **1.00** | 94.0k | Python & Backend |
-| 6 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | **1.00** | 271.5k | Otros |
-| 7 | [**Kronos**](https://github.com/shiyu-coder/Kronos) | **0.92** | 49.0k | AI & Data Science |
-| 8 | [**shannon**](https://github.com/KeygraphHQ/shannon) | **0.89** | 53.3k | Web Development |
-| 9 | [**llmfit**](https://github.com/AlexsJones/llmfit) | **0.88** | 40.1k | PlayStation Homebrew & Linux |
-| 10 | [**PraisonAI**](https://github.com/MervinPraison/PraisonAI) | **0.81** | 10.2k | AI & Data Science |
+| 🥇 | [**hyperframes**](https://github.com/heygen-com/hyperframes) | **1.00** | 103.9k | Web Development |
+| 🥈 | [**context-mode**](https://github.com/mksglu/context-mode) | **1.00** | 40.2k | Automation & DevOps |
+| 🥉 | [**free-claude-code**](https://github.com/Alishahryar1/free-claude-code) | **1.00** | 80.0k | Web Development |
+| 4 | [**llmfit**](https://github.com/AlexsJones/llmfit) | **1.00** | 40.7k | PlayStation Homebrew & Linux |
+| 5 | [**shannon**](https://github.com/KeygraphHQ/shannon) | **1.00** | 54.0k | Web Development |
+| 6 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | **1.00** | 272.2k | Otros |
+| 7 | [**scrcpy**](https://github.com/Genymobile/scrcpy) | **1.00** | 157.7k | Mobile Development |
+| 8 | [**Hentai-Park**](https://github.com/twobirdsfly/Hentai-Park) | **1.00** | 14.8k | Mobile Development |
+| 9 | [**openai-cookbook**](https://github.com/openai/openai-cookbook) | **0.95** | 78.1k | AI & Data Science |
+| 10 | [**libredesk**](https://github.com/abhinavxd/libredesk) | **0.91** | 4.9k | Web Development |
 
 ---
 
@@ -87,14 +87,14 @@
 
 | Categoría | Proyectos | Mejor Score |
 | :--- | ---: | ---: |
-| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 21 | **0.78** |
-| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 4 | **0.73** |
+| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 2 | **0.95** |
+| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 1 | **1.00** |
 | [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 5 | **0.75** |
-| [**Mobile Development**](Categorias/Mobile_Development.md) | 5 | **0.50** |
-| [**Otros**](Categorias/Otros.md) | 6 | **0.83** |
-| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **0.34** |
+| [**Mobile Development**](Categorias/Mobile_Development.md) | 2 | **1.00** |
+| [**Otros**](Categorias/Otros.md) | 3 | **1.00** |
+| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 1 | **1.00** |
 | [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.40** |
-| [**Web Development**](Categorias/Web_Development.md) | 1 | **0.80** |
+| [**Web Development**](Categorias/Web_Development.md) | 4 | **1.00** |
 | [**Web3 & Blockchain**](Categorias/Web3_&_Blockchain.md) | 4 | **0.50** |
 
 ---
