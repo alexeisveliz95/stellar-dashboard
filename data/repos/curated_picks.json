@@ -1,7 +1,114 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T03:58:01.473981+00:00",
+  "updated_at": "2026-12-14T10:24:43.142615+00:00",
   "weeks": [
+    {
+      "week_id": "2026-W51",
+      "week_start": "2026-12-14",
+      "generated_at": "2026-12-14T10:24:43.142615+00:00",
+      "picks": [
+        {
+          "name": "Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "score": 0.0,
+          "stars": 55800,
+          "growth": 2847,
+          "momentum": 0.3,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "hindsight",
+          "url": "https://github.com/hindsightai/hindsight",
+          "score": 0.0,
+          "stars": 69600,
+          "growth": 2236,
+          "momentum": 0.2,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "score": 0.0,
+          "stars": 16200,
+          "growth": 1750,
+          "momentum": 0.5,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "icm-architect",
+          "url": "https://github.com/RinDig/icm-architect",
+          "score": 0.0,
+          "stars": 9800,
+          "growth": 1704,
+          "momentum": 1.0,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "score": 0.0,
+          "stars": 11500,
+          "growth": 1651,
+          "momentum": 1.0,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "score": 0.0,
+          "stars": 23000,
+          "growth": 1555,
+          "momentum": 0.3,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "security-audit-skill",
+          "url": "https://github.com/cloudflare/security-audit-skill",
+          "score": 0.0,
+          "stars": 86200,
+          "growth": 1418,
+          "momentum": 0.1,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "score": 0.0,
+          "stars": 211700,
+          "growth": 1323,
+          "momentum": 0.1,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "ai-money-maker-handbook",
+          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+          "score": 0.0,
+          "stars": 12100,
+          "growth": 1312,
+          "momentum": 0.5,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "openui",
+          "url": "https://github.com/thesysdev/openui",
+          "score": 0.0,
+          "stars": 20300,
+          "growth": 1306,
+          "momentum": 0.4,
+          "language": null,
+          "description": null
+        }
+      ]
+    },
     {
       "week_id": "2026-W50",
       "week_start": "2026-12-07",
@@ -317,113 +424,6 @@
           "score": 0.0,
           "stars": 69600,
           "growth": 1062,
-          "momentum": 0.1,
-          "language": null,
-          "description": null
-        }
-      ]
-    },
-    {
-      "week_id": "2026-W47",
-      "week_start": "2026-11-16",
-      "generated_at": "2026-11-16T02:32:23.742981+00:00",
-      "picks": [
-        {
-          "name": "RuView",
-          "url": "https://github.com/ruvnet/RuView",
-          "score": 0.8,
-          "stars": 103200,
-          "growth": 203,
-          "momentum": 0.1,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "uptime-kuma",
-          "url": "https://github.com/louislam/uptime-kuma",
-          "score": 0.73,
-          "stars": 94000,
-          "growth": 432,
-          "momentum": 0.1,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "llama.cpp",
-          "url": "https://github.com/ggml-org/llama.cpp",
-          "score": 0.73,
-          "stars": 134300,
-          "growth": 162,
-          "momentum": 0.1,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "sherlock",
-          "url": "https://github.com/sherlock-project/sherlock",
-          "score": 0.0,
-          "stars": 106100,
-          "growth": 4294,
-          "momentum": 0.2,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "astryx",
-          "url": "https://github.com/meta/astryx",
-          "score": 0.0,
-          "stars": 18600,
-          "growth": 3324,
-          "momentum": 1.0,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "modern-web-guidance-src",
-          "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-          "score": 0.0,
-          "stars": 4200,
-          "growth": 1875,
-          "momentum": 1.0,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "skills",
-          "url": "https://github.com/anthropics/skills",
-          "score": 0.0,
-          "stars": 191800,
-          "growth": 1676,
-          "momentum": 0.1,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "OpenMausBot",
-          "url": "https://github.com/milind-soni/OpenMausBot",
-          "score": 0.0,
-          "stars": 19300,
-          "growth": 1589,
-          "momentum": 0.5,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "sure",
-          "url": "https://github.com/we-promise/sure",
-          "score": 0.0,
-          "stars": 12500,
-          "growth": 1079,
-          "momentum": 0.7,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "daily_stock_analysis",
-          "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-          "score": 0.0,
-          "stars": 69800,
-          "growth": 960,
           "momentum": 0.1,
           "language": null,
           "description": null
