@@ -1,11 +1,51 @@
 [
   {
+    "id": "github_trending_heygen-com_hyperframes",
+    "name": "heygen-com/hyperframes",
+    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "stars": 103921,
+    "growth": 1923,
+    "score": 1.0,
+    "categories": [
+      "Web Development"
+    ],
+    "source": "github_trending",
+    "language": "TypeScript",
+    "tags": [
+      "nlp:web-development"
+    ],
+    "raw_topics": [
+      "agent-skills",
+      "ai",
+      "ai-agents",
+      "ai-video",
+      "ai-video-editor",
+      "animation",
+      "claude-code",
+      "ffmpeg",
+      "gsap",
+      "html",
+      "html-to-video",
+      "mcp",
+      "motion-graphics",
+      "puppeteer",
+      "remotion-alternative",
+      "rendering",
+      "typescript",
+      "video-editing",
+      "video-editor",
+      "video-generation"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
     "id": "github_trending_mksglu_context-mode",
     "name": "mksglu/context-mode",
     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "url": "https://github.com/mksglu/context-mode",
-    "stars": 38815,
-    "growth": 1067,
+    "stars": 40232,
+    "growth": 1524,
     "score": 1.0,
     "categories": [
       "Automation & DevOps"
@@ -40,149 +80,46 @@
     "raw_license": "NOASSERTION"
   },
   {
-    "id": "github_trending_DietrichGebert_ponytail",
-    "name": "DietrichGebert/ponytail",
-    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "url": "https://github.com/DietrichGebert/ponytail",
-    "stars": 211707,
-    "growth": 1323,
+    "id": "github_trending_Alishahryar1_free-claude-code",
+    "name": "Alishahryar1/free-claude-code",
+    "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+    "url": "https://github.com/Alishahryar1/free-claude-code",
+    "stars": 79950,
+    "growth": 500,
     "score": 1.0,
     "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "JavaScript",
-    "tags": [
-      "ai"
-    ],
-    "raw_topics": [
-      "agent-skills",
-      "ai-agents",
-      "claude",
-      "claude-code",
-      "claude-code-plugin",
-      "cursor-rules",
-      "developer-tools",
-      "llm",
-      "prompt-engineering",
-      "yagni"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_cloudflare_security-audit-skill",
-    "name": "cloudflare/security-audit-skill",
-    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-    "url": "https://github.com/cloudflare/security-audit-skill",
-    "stars": 86886,
-    "growth": 835,
-    "score": 1.0,
-    "categories": [
-      "Cybersecurity & Hacking"
-    ],
-    "source": "github_trending",
-    "language": "JavaScript",
-    "tags": [
-      "nlp:cybersecurity-hacking"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_twobirdsfly_Hentai-Park",
-    "name": "twobirdsfly/Hentai-Park",
-    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-    "url": "https://github.com/twobirdsfly/Hentai-Park",
-    "stars": 11459,
-    "growth": 1651,
-    "score": 1.0,
-    "categories": [
-      "Mobile Development"
-    ],
-    "source": "github_trending",
-    "language": "TypeScript",
-    "tags": [
-      "nlp:mobile-development"
-    ],
-    "raw_license": "AGPL-3.0"
-  },
-  {
-    "id": "github_trending_koala73_worldmonitor",
-    "name": "koala73/worldmonitor",
-    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-    "url": "https://github.com/koala73/worldmonitor",
-    "stars": 94033,
-    "growth": 606,
-    "score": 1.0,
-    "categories": [
-      "Python & Backend"
-    ],
-    "source": "github_trending",
-    "language": "TypeScript",
-    "tags": [
-      "nlp:python-backend"
-    ],
-    "raw_topics": [
-      "agent",
-      "ai",
-      "dashboard",
-      "gemini-cli-extension",
-      "geopolitics",
-      "mcp",
-      "mcp-server",
-      "monitoring",
-      "news",
-      "opensource",
-      "osint",
-      "palantir",
-      "situation"
-    ],
-    "raw_license": "AGPL-3.0"
-  },
-  {
-    "id": "github_trending_NousResearch_hermes-agent",
-    "name": "NousResearch/hermes-agent",
-    "description": "The agent that grows with you",
-    "url": "https://github.com/NousResearch/hermes-agent",
-    "stars": 271546,
-    "growth": 579,
-    "score": 1.0,
-    "categories": [
-      "Otros"
+      "Web Development"
     ],
     "source": "github_trending",
     "language": "Python",
-    "raw_topics": [
-      "ai",
-      "ai-agent",
-      "ai-agents",
-      "anthropic",
-      "chatgpt",
-      "claude",
-      "claude-code",
-      "codex",
-      "hermes",
-      "hermes-agent",
-      "llm",
-      "nous-research",
-      "openai"
+    "tags": [
+      "nlp:web-development"
     ],
     "raw_license": "NOASSERTION"
   },
   {
-    "id": "github_trending_shiyu-coder_Kronos",
-    "name": "shiyu-coder/Kronos",
-    "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-    "url": "https://github.com/shiyu-coder/Kronos",
-    "stars": 49008,
-    "growth": 65,
-    "score": 0.9176,
+    "id": "github_trending_AlexsJones_llmfit",
+    "name": "AlexsJones/llmfit",
+    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "url": "https://github.com/AlexsJones/llmfit",
+    "stars": 40704,
+    "growth": 553,
+    "score": 1.0,
     "categories": [
-      "AI & Data Science"
+      "PlayStation Homebrew & Linux"
     ],
     "source": "github_trending",
-    "language": "Python",
+    "language": "Rust",
     "tags": [
-      "nlp:ai-data-science"
+      "nlp:playstation-homebrew-linux"
+    ],
+    "raw_topics": [
+      "gguf",
+      "llm",
+      "localai",
+      "mlx",
+      "skill",
+      "unsloth"
     ],
     "raw_license": "MIT"
   },
@@ -191,9 +128,9 @@
     "name": "KeygraphHQ/shannon",
     "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
     "url": "https://github.com/KeygraphHQ/shannon",
-    "stars": 53295,
-    "growth": 78,
-    "score": 0.8891,
+    "stars": 54007,
+    "growth": 672,
+    "score": 1.0,
     "categories": [
       "Web Development"
     ],
@@ -227,101 +164,115 @@
     "raw_license": "AGPL-3.0"
   },
   {
-    "id": "github_trending_AlexsJones_llmfit",
-    "name": "AlexsJones/llmfit",
-    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-    "url": "https://github.com/AlexsJones/llmfit",
-    "stars": 40111,
-    "growth": 193,
-    "score": 0.8769,
+    "id": "github_trending_NousResearch_hermes-agent",
+    "name": "NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "stars": 272243,
+    "growth": 676,
+    "score": 1.0,
     "categories": [
-      "PlayStation Homebrew & Linux"
+      "Otros"
     ],
     "source": "github_trending",
-    "language": "Rust",
-    "tags": [
-      "nlp:playstation-homebrew-linux"
-    ],
+    "language": "Python",
     "raw_topics": [
-      "gguf",
+      "ai",
+      "ai-agent",
+      "ai-agents",
+      "anthropic",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "codex",
+      "hermes",
+      "hermes-agent",
       "llm",
-      "localai",
-      "mlx",
-      "skill",
-      "unsloth"
+      "nous-research",
+      "openai"
     ],
-    "raw_license": "MIT"
+    "raw_license": "NOASSERTION"
   },
   {
-    "id": "github_trending_MervinPraison_PraisonAI",
-    "name": "MervinPraison/PraisonAI",
-    "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-    "url": "https://github.com/MervinPraison/PraisonAI",
-    "stars": 10237,
-    "growth": 27,
-    "score": 0.8137,
+    "id": "github_trending_Genymobile_scrcpy",
+    "name": "Genymobile/scrcpy",
+    "description": "Display and control your Android device",
+    "url": "https://github.com/Genymobile/scrcpy",
+    "stars": 157727,
+    "growth": 310,
+    "score": 1.0,
+    "categories": [
+      "Mobile Development"
+    ],
+    "source": "github_trending",
+    "language": "C",
+    "tags": [
+      "nlp:mobile-development"
+    ],
+    "raw_topics": [
+      "android",
+      "c",
+      "camera",
+      "ffmpeg",
+      "libav",
+      "mirroring",
+      "recording",
+      "screen",
+      "sdl3",
+      "virtualdisplay"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_twobirdsfly_Hentai-Park",
+    "name": "twobirdsfly/Hentai-Park",
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "url": "https://github.com/twobirdsfly/Hentai-Park",
+    "stars": 14842,
+    "growth": 3388,
+    "score": 0.9964,
+    "categories": [
+      "Mobile Development"
+    ],
+    "source": "github_trending",
+    "language": "TypeScript",
+    "tags": [
+      "nlp:mobile-development"
+    ],
+    "raw_license": "AGPL-3.0"
+  },
+  {
+    "id": "github_trending_openai_openai-cookbook",
+    "name": "openai/openai-cookbook",
+    "description": "Examples and guides for using the OpenAI API",
+    "url": "https://github.com/openai/openai-cookbook",
+    "stars": 78081,
+    "growth": 70,
+    "score": 0.9528,
     "categories": [
       "AI & Data Science"
     ],
     "source": "github_trending",
-    "language": "Python",
+    "language": "Jupyter Notebook",
     "tags": [
-      "nlp:ai-data-science"
+      "openai"
     ],
     "raw_topics": [
-      "agents",
-      "ai",
-      "ai-agent-framework",
-      "ai-agent-sdk",
-      "ai-agents",
-      "ai-agents-sdk",
-      "aiagents",
-      "air-gapped",
-      "framework",
-      "llm",
-      "multi-agent",
-      "multi-agent-system",
-      "multi-agents",
-      "on-premise",
-      "openclaw",
-      "private-ai",
-      "python",
-      "regulated-industries",
-      "self-hosted"
+      "chatgpt",
+      "gpt-4",
+      "openai",
+      "openai-api"
     ],
     "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_antoniaci_blackbird",
-    "name": "antoniaci/blackbird",
-    "description": "An OSINT tool to search for accounts by username and email in social networks.",
-    "url": "https://github.com/antoniaci/blackbird",
-    "stars": 10744,
-    "growth": 61,
-    "score": 0.8059,
-    "categories": [
-      "Cybersecurity & Hacking"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "nlp:cybersecurity-hacking"
-    ],
-    "raw_topics": [
-      "cybersecurity",
-      "osint",
-      "pentesting",
-      "python"
-    ]
   },
   {
     "id": "github_trending_abhinavxd_libredesk",
     "name": "abhinavxd/libredesk",
     "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
     "url": "https://github.com/abhinavxd/libredesk",
-    "stars": 4059,
-    "growth": 247,
-    "score": 0.7831,
+    "stars": 4894,
+    "growth": 773,
+    "score": 0.9149,
     "categories": [
       "Web Development"
     ],
@@ -351,5 +302,72 @@
       "zendesk"
     ],
     "raw_license": "AGPL-3.0"
+  },
+  {
+    "id": "github_trending_openai_skills",
+    "name": "openai/skills",
+    "description": "Skills Catalog for Codex",
+    "url": "https://github.com/openai/skills",
+    "stars": 29814,
+    "growth": 185,
+    "score": 0.8653,
+    "categories": [
+      "AI & Data Science"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "openai"
+    ]
+  },
+  {
+    "id": "github_trending_qbittorrent_qBittorrent",
+    "name": "qbittorrent/qBittorrent",
+    "description": "qBittorrent BitTorrent client",
+    "url": "https://github.com/qbittorrent/qBittorrent",
+    "stars": 42572,
+    "growth": 110,
+    "score": 0.8467,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "C++",
+    "raw_topics": [
+      "bittorrent",
+      "bittorrent-client",
+      "c-plus-plus",
+      "crossplatform",
+      "torrent",
+      "torrent-client"
+    ],
+    "raw_license": "NOASSERTION"
+  },
+  {
+    "id": "github_trending_horizon-rust_horizon",
+    "name": "horizon-rust/horizon",
+    "description": "Minecraft 26.3 rewritten in Rust.",
+    "url": "https://github.com/horizon-rust/horizon",
+    "stars": 12782,
+    "growth": 131,
+    "score": 0.7224,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "Rust",
+    "raw_topics": [
+      "game-engine",
+      "gamedev",
+      "linux",
+      "minecraft",
+      "minecraft-java",
+      "reimplementation",
+      "rust",
+      "voxel",
+      "vulkan",
+      "wgpu"
+    ],
+    "raw_license": "NOASSERTION"
   }
 ]
