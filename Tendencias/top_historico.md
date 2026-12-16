@@ -482,3 +482,6 @@
 | 2026-12-14 | **1** | [Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | +3388 | 14.8k | `1.00` |
 | 2026-12-14 | **2** | [hyperframes](https://github.com/heygen-com/hyperframes) | +1923 | 103.9k | `1.00` |
 | 2026-12-14 | **3** | [context-mode](https://github.com/mksglu/context-mode) | +1524 | 40.2k | `1.00` |
+| 2026-12-16 | **1** | [hyperframes](https://github.com/heygen-com/hyperframes) | +3193 | 106.7k | `1.00` |
+| 2026-12-16 | **2** | [Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | +2654 | 17.3k | `1.00` |
+| 2026-12-16 | **3** | [Decepticon](https://github.com/BitterSecurity/Decepticon) | +1685 | 16.1k | `1.00` |

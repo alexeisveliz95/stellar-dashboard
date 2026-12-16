@@ -1,8 +1,8 @@
 # 🚀 Stellar Content Engine — Dashboard
 
 > [!tip] **Estado del Sistema**
-> 🕒 Última actualización: `2026-12-15 01:11`
-> 📦 **49** proyectos curados en **9** categorías
+> 🕒 Última actualización: `2026-12-16 00:51`
+> 📦 **20** proyectos curados en **9** categorías
 
 ---
 
@@ -12,16 +12,16 @@
 
 | # | Repositorio | ⭐ Stars | 📈 Growth | 🌐 Lang |
 | :---: | :--- | ---: | ---: | :--- |
-| 1 | [**Hentai-Park**](https://github.com/twobirdsfly/Hentai-Park) | 14.8k | +3.4k | TypeScript |
-| 2 | [**hyperframes**](https://github.com/heygen-com/hyperframes) | 103.9k | +1.9k | TypeScript |
-| 3 | [**context-mode**](https://github.com/mksglu/context-mode) | 40.2k | +1.5k | JavaScript |
-| 4 | [**libredesk**](https://github.com/abhinavxd/libredesk) | 4.9k | +773 | Go |
-| 5 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | 272.2k | +676 | Python |
-| 6 | [**shannon**](https://github.com/KeygraphHQ/shannon) | 54.0k | +672 | TypeScript |
-| 7 | [**llmfit**](https://github.com/AlexsJones/llmfit) | 40.7k | +553 | Rust |
-| 8 | [**free-claude-code**](https://github.com/Alishahryar1/free-claude-code) | 80.0k | +500 | Python |
-| 9 | [**scrcpy**](https://github.com/Genymobile/scrcpy) | 157.7k | +310 | C |
-| 10 | [**skills**](https://github.com/openai/skills) | 29.8k | +185 | Python |
+| 1 | [**hyperframes**](https://github.com/heygen-com/hyperframes) | 106.7k | +3.2k | TypeScript |
+| 2 | [**Hentai-Park**](https://github.com/twobirdsfly/Hentai-Park) | 17.3k | +2.7k | TypeScript |
+| 3 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | 16.1k | +1.7k | Python |
+| 4 | [**horizon**](https://github.com/horizon-rust/horizon) | 14.0k | +1.2k | Rust |
+| 5 | [**context-mode**](https://github.com/mksglu/context-mode) | 41.2k | +968 | JavaScript |
+| 6 | [**skills**](https://github.com/mattpocock/skills) | 348.3k | +953 | Shell |
+| 7 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | 273.0k | +672 | Python |
+| 8 | [**rusty-teams**](https://github.com/danieldaeschle/rusty-teams) | 1.9k | +621 | Rust |
+| 9 | [**superpowers**](https://github.com/obra/superpowers) | 338.5k | +588 | Shell |
+| 10 | [**plugins**](https://github.com/openai/plugins) | 9.2k | +106 | JavaScript |
 
 ---
 
@@ -31,16 +31,16 @@
 
 | # | Repositorio | Score | ⭐ Stars | 🏷️ Category |
 | :---: | :--- | ---: | ---: | :--- |
-| 🥇 | [**hyperframes**](https://github.com/heygen-com/hyperframes) | **1.00** | 103.9k | Web Development |
-| 🥈 | [**context-mode**](https://github.com/mksglu/context-mode) | **1.00** | 40.2k | Automation & DevOps |
-| 🥉 | [**free-claude-code**](https://github.com/Alishahryar1/free-claude-code) | **1.00** | 80.0k | Web Development |
-| 4 | [**llmfit**](https://github.com/AlexsJones/llmfit) | **1.00** | 40.7k | PlayStation Homebrew & Linux |
-| 5 | [**shannon**](https://github.com/KeygraphHQ/shannon) | **1.00** | 54.0k | Web Development |
-| 6 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | **1.00** | 272.2k | Otros |
-| 7 | [**scrcpy**](https://github.com/Genymobile/scrcpy) | **1.00** | 157.7k | Mobile Development |
-| 8 | [**Hentai-Park**](https://github.com/twobirdsfly/Hentai-Park) | **1.00** | 14.8k | Mobile Development |
-| 9 | [**openai-cookbook**](https://github.com/openai/openai-cookbook) | **0.95** | 78.1k | AI & Data Science |
-| 10 | [**libredesk**](https://github.com/abhinavxd/libredesk) | **0.91** | 4.9k | Web Development |
+| 🥇 | [**hyperframes**](https://github.com/heygen-com/hyperframes) | **1.00** | 106.7k | Web Development |
+| 🥈 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | **1.00** | 273.0k | Otros |
+| 🥉 | [**Hentai-Park**](https://github.com/twobirdsfly/Hentai-Park) | **1.00** | 17.3k | Mobile Development |
+| 4 | [**superpowers**](https://github.com/obra/superpowers) | **1.00** | 338.5k | Python & Backend |
+| 5 | [**context-mode**](https://github.com/mksglu/context-mode) | **1.00** | 41.2k | Automation & DevOps |
+| 6 | [**skills**](https://github.com/mattpocock/skills) | **1.00** | 348.3k | Otros |
+| 7 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | **1.00** | 16.1k | PlayStation Homebrew & Linux |
+| 8 | [**horizon**](https://github.com/horizon-rust/horizon) | **0.95** | 14.0k | Otros |
+| 9 | [**Kronos**](https://github.com/shiyu-coder/Kronos) | **0.94** | 49.5k | AI & Data Science |
+| 10 | [**rusty-teams**](https://github.com/danieldaeschle/rusty-teams) | **0.91** | 1.9k | Mobile Development |
 
 ---
 
@@ -87,14 +87,14 @@
 
 | Categoría | Proyectos | Mejor Score |
 | :--- | ---: | ---: |
-| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 21 | **0.78** |
-| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 4 | **0.73** |
+| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 2 | **0.94** |
+| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 1 | **1.00** |
 | [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 5 | **0.75** |
-| [**Mobile Development**](Categorias/Mobile_Development.md) | 5 | **0.50** |
-| [**Otros**](Categorias/Otros.md) | 6 | **0.83** |
-| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **0.34** |
-| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.40** |
-| [**Web Development**](Categorias/Web_Development.md) | 1 | **0.80** |
+| [**Mobile Development**](Categorias/Mobile_Development.md) | 2 | **1.00** |
+| [**Otros**](Categorias/Otros.md) | 3 | **1.00** |
+| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 1 | **1.00** |
+| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **1.00** |
+| [**Web Development**](Categorias/Web_Development.md) | 1 | **1.00** |
 | [**Web3 & Blockchain**](Categorias/Web3_&_Blockchain.md) | 4 | **0.50** |
 
 ---
