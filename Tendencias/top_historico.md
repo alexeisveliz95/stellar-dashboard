@@ -485,3 +485,6 @@
 | 2026-12-16 | **1** | [hyperframes](https://github.com/heygen-com/hyperframes) | +3193 | 106.7k | `1.00` |
 | 2026-12-16 | **2** | [Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | +2654 | 17.3k | `1.00` |
 | 2026-12-16 | **3** | [Decepticon](https://github.com/BitterSecurity/Decepticon) | +1685 | 16.1k | `1.00` |
+| 2026-12-16 | **1** | [Decepticon](https://github.com/BitterSecurity/Decepticon) | +2615 | 17.4k | `1.00` |
+| 2026-12-16 | **2** | [hyperframes](https://github.com/heygen-com/hyperframes) | +2126 | 108.1k | `1.00` |
+| 2026-12-16 | **3** | [skills](https://github.com/mattpocock/skills) | +1313 | 349.2k | `1.00` |

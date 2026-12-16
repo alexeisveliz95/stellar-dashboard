@@ -1,8 +1,8 @@
 # 📂 PlayStation Homebrew & Linux
 
 > [!info] Resumen de Categoría
-> **2 proyectos** · ⭐ Mejor score: **0.34** · Estrellas totales: **1.7k**
-> Actualizado: `2026-05-17 09:29`
+> **2 proyectos** · ⭐ Mejor score: **1.00** · Estrellas totales: **20.7k**
+> Actualizado: `2026-12-16 15:43`
 
 ---
 
@@ -10,7 +10,7 @@
 
 | Proyecto | Score | Stars | Momentum | Descripción |
 | :--- | ---: | ---: | ---: | :--- |
-| [**ps5-linux-loader**](https://github.com/ps5-linux/ps5-linux-loader) | **0.34** | 1.4k | `░░░░░░░░░░` | Linux payload implementing HV exploits to run a custom bootloader |
-| [**ps5-y2jb-autoloader**](https://github.com/itsPLK/ps5-y2jb-autoloader) | **0.23** | 269 | `░░░░░░░░░░` | An automated payload loader for exploited PS5 consoles |
+| [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | **1.00** | 17.4k | `██████████` | Autonomous Hacking Agent for Red Team |
+| [**vllm-ascend**](https://github.com/vllm-project/vllm-ascend) | **0.66** | 3.3k | `█░░░░░░░░░` | Community maintained hardware plugin for vLLM on Huawei Ascend |
 
 ---
