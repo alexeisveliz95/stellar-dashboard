@@ -1,11 +1,28 @@
 [
   {
+    "id": "github_trending_openai_plugins",
+    "name": "openai/plugins",
+    "description": "OpenAI Plugins",
+    "url": "https://github.com/openai/plugins",
+    "stars": 9692,
+    "growth": 621,
+    "score": 1.0,
+    "categories": [
+      "AI & Data Science"
+    ],
+    "source": "github_trending",
+    "language": "JavaScript",
+    "tags": [
+      "openai"
+    ]
+  },
+  {
     "id": "github_trending_heygen-com_hyperframes",
     "name": "heygen-com/hyperframes",
     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
     "url": "https://github.com/heygen-com/hyperframes",
-    "stars": 106746,
-    "growth": 3193,
+    "stars": 108083,
+    "growth": 2126,
     "score": 1.0,
     "categories": [
       "Web Development"
@@ -40,128 +57,52 @@
     "raw_license": "Apache-2.0"
   },
   {
-    "id": "github_trending_NousResearch_hermes-agent",
-    "name": "NousResearch/hermes-agent",
-    "description": "The agent that grows with you",
-    "url": "https://github.com/NousResearch/hermes-agent",
-    "stars": 273027,
-    "growth": 672,
+    "id": "github_trending_shanraisshan_claude-code-best-practice",
+    "name": "shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "stars": 70889,
+    "growth": 160,
     "score": 1.0,
     "categories": [
-      "Otros"
+      "Cybersecurity & Hacking"
     ],
     "source": "github_trending",
-    "language": "Python",
+    "language": "HTML",
+    "tags": [
+      "nlp:cybersecurity-hacking"
+    ],
     "raw_topics": [
+      "agentic-ai",
+      "agentic-coding",
+      "agentic-engineering",
+      "agentic-workflow",
       "ai",
-      "ai-agent",
       "ai-agents",
       "anthropic",
-      "chatgpt",
+      "best-practices",
+      "boris",
       "claude",
+      "claude-ai",
       "claude-code",
-      "codex",
-      "hermes",
-      "hermes-agent",
-      "llm",
-      "nous-research",
-      "openai"
-    ],
-    "raw_license": "NOASSERTION"
-  },
-  {
-    "id": "github_trending_twobirdsfly_Hentai-Park",
-    "name": "twobirdsfly/Hentai-Park",
-    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-    "url": "https://github.com/twobirdsfly/Hentai-Park",
-    "stars": 17300,
-    "growth": 2654,
-    "score": 1.0,
-    "categories": [
-      "Mobile Development"
-    ],
-    "source": "github_trending",
-    "language": "TypeScript",
-    "tags": [
-      "nlp:mobile-development"
-    ],
-    "raw_license": "AGPL-3.0"
-  },
-  {
-    "id": "github_trending_obra_superpowers",
-    "name": "obra/superpowers",
-    "description": "An agentic skills framework & software development methodology that works.",
-    "url": "https://github.com/obra/superpowers",
-    "stars": 338516,
-    "growth": 588,
-    "score": 1.0,
-    "categories": [
-      "Python & Backend"
-    ],
-    "source": "github_trending",
-    "language": "Shell",
-    "tags": [
-      "nlp:python-backend"
-    ],
-    "raw_topics": [
-      "ai",
-      "brainstorming",
-      "coding",
-      "obra",
-      "sdlc",
-      "skills",
-      "subagent-driven-development",
-      "superpowers"
+      "claude-code-agents",
+      "claude-code-best-practices",
+      "claude-code-commands",
+      "claude-code-skills",
+      "context-engineering",
+      "pakistan",
+      "pakistani-developer",
+      "vibe-coding"
     ],
     "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_mksglu_context-mode",
-    "name": "mksglu/context-mode",
-    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-    "url": "https://github.com/mksglu/context-mode",
-    "stars": 41186,
-    "growth": 968,
-    "score": 1.0,
-    "categories": [
-      "Automation & DevOps"
-    ],
-    "source": "github_trending",
-    "language": "JavaScript",
-    "tags": [
-      "cli"
-    ],
-    "raw_topics": [
-      "antigravity",
-      "claude",
-      "claude-code",
-      "claude-code-hooks",
-      "claude-code-plugins",
-      "claude-code-skill",
-      "codex",
-      "codex-cli",
-      "context-mode",
-      "copilot",
-      "cursor-plugin",
-      "kiro",
-      "mcp",
-      "mcp-server",
-      "mcp-tools",
-      "openclaw",
-      "opencode",
-      "pi-agent",
-      "skills",
-      "zed-extension"
-    ],
-    "raw_license": "NOASSERTION"
   },
   {
     "id": "github_trending_mattpocock_skills",
     "name": "mattpocock/skills",
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "url": "https://github.com/mattpocock/skills",
-    "stars": 348290,
-    "growth": 953,
+    "stars": 349231,
+    "growth": 1313,
     "score": 1.0,
     "categories": [
       "Otros"
@@ -175,9 +116,9 @@
     "name": "BitterSecurity/Decepticon",
     "description": "Autonomous Hacking Agent for Red Team",
     "url": "https://github.com/BitterSecurity/Decepticon",
-    "stars": 16057,
-    "growth": 1685,
-    "score": 0.997,
+    "stars": 17401,
+    "growth": 2615,
+    "score": 1.0,
     "categories": [
       "PlayStation Homebrew & Linux"
     ],
@@ -207,9 +148,9 @@
     "name": "horizon-rust/horizon",
     "description": "Minecraft 26.3 rewritten in Rust.",
     "url": "https://github.com/horizon-rust/horizon",
-    "stars": 13996,
-    "growth": 1216,
-    "score": 0.9483,
+    "stars": 14606,
+    "growth": 1040,
+    "score": 1.0,
     "categories": [
       "Otros"
     ],
@@ -230,20 +171,27 @@
     "raw_license": "NOASSERTION"
   },
   {
-    "id": "github_trending_shiyu-coder_Kronos",
-    "name": "shiyu-coder/Kronos",
-    "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-    "url": "https://github.com/shiyu-coder/Kronos",
-    "stars": 49452,
-    "growth": 76,
-    "score": 0.939,
+    "id": "github_trending_Zaneris_passenger",
+    "name": "Zaneris/passenger",
+    "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+    "url": "https://github.com/Zaneris/passenger",
+    "stars": 1752,
+    "growth": 521,
+    "score": 0.9773,
     "categories": [
-      "AI & Data Science"
+      "Otros"
     ],
     "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "nlp:ai-data-science"
+    "language": "C#",
+    "raw_topics": [
+      "avalonia",
+      "csharp",
+      "debugger",
+      "dotnet",
+      "ide",
+      "mcp",
+      "profiler",
+      "roslyn"
     ],
     "raw_license": "MIT"
   },
@@ -252,9 +200,9 @@
     "name": "danieldaeschle/rusty-teams",
     "description": "A fast, native Microsoft Teams chat client.",
     "url": "https://github.com/danieldaeschle/rusty-teams",
-    "stars": 1870,
-    "growth": 621,
-    "score": 0.9122,
+    "stars": 2382,
+    "growth": 830,
+    "score": 0.9361,
     "categories": [
       "Mobile Development"
     ],
@@ -272,20 +220,116 @@
     "raw_license": "MIT"
   },
   {
-    "id": "github_trending_openai_plugins",
-    "name": "openai/plugins",
-    "description": "OpenAI Plugins",
-    "url": "https://github.com/openai/plugins",
-    "stars": 9205,
-    "growth": 106,
-    "score": 0.7884,
+    "id": "github_trending_aquasecurity_trivy",
+    "name": "aquasecurity/trivy",
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "url": "https://github.com/aquasecurity/trivy",
+    "stars": 40353,
+    "growth": 77,
+    "score": 0.9186,
     "categories": [
-      "AI & Data Science"
+      "Automation & DevOps"
     ],
     "source": "github_trending",
-    "language": "JavaScript",
+    "language": "Go",
     "tags": [
-      "openai"
-    ]
+      "nlp:automation-devops"
+    ],
+    "raw_topics": [
+      "containers",
+      "devsecops",
+      "docker",
+      "go",
+      "golang",
+      "hacktoberfest",
+      "iac",
+      "infrastructure-as-code",
+      "kubernetes",
+      "misconfiguration",
+      "security",
+      "security-tools",
+      "vulnerability",
+      "vulnerability-detection",
+      "vulnerability-scanners"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_gofiber_fiber",
+    "name": "gofiber/fiber",
+    "description": "⚡️ Express inspired web framework written in Go",
+    "url": "https://github.com/gofiber/fiber",
+    "stars": 40557,
+    "growth": 124,
+    "score": 0.8972,
+    "categories": [
+      "Web Development"
+    ],
+    "source": "github_trending",
+    "language": "Go",
+    "tags": [
+      "nlp:web-development"
+    ],
+    "raw_topics": [
+      "express",
+      "expressjs",
+      "fast",
+      "fiber",
+      "flexible",
+      "framework",
+      "friendly",
+      "go",
+      "golang",
+      "hacktoberfest",
+      "hacktoberfest2020",
+      "nodejs",
+      "performance",
+      "rest-api",
+      "web"
+    ],
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_jamwithai_production-agentic-rag-course",
+    "name": "jamwithai/production-agentic-rag-course",
+    "description": "",
+    "url": "https://github.com/jamwithai/production-agentic-rag-course",
+    "stars": 10758,
+    "growth": 170,
+    "score": 0.7712,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_vllm-project_vllm-ascend",
+    "name": "vllm-project/vllm-ascend",
+    "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "url": "https://github.com/vllm-project/vllm-ascend",
+    "stars": 3319,
+    "growth": 6,
+    "score": 0.6581,
+    "categories": [
+      "PlayStation Homebrew & Linux"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "nlp:playstation-homebrew-linux"
+    ],
+    "raw_topics": [
+      "inference",
+      "llm",
+      "llm-serving",
+      "llmops",
+      "mlops",
+      "model-serving",
+      "transformer",
+      "vllm"
+    ],
+    "raw_license": "Apache-2.0"
   }
 ]
