@@ -1,8 +1,8 @@
 # 🚀 Stellar Content Engine — Dashboard
 
 > [!tip] **Estado del Sistema**
-> 🕒 Última actualización: `2026-12-16 16:56`
-> 📦 **49** proyectos curados en **9** categorías
+> 🕒 Última actualización: `2026-12-17 11:19`
+> 📦 **15** proyectos curados en **9** categorías
 
 ---
 
@@ -12,16 +12,16 @@
 
 | # | Repositorio | ⭐ Stars | 📈 Growth | 🌐 Lang |
 | :---: | :--- | ---: | ---: | :--- |
-| 1 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | 17.4k | +2.6k | Python |
-| 2 | [**hyperframes**](https://github.com/heygen-com/hyperframes) | 108.1k | +2.1k | TypeScript |
-| 3 | [**skills**](https://github.com/mattpocock/skills) | 349.2k | +1.3k | Shell |
-| 4 | [**horizon**](https://github.com/horizon-rust/horizon) | 14.6k | +1.0k | Rust |
-| 5 | [**rusty-teams**](https://github.com/danieldaeschle/rusty-teams) | 2.4k | +830 | Rust |
-| 6 | [**plugins**](https://github.com/openai/plugins) | 9.7k | +621 | JavaScript |
-| 7 | [**passenger**](https://github.com/Zaneris/passenger) | 1.8k | +521 | C# |
-| 8 | [**production-agentic-rag-course**](https://github.com/jamwithai/production-agentic-rag-course) | 10.8k | +170 | Python |
-| 9 | [**claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | 70.9k | +160 | HTML |
-| 10 | [**fiber**](https://github.com/gofiber/fiber) | 40.6k | +124 | Go |
+| 1 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | 18.5k | +1.4k | Python |
+| 2 | [**skills**](https://github.com/mattpocock/skills) | 350.2k | +1.3k | Shell |
+| 3 | [**claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | 71.9k | +1.3k | HTML |
+| 4 | [**plugins**](https://github.com/openai/plugins) | 10.7k | +1.2k | JavaScript |
+| 5 | [**rusty-teams**](https://github.com/danieldaeschle/rusty-teams) | 2.9k | +669 | Rust |
+| 6 | [**superpowers**](https://github.com/obra/superpowers) | 339.4k | +576 | Shell |
+| 7 | [**fiber**](https://github.com/gofiber/fiber) | 40.8k | +388 | Go |
+| 8 | [**passenger**](https://github.com/Zaneris/passenger) | 2.0k | +388 | C# |
+| 9 | [**trivy**](https://github.com/aquasecurity/trivy) | 40.7k | +366 | Go |
+| 10 | [**openpilot**](https://github.com/commaai/openpilot) | 64.9k | +359 | Python |
 
 ---
 
@@ -31,16 +31,16 @@
 
 | # | Repositorio | Score | ⭐ Stars | 🏷️ Category |
 | :---: | :--- | ---: | ---: | :--- |
-| 🥇 | [**plugins**](https://github.com/openai/plugins) | **1.00** | 9.7k | AI & Data Science |
-| 🥈 | [**hyperframes**](https://github.com/heygen-com/hyperframes) | **1.00** | 108.1k | Web Development |
-| 🥉 | [**claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | **1.00** | 70.9k | Cybersecurity & Hacking |
-| 4 | [**skills**](https://github.com/mattpocock/skills) | **1.00** | 349.2k | Otros |
-| 5 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | **1.00** | 17.4k | PlayStation Homebrew & Linux |
-| 6 | [**horizon**](https://github.com/horizon-rust/horizon) | **1.00** | 14.6k | Otros |
-| 7 | [**passenger**](https://github.com/Zaneris/passenger) | **0.98** | 1.8k | Otros |
-| 8 | [**rusty-teams**](https://github.com/danieldaeschle/rusty-teams) | **0.94** | 2.4k | Mobile Development |
-| 9 | [**trivy**](https://github.com/aquasecurity/trivy) | **0.92** | 40.4k | Automation & DevOps |
-| 10 | [**fiber**](https://github.com/gofiber/fiber) | **0.90** | 40.6k | Web Development |
+| 🥇 | [**plugins**](https://github.com/openai/plugins) | **1.00** | 10.7k | AI & Data Science |
+| 🥈 | [**skills**](https://github.com/mattpocock/skills) | **1.00** | 350.2k | Otros |
+| 🥉 | [**claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | **1.00** | 71.9k | Cybersecurity & Hacking |
+| 4 | [**openpilot**](https://github.com/commaai/openpilot) | **1.00** | 64.9k | PlayStation Homebrew & Linux |
+| 5 | [**trivy**](https://github.com/aquasecurity/trivy) | **1.00** | 40.7k | Automation & DevOps |
+| 6 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | **1.00** | 18.5k | PlayStation Homebrew & Linux |
+| 7 | [**superpowers**](https://github.com/obra/superpowers) | **1.00** | 339.4k | Python & Backend |
+| 8 | [**fiber**](https://github.com/gofiber/fiber) | **1.00** | 40.8k | Web Development |
+| 9 | [**rusty-teams**](https://github.com/danieldaeschle/rusty-teams) | **0.93** | 2.9k | Mobile Development |
+| 10 | [**passenger**](https://github.com/Zaneris/passenger) | **0.92** | 2.0k | Otros |
 
 ---
 
@@ -87,14 +87,14 @@
 
 | Categoría | Proyectos | Mejor Score |
 | :--- | ---: | ---: |
-| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 21 | **0.78** |
-| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 4 | **0.73** |
-| [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 5 | **0.75** |
-| [**Mobile Development**](Categorias/Mobile_Development.md) | 5 | **0.50** |
-| [**Otros**](Categorias/Otros.md) | 6 | **0.83** |
-| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **0.34** |
-| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.40** |
-| [**Web Development**](Categorias/Web_Development.md) | 1 | **0.80** |
+| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 1 | **1.00** |
+| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 1 | **1.00** |
+| [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 1 | **1.00** |
+| [**Mobile Development**](Categorias/Mobile_Development.md) | 1 | **0.93** |
+| [**Otros**](Categorias/Otros.md) | 2 | **1.00** |
+| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **1.00** |
+| [**Python & Backend**](Categorias/Python_&_Backend.md) | 2 | **1.00** |
+| [**Web Development**](Categorias/Web_Development.md) | 1 | **1.00** |
 | [**Web3 & Blockchain**](Categorias/Web3_&_Blockchain.md) | 4 | **0.50** |
 
 ---

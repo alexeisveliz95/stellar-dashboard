@@ -488,3 +488,6 @@
 | 2026-12-16 | **1** | [Decepticon](https://github.com/BitterSecurity/Decepticon) | +2615 | 17.4k | `1.00` |
 | 2026-12-16 | **2** | [hyperframes](https://github.com/heygen-com/hyperframes) | +2126 | 108.1k | `1.00` |
 | 2026-12-16 | **3** | [skills](https://github.com/mattpocock/skills) | +1313 | 349.2k | `1.00` |
+| 2026-12-17 | **1** | [Decepticon](https://github.com/BitterSecurity/Decepticon) | +1432 | 18.5k | `1.00` |
+| 2026-12-17 | **2** | [skills](https://github.com/mattpocock/skills) | +1341 | 350.2k | `1.00` |
+| 2026-12-17 | **3** | [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | +1270 | 71.9k | `1.00` |
