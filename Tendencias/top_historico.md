@@ -491,3 +491,6 @@
 | 2026-12-17 | **1** | [Decepticon](https://github.com/BitterSecurity/Decepticon) | +1432 | 18.5k | `1.00` |
 | 2026-12-17 | **2** | [skills](https://github.com/mattpocock/skills) | +1341 | 350.2k | `1.00` |
 | 2026-12-17 | **3** | [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | +1270 | 71.9k | `1.00` |
+| 2026-12-18 | **1** | [skills](https://github.com/mattpocock/skills) | +1347 | 351.4k | `1.00` |
+| 2026-12-18 | **2** | [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | +1265 | 73.0k | `1.00` |
+| 2026-12-18 | **3** | [plugins](https://github.com/openai/plugins) | +1248 | 11.8k | `1.00` |

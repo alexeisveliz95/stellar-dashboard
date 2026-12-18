@@ -1,8 +1,8 @@
 # 📂 PlayStation Homebrew & Linux
 
 > [!info] Resumen de Categoría
-> **2 proyectos** · ⭐ Mejor score: **0.34** · Estrellas totales: **1.7k**
-> Actualizado: `2026-05-17 09:29`
+> **2 proyectos** · ⭐ Mejor score: **0.99** · Estrellas totales: **69.1k**
+> Actualizado: `2026-12-18 10:53`
 
 ---
 
@@ -10,7 +10,7 @@
 
 | Proyecto | Score | Stars | Momentum | Descripción |
 | :--- | ---: | ---: | ---: | :--- |
-| [**ps5-linux-loader**](https://github.com/ps5-linux/ps5-linux-loader) | **0.34** | 1.4k | `░░░░░░░░░░` | Linux payload implementing HV exploits to run a custom bootloader |
-| [**ps5-y2jb-autoloader**](https://github.com/itsPLK/ps5-y2jb-autoloader) | **0.23** | 269 | `░░░░░░░░░░` | An automated payload loader for exploited PS5 consoles |
+| [**openpilot**](https://github.com/commaai/openpilot) | **0.99** | 65.6k | `█░░░░░░░░░` | openpilot is an operating system for robotics. Currently, it upgrades the driver assistance… |
+| [**vllm-ascend**](https://github.com/vllm-project/vllm-ascend) | **0.70** | 3.5k | `██████████` | Community maintained hardware plugin for vLLM on Huawei Ascend |
 
 ---
