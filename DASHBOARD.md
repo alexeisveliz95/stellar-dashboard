@@ -1,8 +1,8 @@
 # 🚀 Stellar Content Engine — Dashboard
 
 > [!tip] **Estado del Sistema**
-> 🕒 Última actualización: `2026-12-18 12:21`
-> 📦 **49** proyectos curados en **9** categorías
+> 🕒 Última actualización: `2026-12-19 10:25`
+> 📦 **22** proyectos curados en **9** categorías
 
 ---
 
@@ -12,16 +12,16 @@
 
 | # | Repositorio | ⭐ Stars | 📈 Growth | 🌐 Lang |
 | :---: | :--- | ---: | ---: | :--- |
-| 1 | [**skills**](https://github.com/mattpocock/skills) | 351.4k | +1.3k | Shell |
-| 2 | [**claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | 73.0k | +1.3k | HTML |
-| 3 | [**plugins**](https://github.com/openai/plugins) | 11.8k | +1.2k | JavaScript |
-| 4 | [**cinetic**](https://github.com/Leonxlnx/cinetic) | 3.2k | +812 | TypeScript |
-| 5 | [**superpowers**](https://github.com/obra/superpowers) | 340.1k | +571 | Shell |
-| 6 | [**trivy**](https://github.com/aquasecurity/trivy) | 41.0k | +369 | Go |
-| 7 | [**gemini-skills**](https://github.com/google-gemini/gemini-skills) | 6.3k | +265 | Python |
-| 8 | [**openpilot**](https://github.com/commaai/openpilot) | 65.6k | +218 | Python |
-| 9 | [**unitycatalog**](https://github.com/unitycatalog/unitycatalog) | 3.8k | +137 | Java |
-| 10 | [**vllm-ascend**](https://github.com/vllm-project/vllm-ascend) | 3.5k | +136 | Python |
+| 1 | [**skills**](https://github.com/mattpocock/skills) | 352.5k | +1.2k | Shell |
+| 2 | [**claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | 73.9k | +1.2k | HTML |
+| 3 | [**plugins**](https://github.com/openai/plugins) | 12.2k | +1.1k | JavaScript |
+| 4 | [**openpilot**](https://github.com/commaai/openpilot) | 66.0k | +719 | Python |
+| 5 | [**gemini-skills**](https://github.com/google-gemini/gemini-skills) | 6.8k | +718 | Python |
+| 6 | [**superpowers**](https://github.com/obra/superpowers) | 340.6k | +712 | Shell |
+| 7 | [**cinetic**](https://github.com/Leonxlnx/cinetic) | 4.5k | +677 | TypeScript |
+| 8 | [**trivy**](https://github.com/aquasecurity/trivy) | 41.2k | +323 | Go |
+| 9 | [**unitycatalog**](https://github.com/unitycatalog/unitycatalog) | 4.2k | +68 | Java |
+| 10 | [**physicsnemo**](https://github.com/NVIDIA/physicsnemo) | 3.9k | +38 | Python |
 
 ---
 
@@ -31,16 +31,16 @@
 
 | # | Repositorio | Score | ⭐ Stars | 🏷️ Category |
 | :---: | :--- | ---: | ---: | :--- |
-| 🥇 | [**skills**](https://github.com/mattpocock/skills) | **1.00** | 351.4k | Otros |
-| 🥈 | [**plugins**](https://github.com/openai/plugins) | **1.00** | 11.8k | AI & Data Science |
-| 🥉 | [**claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | **1.00** | 73.0k | Cybersecurity & Hacking |
-| 4 | [**superpowers**](https://github.com/obra/superpowers) | **1.00** | 340.1k | Python & Backend |
-| 5 | [**trivy**](https://github.com/aquasecurity/trivy) | **1.00** | 41.0k | Automation & DevOps |
-| 6 | [**openpilot**](https://github.com/commaai/openpilot) | **0.99** | 65.6k | PlayStation Homebrew & Linux |
-| 7 | [**cinetic**](https://github.com/Leonxlnx/cinetic) | **0.94** | 3.2k | Web Development |
-| 8 | [**gemini-skills**](https://github.com/google-gemini/gemini-skills) | **0.88** | 6.3k | Python & Backend |
-| 9 | [**anarlog**](https://github.com/fastrepl/anarlog) | **0.88** | 10.2k | AI & Data Science |
-| 10 | [**unitycatalog**](https://github.com/unitycatalog/unitycatalog) | **0.87** | 3.8k | AI & Data Science |
+| 🥇 | [**skills**](https://github.com/mattpocock/skills) | **1.00** | 352.5k | Otros |
+| 🥈 | [**cinetic**](https://github.com/Leonxlnx/cinetic) | **1.00** | 4.5k | Web Development |
+| 🥉 | [**plugins**](https://github.com/openai/plugins) | **1.00** | 12.2k | AI & Data Science |
+| 4 | [**gemini-skills**](https://github.com/google-gemini/gemini-skills) | **1.00** | 6.8k | Python & Backend |
+| 5 | [**openpilot**](https://github.com/commaai/openpilot) | **1.00** | 66.0k | PlayStation Homebrew & Linux |
+| 6 | [**claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | **1.00** | 73.9k | Cybersecurity & Hacking |
+| 7 | [**superpowers**](https://github.com/obra/superpowers) | **1.00** | 340.6k | Python & Backend |
+| 8 | [**trivy**](https://github.com/aquasecurity/trivy) | **1.00** | 41.2k | Automation & DevOps |
+| 9 | [**anarlog**](https://github.com/fastrepl/anarlog) | **0.88** | 10.8k | AI & Data Science |
+| 10 | [**physicsnemo**](https://github.com/NVIDIA/physicsnemo) | **0.82** | 3.9k | AI & Data Science |
 
 ---
 
@@ -87,14 +87,14 @@
 
 | Categoría | Proyectos | Mejor Score |
 | :--- | ---: | ---: |
-| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 21 | **0.78** |
-| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 4 | **0.73** |
-| [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 5 | **0.75** |
+| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 4 | **1.00** |
+| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 1 | **1.00** |
+| [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 1 | **1.00** |
 | [**Mobile Development**](Categorias/Mobile_Development.md) | 5 | **0.50** |
-| [**Otros**](Categorias/Otros.md) | 6 | **0.83** |
-| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **0.34** |
-| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.40** |
-| [**Web Development**](Categorias/Web_Development.md) | 1 | **0.80** |
+| [**Otros**](Categorias/Otros.md) | 2 | **1.00** |
+| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **1.00** |
+| [**Python & Backend**](Categorias/Python_&_Backend.md) | 2 | **1.00** |
+| [**Web Development**](Categorias/Web_Development.md) | 1 | **1.00** |
 | [**Web3 & Blockchain**](Categorias/Web3_&_Blockchain.md) | 4 | **0.50** |
 
 ---

@@ -494,3 +494,6 @@
 | 2026-12-18 | **1** | [skills](https://github.com/mattpocock/skills) | +1347 | 351.4k | `1.00` |
 | 2026-12-18 | **2** | [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | +1265 | 73.0k | `1.00` |
 | 2026-12-18 | **3** | [plugins](https://github.com/openai/plugins) | +1248 | 11.8k | `1.00` |
+| 2026-12-19 | **1** | [skills](https://github.com/mattpocock/skills) | +1243 | 352.5k | `1.00` |
+| 2026-12-19 | **2** | [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | +1184 | 73.9k | `1.00` |
+| 2026-12-19 | **3** | [plugins](https://github.com/openai/plugins) | +1136 | 12.2k | `1.00` |
