@@ -4,8 +4,8 @@
     "name": "mattpocock/skills",
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "url": "https://github.com/mattpocock/skills",
-    "stars": 351396,
-    "growth": 1347,
+    "stars": 352494,
+    "growth": 1243,
     "score": 1.0,
     "categories": [
       "Otros"
@@ -15,12 +15,38 @@
     "raw_license": "MIT"
   },
   {
+    "id": "github_trending_Leonxlnx_cinetic",
+    "name": "Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "stars": 4522,
+    "growth": 677,
+    "score": 1.0,
+    "categories": [
+      "Web Development"
+    ],
+    "source": "github_trending",
+    "language": "TypeScript",
+    "tags": [
+      "nlp:web-development"
+    ],
+    "raw_topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "launch-video",
+      "motion-design",
+      "remotion"
+    ],
+    "raw_license": "MIT"
+  },
+  {
     "id": "github_trending_openai_plugins",
     "name": "openai/plugins",
     "description": "OpenAI Plugins",
     "url": "https://github.com/openai/plugins",
-    "stars": 11762,
-    "growth": 1248,
+    "stars": 12177,
+    "growth": 1136,
     "score": 1.0,
     "categories": [
       "AI & Data Science"
@@ -32,12 +58,58 @@
     ]
   },
   {
+    "id": "github_trending_google-gemini_gemini-skills",
+    "name": "google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "stars": 6751,
+    "growth": 718,
+    "score": 1.0,
+    "categories": [
+      "Python & Backend"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "nlp:python-backend"
+    ],
+    "raw_topics": [
+      "gemini",
+      "gemini-api",
+      "skills"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_commaai_openpilot",
+    "name": "commaai/openpilot",
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "url": "https://github.com/commaai/openpilot",
+    "stars": 65974,
+    "growth": 719,
+    "score": 1.0,
+    "categories": [
+      "PlayStation Homebrew & Linux"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "nlp:playstation-homebrew-linux"
+    ],
+    "raw_topics": [
+      "advanced-driver-assistance-systems",
+      "driver-assistance-systems",
+      "robotics"
+    ],
+    "raw_license": "MIT"
+  },
+  {
     "id": "github_trending_shanraisshan_claude-code-best-practice",
     "name": "shanraisshan/claude-code-best-practice",
     "description": "from vibe coding to agentic engineering - practice makes claude perfect",
     "url": "https://github.com/shanraisshan/claude-code-best-practice",
-    "stars": 73030,
-    "growth": 1265,
+    "stars": 73904,
+    "growth": 1184,
     "score": 1.0,
     "categories": [
       "Cybersecurity & Hacking"
@@ -76,8 +148,8 @@
     "name": "obra/superpowers",
     "description": "An agentic skills framework & software development methodology that works.",
     "url": "https://github.com/obra/superpowers",
-    "stars": 340092,
-    "growth": 571,
+    "stars": 340638,
+    "growth": 712,
     "score": 1.0,
     "categories": [
       "Python & Backend"
@@ -104,8 +176,8 @@
     "name": "aquasecurity/trivy",
     "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
     "url": "https://github.com/aquasecurity/trivy",
-    "stars": 40965,
-    "growth": 369,
+    "stars": 41195,
+    "growth": 323,
     "score": 1.0,
     "categories": [
       "Automation & DevOps"
@@ -135,85 +207,13 @@
     "raw_license": "Apache-2.0"
   },
   {
-    "id": "github_trending_commaai_openpilot",
-    "name": "commaai/openpilot",
-    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-    "url": "https://github.com/commaai/openpilot",
-    "stars": 65610,
-    "growth": 218,
-    "score": 0.99,
-    "categories": [
-      "PlayStation Homebrew & Linux"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "nlp:playstation-homebrew-linux"
-    ],
-    "raw_topics": [
-      "advanced-driver-assistance-systems",
-      "driver-assistance-systems",
-      "robotics"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_Leonxlnx_cinetic",
-    "name": "Leonxlnx/cinetic",
-    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-    "url": "https://github.com/Leonxlnx/cinetic",
-    "stars": 3231,
-    "growth": 812,
-    "score": 0.9419,
-    "categories": [
-      "Web Development"
-    ],
-    "source": "github_trending",
-    "language": "TypeScript",
-    "tags": [
-      "nlp:web-development"
-    ],
-    "raw_topics": [
-      "agent-skills",
-      "claude-code",
-      "claude-skills",
-      "launch-video",
-      "motion-design",
-      "remotion"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_google-gemini_gemini-skills",
-    "name": "google-gemini/gemini-skills",
-    "description": "Skills for the Gemini API, SDK and model/agent interactions",
-    "url": "https://github.com/google-gemini/gemini-skills",
-    "stars": 6305,
-    "growth": 265,
-    "score": 0.881,
-    "categories": [
-      "Python & Backend"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "nlp:python-backend"
-    ],
-    "raw_topics": [
-      "gemini",
-      "gemini-api",
-      "skills"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
     "id": "github_trending_fastrepl_anarlog",
     "name": "fastrepl/anarlog",
     "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
     "url": "https://github.com/fastrepl/anarlog",
-    "stars": 10209,
-    "growth": 16,
-    "score": 0.8766,
+    "stars": 10785,
+    "growth": 24,
+    "score": 0.8806,
     "categories": [
       "AI & Data Science"
     ],
@@ -240,39 +240,13 @@
     "raw_license": "MIT"
   },
   {
-    "id": "github_trending_unitycatalog_unitycatalog",
-    "name": "unitycatalog/unitycatalog",
-    "description": "Open, Multi-modal Catalog for Data & AI",
-    "url": "https://github.com/unitycatalog/unitycatalog",
-    "stars": 3784,
-    "growth": 137,
-    "score": 0.8735,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Java",
-    "tags": [
-      "nlp:ai-data-science"
-    ],
-    "raw_topics": [
-      "apache-iceberg",
-      "apache-spark",
-      "catalog-managed-tables",
-      "delta-lake",
-      "iceberg-rest-catalog",
-      "unity-catalog"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
     "id": "github_trending_NVIDIA_physicsnemo",
     "name": "NVIDIA/physicsnemo",
     "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
     "url": "https://github.com/NVIDIA/physicsnemo",
-    "stars": 3630,
-    "growth": 37,
-    "score": 0.8385,
+    "stars": 3923,
+    "growth": 38,
+    "score": 0.8159,
     "categories": [
       "AI & Data Science"
     ],
@@ -299,13 +273,39 @@
     "raw_license": "Apache-2.0"
   },
   {
+    "id": "github_trending_unitycatalog_unitycatalog",
+    "name": "unitycatalog/unitycatalog",
+    "description": "Open, Multi-modal Catalog for Data & AI",
+    "url": "https://github.com/unitycatalog/unitycatalog",
+    "stars": 4161,
+    "growth": 68,
+    "score": 0.8145,
+    "categories": [
+      "AI & Data Science"
+    ],
+    "source": "github_trending",
+    "language": "Java",
+    "tags": [
+      "nlp:ai-data-science"
+    ],
+    "raw_topics": [
+      "apache-iceberg",
+      "apache-spark",
+      "catalog-managed-tables",
+      "delta-lake",
+      "iceberg-rest-catalog",
+      "unity-catalog"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
     "id": "github_trending_php_php-src",
     "name": "php/php-src",
     "description": "The PHP Interpreter",
     "url": "https://github.com/php/php-src",
-    "stars": 41931,
-    "growth": 17,
-    "score": 0.8062,
+    "stars": 42013,
+    "growth": 24,
+    "score": 0.8097,
     "categories": [
       "Otros"
     ],
@@ -318,9 +318,9 @@
     "name": "vllm-project/vllm-ascend",
     "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
     "url": "https://github.com/vllm-project/vllm-ascend",
-    "stars": 3461,
-    "growth": 136,
-    "score": 0.6971,
+    "stars": 3537,
+    "growth": 22,
+    "score": 0.6145,
     "categories": [
       "PlayStation Homebrew & Linux"
     ],
