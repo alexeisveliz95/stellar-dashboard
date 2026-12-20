@@ -1,8 +1,8 @@
 # 🚀 Stellar Content Engine — Dashboard
 
 > [!tip] **Estado del Sistema**
-> 🕒 Última actualización: `2026-12-19 11:45`
-> 📦 **49** proyectos curados en **9** categorías
+> 🕒 Última actualización: `2026-12-20 10:34`
+> 📦 **22** proyectos curados en **9** categorías
 
 ---
 
@@ -12,16 +12,16 @@
 
 | # | Repositorio | ⭐ Stars | 📈 Growth | 🌐 Lang |
 | :---: | :--- | ---: | ---: | :--- |
-| 1 | [**skills**](https://github.com/mattpocock/skills) | 352.5k | +1.2k | Shell |
-| 2 | [**claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | 73.9k | +1.2k | HTML |
-| 3 | [**plugins**](https://github.com/openai/plugins) | 12.2k | +1.1k | JavaScript |
-| 4 | [**openpilot**](https://github.com/commaai/openpilot) | 66.0k | +719 | Python |
-| 5 | [**gemini-skills**](https://github.com/google-gemini/gemini-skills) | 6.8k | +718 | Python |
-| 6 | [**superpowers**](https://github.com/obra/superpowers) | 340.6k | +712 | Shell |
-| 7 | [**cinetic**](https://github.com/Leonxlnx/cinetic) | 4.5k | +677 | TypeScript |
-| 8 | [**trivy**](https://github.com/aquasecurity/trivy) | 41.2k | +323 | Go |
-| 9 | [**unitycatalog**](https://github.com/unitycatalog/unitycatalog) | 4.2k | +68 | Java |
-| 10 | [**physicsnemo**](https://github.com/NVIDIA/physicsnemo) | 3.9k | +38 | Python |
+| 1 | [**cinetic**](https://github.com/Leonxlnx/cinetic) | 5.9k | +1.3k | TypeScript |
+| 2 | [**skills**](https://github.com/mattpocock/skills) | 353.4k | +1.2k | Shell |
+| 3 | [**anarlog**](https://github.com/fastrepl/anarlog) | 11.3k | +595 | Rust |
+| 4 | [**gemini-skills**](https://github.com/google-gemini/gemini-skills) | 7.3k | +464 | Python |
+| 5 | [**openpilot**](https://github.com/commaai/openpilot) | 66.3k | +382 | Python |
+| 6 | [**GNM**](https://github.com/google/GNM) | 3.5k | +351 | Python |
+| 7 | [**physicsnemo**](https://github.com/NVIDIA/physicsnemo) | 4.2k | +304 | Python |
+| 8 | [**hexstrike-ai**](https://github.com/0x4m4/hexstrike-ai) | 16.0k | +299 | Python |
+| 9 | [**immich**](https://github.com/immich-app/immich) | 122.6k | +165 | TypeScript |
+| 10 | [**openhaystack**](https://github.com/seemoo-lab/openhaystack) | 15.1k | +128 | Swift |
 
 ---
 
@@ -31,16 +31,16 @@
 
 | # | Repositorio | Score | ⭐ Stars | 🏷️ Category |
 | :---: | :--- | ---: | ---: | :--- |
-| 🥇 | [**skills**](https://github.com/mattpocock/skills) | **1.00** | 352.5k | Otros |
-| 🥈 | [**cinetic**](https://github.com/Leonxlnx/cinetic) | **1.00** | 4.5k | Web Development |
-| 🥉 | [**plugins**](https://github.com/openai/plugins) | **1.00** | 12.2k | AI & Data Science |
-| 4 | [**gemini-skills**](https://github.com/google-gemini/gemini-skills) | **1.00** | 6.8k | Python & Backend |
-| 5 | [**openpilot**](https://github.com/commaai/openpilot) | **1.00** | 66.0k | PlayStation Homebrew & Linux |
-| 6 | [**claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | **1.00** | 73.9k | Cybersecurity & Hacking |
-| 7 | [**superpowers**](https://github.com/obra/superpowers) | **1.00** | 340.6k | Python & Backend |
-| 8 | [**trivy**](https://github.com/aquasecurity/trivy) | **1.00** | 41.2k | Automation & DevOps |
-| 9 | [**anarlog**](https://github.com/fastrepl/anarlog) | **0.88** | 10.8k | AI & Data Science |
-| 10 | [**physicsnemo**](https://github.com/NVIDIA/physicsnemo) | **0.82** | 3.9k | AI & Data Science |
+| 🥇 | [**cinetic**](https://github.com/Leonxlnx/cinetic) | **1.00** | 5.9k | Web Development |
+| 🥈 | [**agentic-awesome-skills**](https://github.com/sickn33/agentic-awesome-skills) | **1.00** | 52.4k | AI & Data Science |
+| 🥉 | [**skills**](https://github.com/mattpocock/skills) | **1.00** | 353.4k | Otros |
+| 4 | [**openpilot**](https://github.com/commaai/openpilot) | **1.00** | 66.3k | PlayStation Homebrew & Linux |
+| 5 | [**anarlog**](https://github.com/fastrepl/anarlog) | **1.00** | 11.3k | AI & Data Science |
+| 6 | [**hexstrike-ai**](https://github.com/0x4m4/hexstrike-ai) | **1.00** | 16.0k | Cybersecurity & Hacking |
+| 7 | [**gemini-skills**](https://github.com/google-gemini/gemini-skills) | **0.97** | 7.3k | Python & Backend |
+| 8 | [**physicsnemo**](https://github.com/NVIDIA/physicsnemo) | **0.97** | 4.2k | AI & Data Science |
+| 9 | [**immich**](https://github.com/immich-app/immich) | **0.97** | 122.6k | Mobile Development |
+| 10 | [**openhaystack**](https://github.com/seemoo-lab/openhaystack) | **0.96** | 15.1k | Cybersecurity & Hacking |
 
 ---
 
@@ -87,14 +87,14 @@
 
 | Categoría | Proyectos | Mejor Score |
 | :--- | ---: | ---: |
-| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 21 | **0.78** |
+| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 4 | **1.00** |
 | [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 4 | **0.73** |
-| [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 5 | **0.75** |
-| [**Mobile Development**](Categorias/Mobile_Development.md) | 5 | **0.50** |
-| [**Otros**](Categorias/Otros.md) | 6 | **0.83** |
-| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **0.34** |
-| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.40** |
-| [**Web Development**](Categorias/Web_Development.md) | 1 | **0.80** |
+| [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 2 | **1.00** |
+| [**Mobile Development**](Categorias/Mobile_Development.md) | 1 | **0.97** |
+| [**Otros**](Categorias/Otros.md) | 4 | **1.00** |
+| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 1 | **1.00** |
+| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.97** |
+| [**Web Development**](Categorias/Web_Development.md) | 1 | **1.00** |
 | [**Web3 & Blockchain**](Categorias/Web3_&_Blockchain.md) | 4 | **0.50** |
 
 ---
