@@ -1,7 +1,114 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T10:24:43.142615+00:00",
+  "updated_at": "2026-12-21T01:50:15.561251+00:00",
   "weeks": [
+    {
+      "week_id": "2026-W52",
+      "week_start": "2026-12-21",
+      "generated_at": "2026-12-21T01:50:15.561251+00:00",
+      "picks": [
+        {
+          "name": "Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "score": 0.0,
+          "stars": 14800,
+          "growth": 3388,
+          "momentum": 1.0,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "score": 0.0,
+          "stars": 17400,
+          "growth": 2615,
+          "momentum": 0.4,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "score": 0.0,
+          "stars": 108100,
+          "growth": 2126,
+          "momentum": 0.1,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "score": 0.0,
+          "stars": 40200,
+          "growth": 1524,
+          "momentum": 0.2,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "skills",
+          "url": "https://github.com/mattpocock/skills",
+          "score": 0.0,
+          "stars": 351400,
+          "growth": 1347,
+          "momentum": 0.1,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "score": 0.0,
+          "stars": 211700,
+          "growth": 1323,
+          "momentum": 0.1,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "score": 0.0,
+          "stars": 5900,
+          "growth": 1319,
+          "momentum": 1.0,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "score": 0.0,
+          "stars": 71900,
+          "growth": 1270,
+          "momentum": 0.1,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "plugins",
+          "url": "https://github.com/openai/plugins",
+          "score": 0.0,
+          "stars": 11800,
+          "growth": 1248,
+          "momentum": 0.4,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "horizon",
+          "url": "https://github.com/horizon-rust/horizon",
+          "score": 0.0,
+          "stars": 14600,
+          "growth": 1040,
+          "momentum": 0.2,
+          "language": null,
+          "description": null
+        }
+      ]
+    },
     {
       "week_id": "2026-W51",
       "week_start": "2026-12-14",
@@ -317,113 +424,6 @@
           "score": 0.0,
           "stars": 70800,
           "growth": 828,
-          "momentum": 0.1,
-          "language": null,
-          "description": null
-        }
-      ]
-    },
-    {
-      "week_id": "2026-W48",
-      "week_start": "2026-11-23",
-      "generated_at": "2026-11-23T03:29:31.967884+00:00",
-      "picks": [
-        {
-          "name": "ECC",
-          "url": "https://github.com/affaan-m/ECC",
-          "score": 0.75,
-          "stars": 306100,
-          "growth": 1109,
-          "momentum": 0.1,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "n8n",
-          "url": "https://github.com/n8n-io/n8n",
-          "score": 0.73,
-          "stars": 210900,
-          "growth": 315,
-          "momentum": 0.1,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "Claude-BugHunter",
-          "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "score": 0.0,
-          "stars": 10500,
-          "growth": 2322,
-          "momentum": 0.5,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "superpowers",
-          "url": "https://github.com/obra/superpowers",
-          "score": 0.0,
-          "stars": 321700,
-          "growth": 2029,
-          "momentum": 0.1,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "univer",
-          "url": "https://github.com/dream-num/univer",
-          "score": 0.0,
-          "stars": 27500,
-          "growth": 1878,
-          "momentum": 0.2,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "paper-orchestra",
-          "url": "https://github.com/google-research/paper-orchestra",
-          "score": 0.0,
-          "stars": 3800,
-          "growth": 1529,
-          "momentum": 1.0,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "ag-ui",
-          "url": "https://github.com/ag-ui-protocol/ag-ui",
-          "score": 0.0,
-          "stars": 19800,
-          "growth": 1444,
-          "momentum": 0.1,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "firecrawl",
-          "url": "https://github.com/firecrawl/firecrawl",
-          "score": 0.0,
-          "stars": 204800,
-          "growth": 1226,
-          "momentum": 0.1,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "Ghost-Downloader-3",
-          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-          "score": 0.0,
-          "stars": 13400,
-          "growth": 1082,
-          "momentum": 0.2,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "last30days-skill",
-          "url": "https://github.com/mvanhorn/last30days-skill",
-          "score": 0.0,
-          "stars": 69600,
-          "growth": 1062,
           "momentum": 0.1,
           "language": null,
           "description": null

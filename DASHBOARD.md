@@ -1,7 +1,7 @@
 # 🚀 Stellar Content Engine — Dashboard
 
 > [!tip] **Estado del Sistema**
-> 🕒 Última actualización: `2026-12-20 11:53`
+> 🕒 Última actualización: `2026-12-21 01:50`
 > 📦 **49** proyectos curados en **9** categorías
 
 ---
@@ -50,36 +50,36 @@
 
 | # | Repositorio | Score | ⭐ Stars | 🚀 Growth | 🏷️ Category |
 | :---: | :--- | ---: | ---: | ---: | :--- |
-| 1 | [**Strata**](https://github.com/Niko1221/Strata) | — | 55.8k | +2847 | `W51` |
-| 2 | [**hindsight**](https://github.com/hindsightai/hindsight) | — | 69.6k | +2236 | `W51` |
-| 3 | [**magnitude**](https://github.com/magnitudedev/magnitude) | — | 16.2k | +1750 | `W51` |
-| 4 | [**icm-architect**](https://github.com/RinDig/icm-architect) | — | 9.8k | +1704 | `W51` |
-| 5 | [**Hentai-Park**](https://github.com/twobirdsfly/Hentai-Park) | — | 11.5k | +1651 | `W51` |
-| 6 | [**LangBot**](https://github.com/langbot-app/LangBot) | — | 23.0k | +1555 | `W51` |
-| 7 | [**security-audit-skill**](https://github.com/cloudflare/security-audit-skill) | — | 86.2k | +1418 | `W51` |
-| 8 | [**ponytail**](https://github.com/DietrichGebert/ponytail) | — | 211.7k | +1323 | `W51` |
-| 9 | [**ai-money-maker-handbook**](https://github.com/XiaomingX/ai-money-maker-handbook) | — | 12.1k | +1312 | `W51` |
-| 10 | [**openui**](https://github.com/thesysdev/openui) | — | 20.3k | +1306 | `W51` |
-| 11 | [**llama.cpp**](https://github.com/ggml-org/llama.cpp) | **0.73** | 137.4k | +169 | `W50` |
-| 12 | [**icm-architect**](https://github.com/RinDig/icm-architect) | — | 6.7k | +2810 | `W50` |
-| 13 | [**Claude-BugHunter**](https://github.com/elementalsouls/Claude-BugHunter) | — | 33.4k | +1595 | `W50` |
-| 14 | [**Strata**](https://github.com/Niko1221/Strata) | — | 52.9k | +1171 | `W50` |
-| 15 | [**skills**](https://github.com/mattpocock/skills) | — | 340.1k | +1117 | `W50` |
-| 16 | [**openui**](https://github.com/thesysdev/openui) | — | 18.8k | +1055 | `W50` |
-| 17 | [**superpowers**](https://github.com/obra/superpowers) | — | 330.5k | +1020 | `W50` |
-| 18 | [**firecrawl**](https://github.com/firecrawl/firecrawl) | — | 216.4k | +966 | `W50` |
-| 19 | [**diagram-design**](https://github.com/cathrynlavery/diagram-design) | — | 77.1k | +893 | `W50` |
-| 20 | [**Ghost-Downloader-3**](https://github.com/XiaoYouChR/Ghost-Downloader-3) | — | 24.4k | +833 | `W50` |
-| 21 | [**Claude-BugHunter**](https://github.com/elementalsouls/Claude-BugHunter) | — | 19.1k | +2037 | `W49` |
-| 22 | [**diagram-design**](https://github.com/cathrynlavery/diagram-design) | — | 72.7k | +1133 | `W49` |
-| 23 | [**firecrawl**](https://github.com/firecrawl/firecrawl) | — | 209.7k | +1131 | `W49` |
-| 24 | [**Ghost-Downloader-3**](https://github.com/XiaoYouChR/Ghost-Downloader-3) | — | 17.1k | +1102 | `W49` |
-| 25 | [**CLI-Anything**](https://github.com/HKUDS/CLI-Anything) | — | 65.4k | +1094 | `W49` |
-| 26 | [**superpowers**](https://github.com/obra/superpowers) | — | 325.7k | +1006 | `W49` |
-| 27 | [**autoclip**](https://github.com/zhouxiaoka/autoclip) | — | 15.1k | +981 | `W49` |
-| 28 | [**last30days-skill**](https://github.com/mvanhorn/last30days-skill) | — | 74.8k | +950 | `W49` |
-| 29 | [**app-store-compliance**](https://github.com/mjmirza/app-store-compliance) | — | 5.6k | +936 | `W49` |
-| 30 | [**minimind**](https://github.com/jingyaogong/minimind) | — | 70.8k | +828 | `W49` |
+| 1 | [**Hentai-Park**](https://github.com/twobirdsfly/Hentai-Park) | — | 14.8k | +3388 | `W52` |
+| 2 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | — | 17.4k | +2615 | `W52` |
+| 3 | [**hyperframes**](https://github.com/heygen-com/hyperframes) | — | 108.1k | +2126 | `W52` |
+| 4 | [**context-mode**](https://github.com/mksglu/context-mode) | — | 40.2k | +1524 | `W52` |
+| 5 | [**skills**](https://github.com/mattpocock/skills) | — | 351.4k | +1347 | `W52` |
+| 6 | [**ponytail**](https://github.com/DietrichGebert/ponytail) | — | 211.7k | +1323 | `W52` |
+| 7 | [**cinetic**](https://github.com/Leonxlnx/cinetic) | — | 5.9k | +1319 | `W52` |
+| 8 | [**claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | — | 71.9k | +1270 | `W52` |
+| 9 | [**plugins**](https://github.com/openai/plugins) | — | 11.8k | +1248 | `W52` |
+| 10 | [**horizon**](https://github.com/horizon-rust/horizon) | — | 14.6k | +1040 | `W52` |
+| 11 | [**Strata**](https://github.com/Niko1221/Strata) | — | 55.8k | +2847 | `W51` |
+| 12 | [**hindsight**](https://github.com/hindsightai/hindsight) | — | 69.6k | +2236 | `W51` |
+| 13 | [**magnitude**](https://github.com/magnitudedev/magnitude) | — | 16.2k | +1750 | `W51` |
+| 14 | [**icm-architect**](https://github.com/RinDig/icm-architect) | — | 9.8k | +1704 | `W51` |
+| 15 | [**Hentai-Park**](https://github.com/twobirdsfly/Hentai-Park) | — | 11.5k | +1651 | `W51` |
+| 16 | [**LangBot**](https://github.com/langbot-app/LangBot) | — | 23.0k | +1555 | `W51` |
+| 17 | [**security-audit-skill**](https://github.com/cloudflare/security-audit-skill) | — | 86.2k | +1418 | `W51` |
+| 18 | [**ponytail**](https://github.com/DietrichGebert/ponytail) | — | 211.7k | +1323 | `W51` |
+| 19 | [**ai-money-maker-handbook**](https://github.com/XiaomingX/ai-money-maker-handbook) | — | 12.1k | +1312 | `W51` |
+| 20 | [**openui**](https://github.com/thesysdev/openui) | — | 20.3k | +1306 | `W51` |
+| 21 | [**llama.cpp**](https://github.com/ggml-org/llama.cpp) | **0.73** | 137.4k | +169 | `W50` |
+| 22 | [**icm-architect**](https://github.com/RinDig/icm-architect) | — | 6.7k | +2810 | `W50` |
+| 23 | [**Claude-BugHunter**](https://github.com/elementalsouls/Claude-BugHunter) | — | 33.4k | +1595 | `W50` |
+| 24 | [**Strata**](https://github.com/Niko1221/Strata) | — | 52.9k | +1171 | `W50` |
+| 25 | [**skills**](https://github.com/mattpocock/skills) | — | 340.1k | +1117 | `W50` |
+| 26 | [**openui**](https://github.com/thesysdev/openui) | — | 18.8k | +1055 | `W50` |
+| 27 | [**superpowers**](https://github.com/obra/superpowers) | — | 330.5k | +1020 | `W50` |
+| 28 | [**firecrawl**](https://github.com/firecrawl/firecrawl) | — | 216.4k | +966 | `W50` |
+| 29 | [**diagram-design**](https://github.com/cathrynlavery/diagram-design) | — | 77.1k | +893 | `W50` |
+| 30 | [**Ghost-Downloader-3**](https://github.com/XiaoYouChR/Ghost-Downloader-3) | — | 24.4k | +833 | `W50` |
 
 ---
 
