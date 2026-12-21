@@ -500,3 +500,6 @@
 | 2026-12-20 | **1** | [cinetic](https://github.com/Leonxlnx/cinetic) | +1319 | 5.9k | `1.00` |
 | 2026-12-20 | **2** | [skills](https://github.com/mattpocock/skills) | +1170 | 353.4k | `1.00` |
 | 2026-12-20 | **3** | [anarlog](https://github.com/fastrepl/anarlog) | +595 | 11.3k | `1.00` |
+| 2026-12-21 | **1** | [cinetic](https://github.com/Leonxlnx/cinetic) | +1919 | 8.0k | `1.00` |
+| 2026-12-21 | **2** | [GNM](https://github.com/google/GNM) | +1826 | 5.5k | `1.00` |
+| 2026-12-21 | **3** | [anarlog](https://github.com/fastrepl/anarlog) | +791 | 12.1k | `1.00` |
