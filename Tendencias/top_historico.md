@@ -503,3 +503,6 @@
 | 2026-12-21 | **1** | [cinetic](https://github.com/Leonxlnx/cinetic) | +1919 | 8.0k | `1.00` |
 | 2026-12-21 | **2** | [GNM](https://github.com/google/GNM) | +1826 | 5.5k | `1.00` |
 | 2026-12-21 | **3** | [anarlog](https://github.com/fastrepl/anarlog) | +791 | 12.1k | `1.00` |
+| 2026-12-22 | **1** | [NOCA](https://github.com/NVIDIA/NOCA) | +3282 | 7.2k | `1.00` |
+| 2026-12-22 | **2** | [GNM](https://github.com/google/GNM) | +2300 | 7.7k | `0.97` |
+| 2026-12-22 | **3** | [cinetic](https://github.com/Leonxlnx/cinetic) | +1932 | 9.8k | `1.00` |

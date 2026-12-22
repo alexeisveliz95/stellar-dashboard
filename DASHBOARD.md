@@ -1,8 +1,8 @@
 # 🚀 Stellar Content Engine — Dashboard
 
 > [!tip] **Estado del Sistema**
-> 🕒 Última actualización: `2026-12-21 14:45`
-> 📦 **49** proyectos curados en **9** categorías
+> 🕒 Última actualización: `2026-12-22 12:18`
+> 📦 **32** proyectos curados en **9** categorías
 
 ---
 
@@ -12,16 +12,16 @@
 
 | # | Repositorio | ⭐ Stars | 📈 Growth | 🌐 Lang |
 | :---: | :--- | ---: | ---: | :--- |
-| 1 | [**cinetic**](https://github.com/Leonxlnx/cinetic) | 8.0k | +1.9k | TypeScript |
-| 2 | [**GNM**](https://github.com/google/GNM) | 5.5k | +1.8k | Python |
-| 3 | [**anarlog**](https://github.com/fastrepl/anarlog) | 12.1k | +791 | Rust |
-| 4 | [**agentic-awesome-skills**](https://github.com/sickn33/agentic-awesome-skills) | 53.2k | +752 | Python |
-| 5 | [**VoiceStudio**](https://github.com/debpalash/VoiceStudio) | 132.4k | +659 | Python |
-| 6 | [**garak**](https://github.com/NVIDIA/garak) | 11.3k | +647 | Python |
-| 7 | [**ECC**](https://github.com/affaan-m/ECC) | 326.0k | +630 | JavaScript |
-| 8 | [**OpenHack**](https://github.com/openhackai/OpenHack) | 3.5k | +511 | TypeScript |
-| 9 | [**knolo-core**](https://github.com/HiveForensics-AI/knolo-core) | 1.1k | +471 | JavaScript |
-| 10 | [**Skills**](https://github.com/MengTo/Skills) | 12.0k | +462 | HTML |
+| 1 | [**NOCA**](https://github.com/NVIDIA/NOCA) | 7.2k | +3.3k | Python |
+| 2 | [**GNM**](https://github.com/google/GNM) | 7.7k | +2.3k | Python |
+| 3 | [**cinetic**](https://github.com/Leonxlnx/cinetic) | 9.8k | +1.9k | TypeScript |
+| 4 | [**OpenHack**](https://github.com/openhackai/OpenHack) | 4.6k | +1.1k | TypeScript |
+| 5 | [**garak**](https://github.com/NVIDIA/garak) | 12.3k | +1.0k | Python |
+| 6 | [**harness2**](https://github.com/google-research/harness2) | 32.0k | +941 | Python |
+| 7 | [**Skills**](https://github.com/MengTo/Skills) | 12.9k | +918 | HTML |
+| 8 | [**Vibe-Trading**](https://github.com/HKUDS/Vibe-Trading) | 42.1k | +829 | Python |
+| 9 | [**agentic-awesome-skills**](https://github.com/sickn33/agentic-awesome-skills) | 54.0k | +826 | Python |
+| 10 | [**anarlog**](https://github.com/fastrepl/anarlog) | 12.9k | +803 | Rust |
 
 ---
 
@@ -31,16 +31,16 @@
 
 | # | Repositorio | Score | ⭐ Stars | 🏷️ Category |
 | :---: | :--- | ---: | ---: | :--- |
-| 🥇 | [**agentic-awesome-skills**](https://github.com/sickn33/agentic-awesome-skills) | **1.00** | 53.2k | AI & Data Science |
-| 🥈 | [**cinetic**](https://github.com/Leonxlnx/cinetic) | **1.00** | 8.0k | Web Development |
-| 🥉 | [**OpenHack**](https://github.com/openhackai/OpenHack) | **1.00** | 3.5k | Cybersecurity & Hacking |
-| 4 | [**VoiceStudio**](https://github.com/debpalash/VoiceStudio) | **1.00** | 132.4k | Web Development |
-| 5 | [**anarlog**](https://github.com/fastrepl/anarlog) | **1.00** | 12.1k | AI & Data Science |
-| 6 | [**Vibe-Trading**](https://github.com/HKUDS/Vibe-Trading) | **1.00** | 41.3k | Otros |
-| 7 | [**garak**](https://github.com/NVIDIA/garak) | **1.00** | 11.3k | AI & Data Science |
-| 8 | [**ECC**](https://github.com/affaan-m/ECC) | **1.00** | 326.0k | Cybersecurity & Hacking |
-| 9 | [**knolo-core**](https://github.com/HiveForensics-AI/knolo-core) | **1.00** | 1.1k | AI & Data Science |
-| 10 | [**daily_stock_analysis**](https://github.com/ZhuLinsen/daily_stock_analysis) | **1.00** | 77.9k | AI & Data Science |
+| 🥇 | [**NOCA**](https://github.com/NVIDIA/NOCA) | **1.00** | 7.2k | Automation & DevOps |
+| 🥈 | [**3FS**](https://github.com/deepseek-ai/3FS) | **1.00** | 11.9k | AI & Data Science |
+| 🥉 | [**agentic-awesome-skills**](https://github.com/sickn33/agentic-awesome-skills) | **1.00** | 54.0k | AI & Data Science |
+| 4 | [**Vibe-Trading**](https://github.com/HKUDS/Vibe-Trading) | **1.00** | 42.1k | Otros |
+| 5 | [**garak**](https://github.com/NVIDIA/garak) | **1.00** | 12.3k | AI & Data Science |
+| 6 | [**harness2**](https://github.com/google-research/harness2) | **1.00** | 32.0k | Cybersecurity & Hacking |
+| 7 | [**open-code-review**](https://github.com/alibaba/open-code-review) | **1.00** | 59.8k | AI & Data Science |
+| 8 | [**Skills**](https://github.com/MengTo/Skills) | **1.00** | 12.9k | AI & Data Science |
+| 9 | [**ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | **1.00** | 166.7k | Web Development |
+| 10 | [**anarlog**](https://github.com/fastrepl/anarlog) | **1.00** | 12.9k | AI & Data Science |
 
 ---
 
@@ -87,14 +87,14 @@
 
 | Categoría | Proyectos | Mejor Score |
 | :--- | ---: | ---: |
-| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 21 | **0.78** |
-| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 4 | **0.73** |
-| [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 5 | **0.75** |
+| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 6 | **1.00** |
+| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 1 | **1.00** |
+| [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 2 | **1.00** |
 | [**Mobile Development**](Categorias/Mobile_Development.md) | 5 | **0.50** |
-| [**Otros**](Categorias/Otros.md) | 6 | **0.83** |
+| [**Otros**](Categorias/Otros.md) | 5 | **1.00** |
 | [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **0.34** |
-| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.40** |
-| [**Web Development**](Categorias/Web_Development.md) | 1 | **0.80** |
+| [**Python & Backend**](Categorias/Python_&_Backend.md) | 2 | **1.00** |
+| [**Web Development**](Categorias/Web_Development.md) | 5 | **1.00** |
 | [**Web3 & Blockchain**](Categorias/Web3_&_Blockchain.md) | 4 | **0.50** |
 
 ---
