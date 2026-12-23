@@ -1,8 +1,8 @@
 # 🚀 Stellar Content Engine — Dashboard
 
 > [!tip] **Estado del Sistema**
-> 🕒 Última actualización: `2026-12-22 13:46`
-> 📦 **49** proyectos curados en **9** categorías
+> 🕒 Última actualización: `2026-12-23 11:57`
+> 📦 **31** proyectos curados en **9** categorías
 
 ---
 
@@ -12,16 +12,16 @@
 
 | # | Repositorio | ⭐ Stars | 📈 Growth | 🌐 Lang |
 | :---: | :--- | ---: | ---: | :--- |
-| 1 | [**NOCA**](https://github.com/NVIDIA/NOCA) | 7.2k | +3.3k | Python |
-| 2 | [**GNM**](https://github.com/google/GNM) | 7.7k | +2.3k | Python |
-| 3 | [**cinetic**](https://github.com/Leonxlnx/cinetic) | 9.8k | +1.9k | TypeScript |
-| 4 | [**OpenHack**](https://github.com/openhackai/OpenHack) | 4.6k | +1.1k | TypeScript |
-| 5 | [**garak**](https://github.com/NVIDIA/garak) | 12.3k | +1.0k | Python |
-| 6 | [**harness2**](https://github.com/google-research/harness2) | 32.0k | +941 | Python |
-| 7 | [**Skills**](https://github.com/MengTo/Skills) | 12.9k | +918 | HTML |
-| 8 | [**Vibe-Trading**](https://github.com/HKUDS/Vibe-Trading) | 42.1k | +829 | Python |
-| 9 | [**agentic-awesome-skills**](https://github.com/sickn33/agentic-awesome-skills) | 54.0k | +826 | Python |
-| 10 | [**anarlog**](https://github.com/fastrepl/anarlog) | 12.9k | +803 | Rust |
+| 1 | [**NOCA**](https://github.com/NVIDIA/NOCA) | 10.1k | +3.0k | Python |
+| 2 | [**cinetic**](https://github.com/Leonxlnx/cinetic) | 11.1k | +1.3k | TypeScript |
+| 3 | [**ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 167.9k | +1.3k | Python |
+| 4 | [**GNM**](https://github.com/google/GNM) | 8.7k | +1.1k | Python |
+| 5 | [**Deep-Live-Cam**](https://github.com/hacksider/Deep-Live-Cam) | 101.2k | +858 | Python |
+| 6 | [**harness2**](https://github.com/google-research/harness2) | 32.8k | +839 | Python |
+| 7 | [**OpenHack**](https://github.com/openhackai/OpenHack) | 5.4k | +821 | TypeScript |
+| 8 | [**Vibe-Trading**](https://github.com/HKUDS/Vibe-Trading) | 42.8k | +744 | Python |
+| 9 | [**anarlog**](https://github.com/fastrepl/anarlog) | 13.5k | +648 | Rust |
+| 10 | [**Skills**](https://github.com/MengTo/Skills) | 13.4k | +571 | HTML |
 
 ---
 
@@ -31,16 +31,16 @@
 
 | # | Repositorio | Score | ⭐ Stars | 🏷️ Category |
 | :---: | :--- | ---: | ---: | :--- |
-| 🥇 | [**NOCA**](https://github.com/NVIDIA/NOCA) | **1.00** | 7.2k | Automation & DevOps |
-| 🥈 | [**3FS**](https://github.com/deepseek-ai/3FS) | **1.00** | 11.9k | AI & Data Science |
-| 🥉 | [**agentic-awesome-skills**](https://github.com/sickn33/agentic-awesome-skills) | **1.00** | 54.0k | AI & Data Science |
-| 4 | [**Vibe-Trading**](https://github.com/HKUDS/Vibe-Trading) | **1.00** | 42.1k | Otros |
-| 5 | [**garak**](https://github.com/NVIDIA/garak) | **1.00** | 12.3k | AI & Data Science |
-| 6 | [**harness2**](https://github.com/google-research/harness2) | **1.00** | 32.0k | Cybersecurity & Hacking |
-| 7 | [**open-code-review**](https://github.com/alibaba/open-code-review) | **1.00** | 59.8k | AI & Data Science |
-| 8 | [**Skills**](https://github.com/MengTo/Skills) | **1.00** | 12.9k | AI & Data Science |
-| 9 | [**ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | **1.00** | 166.7k | Web Development |
-| 10 | [**anarlog**](https://github.com/fastrepl/anarlog) | **1.00** | 12.9k | AI & Data Science |
+| 🥇 | [**NOCA**](https://github.com/NVIDIA/NOCA) | **1.00** | 10.1k | Automation & DevOps |
+| 🥈 | [**3FS**](https://github.com/deepseek-ai/3FS) | **1.00** | 12.4k | AI & Data Science |
+| 🥉 | [**agentic-awesome-skills**](https://github.com/sickn33/agentic-awesome-skills) | **1.00** | 54.5k | AI & Data Science |
+| 4 | [**Vibe-Trading**](https://github.com/HKUDS/Vibe-Trading) | **1.00** | 42.8k | Otros |
+| 5 | [**garak**](https://github.com/NVIDIA/garak) | **1.00** | 12.7k | AI & Data Science |
+| 6 | [**harness2**](https://github.com/google-research/harness2) | **1.00** | 32.8k | Cybersecurity & Hacking |
+| 7 | [**open-code-review**](https://github.com/alibaba/open-code-review) | **1.00** | 60.2k | AI & Data Science |
+| 8 | [**Skills**](https://github.com/MengTo/Skills) | **1.00** | 13.4k | AI & Data Science |
+| 9 | [**bootstrap**](https://github.com/twbs/bootstrap) | **1.00** | 175.5k | Web Development |
+| 10 | [**ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | **1.00** | 167.9k | Web Development |
 
 ---
 
@@ -87,14 +87,14 @@
 
 | Categoría | Proyectos | Mejor Score |
 | :--- | ---: | ---: |
-| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 21 | **0.78** |
-| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 4 | **0.73** |
-| [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 5 | **0.75** |
+| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 6 | **1.00** |
+| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 1 | **1.00** |
+| [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 2 | **1.00** |
 | [**Mobile Development**](Categorias/Mobile_Development.md) | 5 | **0.50** |
-| [**Otros**](Categorias/Otros.md) | 6 | **0.83** |
+| [**Otros**](Categorias/Otros.md) | 5 | **1.00** |
 | [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **0.34** |
-| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.40** |
-| [**Web Development**](Categorias/Web_Development.md) | 1 | **0.80** |
+| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **1.00** |
+| [**Web Development**](Categorias/Web_Development.md) | 5 | **1.00** |
 | [**Web3 & Blockchain**](Categorias/Web3_&_Blockchain.md) | 4 | **0.50** |
 
 ---

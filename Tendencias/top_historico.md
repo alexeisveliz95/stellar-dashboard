@@ -506,3 +506,6 @@
 | 2026-12-22 | **1** | [NOCA](https://github.com/NVIDIA/NOCA) | +3282 | 7.2k | `1.00` |
 | 2026-12-22 | **2** | [GNM](https://github.com/google/GNM) | +2300 | 7.7k | `0.97` |
 | 2026-12-22 | **3** | [cinetic](https://github.com/Leonxlnx/cinetic) | +1932 | 9.8k | `1.00` |
+| 2026-12-23 | **1** | [NOCA](https://github.com/NVIDIA/NOCA) | +2976 | 10.1k | `1.00` |
+| 2026-12-23 | **2** | [cinetic](https://github.com/Leonxlnx/cinetic) | +1287 | 11.1k | `0.98` |
+| 2026-12-23 | **3** | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | +1255 | 167.9k | `1.00` |
