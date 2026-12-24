@@ -1,8 +1,8 @@
 # 📂 Otros
 
 > [!info] Resumen de Categoría
-> **6 proyectos** · ⭐ Mejor score: **0.83** · Estrellas totales: **130.3k**
-> Actualizado: `2026-05-19 08:19`
+> **6 proyectos** · ⭐ Mejor score: **1.00** · Estrellas totales: **631.6k**
+> Actualizado: `2026-12-24 12:04`
 
 ---
 
@@ -10,11 +10,11 @@
 
 | Proyecto | Score | Stars | Momentum | Descripción |
 | :--- | ---: | ---: | ---: | :--- |
-| [**academic-research-skills**](https://github.com/Imbad0202/academic-research-skills) | **0.83** | 12.9k | `██████████` | Academic Research Skills for Claude Code: research → write → review → revise → finalize |
-| [**CloakBrowser**](https://github.com/CloakHQ/CloakBrowser) | **0.83** | 15.7k | `████████░░` | Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with… |
-| [**Sana**](https://github.com/NVlabs/Sana) | **0.82** | 6.8k | `█████░░░░░` | SANA: Efficient High-Resolution Image Synthesis with Linear Diffusion Transformer |
-| [**analytics**](https://github.com/plausible/analytics) | **0.81** | 26.1k | `██░░░░░░░░` | Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics… |
-| [**RuView**](https://github.com/ruvnet/RuView) | **0.80** | 60.2k | `█░░░░░░░░░` | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign… |
-| [**supertonic**](https://github.com/supertone-inc/supertonic) | **0.73** | 8.5k | `████████░░` | Lightning-Fast, On-Device, Multilingual TTS — running natively via ONNX. |
+| [**Deep-Live-Cam**](https://github.com/hacksider/Deep-Live-Cam) | **1.00** | 101.6k | `█░░░░░░░░░` | real time face swap and one-click video deepfake with only a single image |
+| [**skills**](https://github.com/anthropics/skills) | **1.00** | 211.5k | `█░░░░░░░░░` | Public repository for Agent Skills |
+| [**t3code**](https://github.com/pingdotgg/t3code) | **1.00** | 110.3k | `█░░░░░░░░░` | The best way to control Claude Code, Codex and more from any computer or phone |
+| [**prompts.chat**](https://github.com/f/prompts.chat) | **0.99** | 180.8k | `█░░░░░░░░░` | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free… |
+| [**skills**](https://github.com/google/skills) | **0.88** | 27.2k | `█░░░░░░░░░` | Agent Skills for Google products and technologies |
+| [**OpenIHU**](https://github.com/x119/OpenIHU) | **0.61** | 170 | `██████████` | Take control of your Volvo. |
 
 ---

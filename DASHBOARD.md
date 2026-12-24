@@ -1,8 +1,8 @@
 # 🚀 Stellar Content Engine — Dashboard
 
 > [!tip] **Estado del Sistema**
-> 🕒 Última actualización: `2026-12-23 13:28`
-> 📦 **49** proyectos curados en **9** categorías
+> 🕒 Última actualización: `2026-12-24 12:04`
+> 📦 **26** proyectos curados en **9** categorías
 
 ---
 
@@ -12,16 +12,16 @@
 
 | # | Repositorio | ⭐ Stars | 📈 Growth | 🌐 Lang |
 | :---: | :--- | ---: | ---: | :--- |
-| 1 | [**NOCA**](https://github.com/NVIDIA/NOCA) | 10.1k | +3.0k | Python |
-| 2 | [**cinetic**](https://github.com/Leonxlnx/cinetic) | 11.1k | +1.3k | TypeScript |
-| 3 | [**ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 167.9k | +1.3k | Python |
-| 4 | [**GNM**](https://github.com/google/GNM) | 8.7k | +1.1k | Python |
-| 5 | [**Deep-Live-Cam**](https://github.com/hacksider/Deep-Live-Cam) | 101.2k | +858 | Python |
-| 6 | [**harness2**](https://github.com/google-research/harness2) | 32.8k | +839 | Python |
-| 7 | [**OpenHack**](https://github.com/openhackai/OpenHack) | 5.4k | +821 | TypeScript |
-| 8 | [**Vibe-Trading**](https://github.com/HKUDS/Vibe-Trading) | 42.8k | +744 | Python |
-| 9 | [**anarlog**](https://github.com/fastrepl/anarlog) | 13.5k | +648 | Rust |
-| 10 | [**Skills**](https://github.com/MengTo/Skills) | 13.4k | +571 | HTML |
+| 1 | [**orca**](https://github.com/stablyai/orca) | 209.7k | +3.0k | TypeScript |
+| 2 | [**NOCA**](https://github.com/NVIDIA/NOCA) | 11.7k | +1.7k | Python |
+| 3 | [**ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 169.2k | +1.3k | Python |
+| 4 | [**t3code**](https://github.com/pingdotgg/t3code) | 110.3k | +1.1k | TypeScript |
+| 5 | [**reverse-api-engineer**](https://github.com/kalil0321/reverse-api-engineer) | 9.3k | +851 | Python |
+| 6 | [**demolab**](https://github.com/google-gemini/demolab) | 8.9k | +550 | JavaScript |
+| 7 | [**Deep-Live-Cam**](https://github.com/hacksider/Deep-Live-Cam) | 101.6k | +447 | Python |
+| 8 | [**open-code-review**](https://github.com/alibaba/open-code-review) | 60.6k | +440 | Go |
+| 9 | [**sandbox-runtime**](https://github.com/anthropics/sandbox-runtime) | 8.1k | +429 | TypeScript |
+| 10 | [**pi**](https://github.com/earendil-works/pi) | 129.2k | +424 | TypeScript |
 
 ---
 
@@ -31,16 +31,16 @@
 
 | # | Repositorio | Score | ⭐ Stars | 🏷️ Category |
 | :---: | :--- | ---: | ---: | :--- |
-| 🥇 | [**NOCA**](https://github.com/NVIDIA/NOCA) | **1.00** | 10.1k | Automation & DevOps |
-| 🥈 | [**3FS**](https://github.com/deepseek-ai/3FS) | **1.00** | 12.4k | AI & Data Science |
-| 🥉 | [**agentic-awesome-skills**](https://github.com/sickn33/agentic-awesome-skills) | **1.00** | 54.5k | AI & Data Science |
-| 4 | [**Vibe-Trading**](https://github.com/HKUDS/Vibe-Trading) | **1.00** | 42.8k | Otros |
-| 5 | [**garak**](https://github.com/NVIDIA/garak) | **1.00** | 12.7k | AI & Data Science |
-| 6 | [**harness2**](https://github.com/google-research/harness2) | **1.00** | 32.8k | Cybersecurity & Hacking |
-| 7 | [**open-code-review**](https://github.com/alibaba/open-code-review) | **1.00** | 60.2k | AI & Data Science |
-| 8 | [**Skills**](https://github.com/MengTo/Skills) | **1.00** | 13.4k | AI & Data Science |
-| 9 | [**bootstrap**](https://github.com/twbs/bootstrap) | **1.00** | 175.5k | Web Development |
-| 10 | [**ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | **1.00** | 167.9k | Web Development |
+| 🥇 | [**ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | **1.00** | 169.2k | Web Development |
+| 🥈 | [**demolab**](https://github.com/google-gemini/demolab) | **1.00** | 8.9k | AI & Data Science |
+| 🥉 | [**NOCA**](https://github.com/NVIDIA/NOCA) | **1.00** | 11.7k | Automation & DevOps |
+| 4 | [**pi**](https://github.com/earendil-works/pi) | **1.00** | 129.2k | Python & Backend |
+| 5 | [**orca**](https://github.com/stablyai/orca) | **1.00** | 209.7k | Mobile Development |
+| 6 | [**Deep-Live-Cam**](https://github.com/hacksider/Deep-Live-Cam) | **1.00** | 101.6k | Otros |
+| 7 | [**open-code-review**](https://github.com/alibaba/open-code-review) | **1.00** | 60.6k | AI & Data Science |
+| 8 | [**anarlog**](https://github.com/fastrepl/anarlog) | **1.00** | 13.9k | AI & Data Science |
+| 9 | [**skills**](https://github.com/anthropics/skills) | **1.00** | 211.5k | Otros |
+| 10 | [**t3code**](https://github.com/pingdotgg/t3code) | **1.00** | 110.3k | Otros |
 
 ---
 
@@ -87,14 +87,14 @@
 
 | Categoría | Proyectos | Mejor Score |
 | :--- | ---: | ---: |
-| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 21 | **0.78** |
-| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 4 | **0.73** |
+| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 5 | **1.00** |
+| [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 1 | **1.00** |
 | [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 5 | **0.75** |
-| [**Mobile Development**](Categorias/Mobile_Development.md) | 5 | **0.50** |
-| [**Otros**](Categorias/Otros.md) | 6 | **0.83** |
-| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **0.34** |
-| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.40** |
-| [**Web Development**](Categorias/Web_Development.md) | 1 | **0.80** |
+| [**Mobile Development**](Categorias/Mobile_Development.md) | 1 | **1.00** |
+| [**Otros**](Categorias/Otros.md) | 6 | **1.00** |
+| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 1 | **0.86** |
+| [**Python & Backend**](Categorias/Python_&_Backend.md) | 2 | **1.00** |
+| [**Web Development**](Categorias/Web_Development.md) | 1 | **1.00** |
 | [**Web3 & Blockchain**](Categorias/Web3_&_Blockchain.md) | 4 | **0.50** |
 
 ---
