@@ -1,235 +1,11 @@
 [
   {
-    "id": "github_trending_NVIDIA_NOCA",
-    "name": "NVIDIA/NOCA",
-    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-    "url": "https://github.com/NVIDIA/NOCA",
-    "stars": 10070,
-    "growth": 2976,
-    "score": 1.0,
-    "categories": [
-      "Automation & DevOps"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "cli"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_deepseek-ai_3FS",
-    "name": "deepseek-ai/3FS",
-    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-    "url": "https://github.com/deepseek-ai/3FS",
-    "stars": 12387,
-    "growth": 494,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "C++",
-    "tags": [
-      "ai"
-    ],
-    "raw_topics": [
-      "ai-infra",
-      "distributed-file-system",
-      "erasure-coding",
-      "kvcache",
-      "rdma"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_sickn33_agentic-awesome-skills",
-    "name": "sickn33/agentic-awesome-skills",
-    "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "url": "https://github.com/sickn33/agentic-awesome-skills",
-    "stars": 54510,
-    "growth": 539,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "ai"
-    ],
-    "raw_topics": [
-      "agent-skills",
-      "agentic-skills",
-      "ai-agent-skills",
-      "ai-agents",
-      "ai-coding",
-      "ai-workflows",
-      "antigravity",
-      "antigravity-skills",
-      "claude-code",
-      "claude-code-skills",
-      "codex-cli",
-      "codex-skills",
-      "cursor",
-      "cursor-skills",
-      "developer-tools",
-      "gemini-cli",
-      "gemini-skills",
-      "kiro",
-      "mcp",
-      "skill-library"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_HKUDS_Vibe-Trading",
-    "name": "HKUDS/Vibe-Trading",
-    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-    "url": "https://github.com/HKUDS/Vibe-Trading",
-    "stars": 42822,
-    "growth": 744,
-    "score": 1.0,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "raw_topics": [
-      "ai-agent",
-      "algorithmic-trading",
-      "backtesting",
-      "fintech",
-      "llm",
-      "mcp",
-      "multi-agent",
-      "python",
-      "quantitative-finance",
-      "trading"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_NVIDIA_garak",
-    "name": "NVIDIA/garak",
-    "description": "the LLM vulnerability scanner",
-    "url": "https://github.com/NVIDIA/garak",
-    "stars": 12735,
-    "growth": 508,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "llm"
-    ],
-    "raw_topics": [
-      "ai",
-      "llm-evaluation",
-      "llm-security",
-      "security-scanners",
-      "vulnerability-assessment"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_google-research_harness2",
-    "name": "google-research/harness2",
-    "description": "",
-    "url": "https://github.com/google-research/harness2",
-    "stars": 32784,
-    "growth": 839,
-    "score": 1.0,
-    "categories": [
-      "Cybersecurity & Hacking"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "nlp:cybersecurity-hacking"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_alibaba_open-code-review",
-    "name": "alibaba/open-code-review",
-    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-    "url": "https://github.com/alibaba/open-code-review",
-    "stars": 60208,
-    "growth": 419,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Go",
-    "tags": [
-      "nlp:ai-data-science"
-    ],
-    "raw_topics": [
-      "agent",
-      "agent-skills",
-      "code-review",
-      "code-review-assistant",
-      "harness",
-      "repository-level-context"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_MengTo_Skills",
-    "name": "MengTo/Skills",
-    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-    "url": "https://github.com/MengTo/Skills",
-    "stars": 13412,
-    "growth": 571,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "HTML",
-    "tags": [
-      "ai"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_twbs_bootstrap",
-    "name": "twbs/bootstrap",
-    "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-    "url": "https://github.com/twbs/bootstrap",
-    "stars": 175536,
-    "growth": 310,
-    "score": 1.0,
-    "categories": [
-      "Web Development"
-    ],
-    "source": "github_trending",
-    "language": "JavaScript",
-    "tags": [
-      "nlp:web-development"
-    ],
-    "raw_topics": [
-      "bootstrap",
-      "css",
-      "css-framework",
-      "html",
-      "javascript",
-      "sass",
-      "scss"
-    ],
-    "raw_license": "MIT"
-  },
-  {
     "id": "github_trending_nextlevelbuilder_ui-ux-pro-max-skill",
     "name": "nextlevelbuilder/ui-ux-pro-max-skill",
     "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-    "stars": 167930,
-    "growth": 1255,
+    "stars": 169163,
+    "growth": 1267,
     "score": 1.0,
     "categories": [
       "Web Development"
@@ -263,45 +39,48 @@
     "raw_license": "MIT"
   },
   {
-    "id": "github_trending_fastrepl_anarlog",
-    "name": "fastrepl/anarlog",
-    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-    "url": "https://github.com/fastrepl/anarlog",
-    "stars": 13543,
-    "growth": 648,
+    "id": "github_trending_google-gemini_demolab",
+    "name": "google-gemini/demolab",
+    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "url": "https://github.com/google-gemini/demolab",
+    "stars": 8937,
+    "growth": 550,
     "score": 1.0,
     "categories": [
       "AI & Data Science"
     ],
     "source": "github_trending",
-    "language": "Rust",
+    "language": "JavaScript",
     "tags": [
-      "ai"
+      "nlp:ai-data-science"
     ],
-    "raw_topics": [
-      "ai-notetaker",
-      "byok",
-      "gpui",
-      "local-first",
-      "mcp",
-      "meeting-notes",
-      "notetaking",
-      "open-source",
-      "privacy",
-      "rust",
-      "sqlite",
-      "typescript",
-      "whisper"
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_NVIDIA_NOCA",
+    "name": "NVIDIA/NOCA",
+    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "url": "https://github.com/NVIDIA/NOCA",
+    "stars": 11702,
+    "growth": 1654,
+    "score": 1.0,
+    "categories": [
+      "Automation & DevOps"
     ],
-    "raw_license": "MIT"
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "cli"
+    ],
+    "raw_license": "Apache-2.0"
   },
   {
     "id": "github_trending_earendil-works_pi",
     "name": "earendil-works/pi",
     "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
     "url": "https://github.com/earendil-works/pi",
-    "stars": 128779,
-    "growth": 534,
+    "stars": 129179,
+    "growth": 424,
     "score": 1.0,
     "categories": [
       "Python & Backend"
@@ -314,12 +93,52 @@
     "raw_license": "MIT"
   },
   {
+    "id": "github_trending_stablyai_orca",
+    "name": "stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "url": "https://github.com/stablyai/orca",
+    "stars": 209697,
+    "growth": 3007,
+    "score": 1.0,
+    "categories": [
+      "Mobile Development"
+    ],
+    "source": "github_trending",
+    "language": "TypeScript",
+    "tags": [
+      "nlp:mobile-development"
+    ],
+    "raw_topics": [
+      "ade",
+      "agent-ide",
+      "ai-agents",
+      "automation",
+      "bot",
+      "claude-code",
+      "codex",
+      "ghostty",
+      "grok-bot",
+      "hermes-agent",
+      "mobile-app",
+      "openclaw",
+      "opencode",
+      "orchestration",
+      "pi",
+      "runtime",
+      "swarm",
+      "terminal",
+      "worktrees",
+      "yc-backed"
+    ],
+    "raw_license": "MIT"
+  },
+  {
     "id": "github_trending_hacksider_Deep-Live-Cam",
     "name": "hacksider/Deep-Live-Cam",
     "description": "real time face swap and one-click video deepfake with only a single image",
     "url": "https://github.com/hacksider/Deep-Live-Cam",
-    "stars": 101159,
-    "growth": 858,
+    "stars": 101590,
+    "growth": 447,
     "score": 1.0,
     "categories": [
       "Otros"
@@ -349,27 +168,192 @@
     "raw_license": "AGPL-3.0"
   },
   {
-    "id": "github_trending_vitejs_vite",
-    "name": "vitejs/vite",
-    "description": "Next generation frontend tooling. It's fast!",
-    "url": "https://github.com/vitejs/vite",
-    "stars": 84920,
-    "growth": 291,
-    "score": 0.9958,
+    "id": "github_trending_alibaba_open-code-review",
+    "name": "alibaba/open-code-review",
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+    "url": "https://github.com/alibaba/open-code-review",
+    "stars": 60630,
+    "growth": 440,
+    "score": 1.0,
     "categories": [
-      "Web Development"
+      "AI & Data Science"
+    ],
+    "source": "github_trending",
+    "language": "Go",
+    "tags": [
+      "nlp:ai-data-science"
+    ],
+    "raw_topics": [
+      "agent",
+      "agent-skills",
+      "code-review",
+      "code-review-assistant",
+      "harness",
+      "repository-level-context"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_fastrepl_anarlog",
+    "name": "fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "url": "https://github.com/fastrepl/anarlog",
+    "stars": 13912,
+    "growth": 378,
+    "score": 1.0,
+    "categories": [
+      "AI & Data Science"
+    ],
+    "source": "github_trending",
+    "language": "Rust",
+    "tags": [
+      "ai"
+    ],
+    "raw_topics": [
+      "ai-notetaker",
+      "byok",
+      "gpui",
+      "local-first",
+      "mcp",
+      "meeting-notes",
+      "notetaking",
+      "open-source",
+      "privacy",
+      "rust",
+      "sqlite",
+      "typescript",
+      "whisper"
+    ],
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_anthropics_skills",
+    "name": "anthropics/skills",
+    "description": "Public repository for Agent Skills",
+    "url": "https://github.com/anthropics/skills",
+    "stars": 211518,
+    "growth": 417,
+    "score": 1.0,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "raw_topics": [
+      "agent-skills"
+    ]
+  },
+  {
+    "id": "github_trending_pingdotgg_t3code",
+    "name": "pingdotgg/t3code",
+    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "url": "https://github.com/pingdotgg/t3code",
+    "stars": 110349,
+    "growth": 1050,
+    "score": 1.0,
+    "categories": [
+      "Otros"
     ],
     "source": "github_trending",
     "language": "TypeScript",
+    "raw_topics": [
+      "agent-orchestration",
+      "agents",
+      "ai",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "code",
+      "vibe-coding"
+    ],
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_BerriAI_litellm",
+    "name": "BerriAI/litellm",
+    "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+    "url": "https://github.com/BerriAI/litellm",
+    "stars": 65665,
+    "growth": 80,
+    "score": 0.9966,
+    "categories": [
+      "AI & Data Science"
+    ],
+    "source": "github_trending",
+    "language": "Python",
     "tags": [
-      "nlp:web-development"
+      "nlp:ai-data-science"
     ],
     "raw_topics": [
-      "build-tool",
-      "dev-server",
-      "frontend",
-      "hmr",
-      "vite"
+      "ai-gateway",
+      "anthropic",
+      "azure-openai",
+      "bedrock",
+      "gateway",
+      "langchain",
+      "litellm",
+      "llm",
+      "llm-gateway",
+      "llmops",
+      "mcp-gateway",
+      "openai",
+      "openai-proxy",
+      "rust",
+      "rust-ai",
+      "vertex-ai"
+    ],
+    "raw_license": "NOASSERTION"
+  },
+  {
+    "id": "github_trending_f_prompts_chat",
+    "name": "f/prompts.chat",
+    "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+    "url": "https://github.com/f/prompts.chat",
+    "stars": 180772,
+    "growth": 146,
+    "score": 0.9878,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "MDX",
+    "raw_topics": [
+      "ai",
+      "artificial-intelligence",
+      "awesome-list",
+      "chatgpt",
+      "chatgpt-prompts",
+      "claude",
+      "gemini",
+      "gpt",
+      "gpt-4",
+      "llm",
+      "machine-learning",
+      "nextjs",
+      "open-source",
+      "openai",
+      "prompt-engineering",
+      "prompts",
+      "prompts-chat",
+      "typescript"
+    ],
+    "raw_license": "NOASSERTION"
+  },
+  {
+    "id": "github_trending_kalil0321_reverse-api-engineer",
+    "name": "kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "stars": 9286,
+    "growth": 851,
+    "score": 0.9575,
+    "categories": [
+      "Python & Backend"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "nlp:python-backend"
     ],
     "raw_license": "MIT"
   },
@@ -378,9 +362,9 @@
     "name": "google/skills",
     "description": "Agent Skills for Google products and technologies",
     "url": "https://github.com/google/skills",
-    "stars": 26960,
-    "growth": 430,
-    "score": 0.9912,
+    "stars": 27228,
+    "growth": 265,
+    "score": 0.8844,
     "categories": [
       "Otros"
     ],
@@ -394,135 +378,59 @@
     "raw_license": "Apache-2.0"
   },
   {
-    "id": "github_trending_openhackai_OpenHack",
-    "name": "openhackai/OpenHack",
-    "description": "The #1 Open Source Pentest Harness",
-    "url": "https://github.com/openhackai/OpenHack",
-    "stars": 5403,
-    "growth": 821,
-    "score": 0.9864,
+    "id": "github_trending_anthropics_sandbox-runtime",
+    "name": "anthropics/sandbox-runtime",
+    "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+    "url": "https://github.com/anthropics/sandbox-runtime",
+    "stars": 8104,
+    "growth": 429,
+    "score": 0.8638,
     "categories": [
-      "Cybersecurity & Hacking"
+      "PlayStation Homebrew & Linux"
     ],
     "source": "github_trending",
     "language": "TypeScript",
     "tags": [
-      "pentest"
-    ],
-    "raw_topics": [
-      "agents",
-      "ai",
-      "cybersecurity",
-      "hacking",
-      "llm",
-      "pentest",
-      "sast",
-      "security"
-    ],
-    "raw_license": "AGPL-3.0"
-  },
-  {
-    "id": "github_trending_Leonxlnx_cinetic",
-    "name": "Leonxlnx/cinetic",
-    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-    "url": "https://github.com/Leonxlnx/cinetic",
-    "stars": 11078,
-    "growth": 1287,
-    "score": 0.9837,
-    "categories": [
-      "Web Development"
-    ],
-    "source": "github_trending",
-    "language": "TypeScript",
-    "tags": [
-      "nlp:web-development"
-    ],
-    "raw_topics": [
-      "agent-skills",
-      "claude-code",
-      "claude-skills",
-      "launch-video",
-      "motion-design",
-      "remotion"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_1jehuang_jcode",
-    "name": "1jehuang/jcode",
-    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-    "url": "https://github.com/1jehuang/jcode",
-    "stars": 23857,
-    "growth": 269,
-    "score": 0.9353,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "Rust",
-    "raw_topics": [
-      "ai",
-      "ai-agent",
-      "ai-coding-agent",
-      "claude",
-      "cli",
-      "coding-agent",
-      "llm",
-      "mcp",
-      "openai",
-      "rust",
-      "terminal",
-      "tui"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_google_GNM",
-    "name": "google/GNM",
-    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-    "url": "https://github.com/google/GNM",
-    "stars": 8683,
-    "growth": 1059,
-    "score": 0.9341,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "raw_topics": [
-      "3dmm",
-      "digital-human",
-      "gnm",
-      "parametric-model"
+      "nlp:playstation-homebrew-linux"
     ],
     "raw_license": "Apache-2.0"
   },
   {
-    "id": "github_trending_Jakubantalik_transitions_dev",
-    "name": "Jakubantalik/transitions.dev",
-    "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
-    "url": "https://github.com/Jakubantalik/transitions.dev",
-    "stars": 7700,
-    "growth": 495,
-    "score": 0.8823,
+    "id": "github_trending_pydantic_monty",
+    "name": "pydantic/monty",
+    "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+    "url": "https://github.com/pydantic/monty",
+    "stars": 9735,
+    "growth": 124,
+    "score": 0.8612,
     "categories": [
-      "Web Development"
+      "AI & Data Science"
     ],
     "source": "github_trending",
-    "language": "HTML",
+    "language": "Rust",
     "tags": [
-      "nlp:web-development"
+      "ai"
     ],
     "raw_topics": [
-      "design",
-      "motion",
-      "motionskill",
-      "product",
-      "skill",
-      "ui-design",
-      "ux",
-      "ux-design"
+      "python",
+      "rust",
+      "sandbox",
+      "sandboxing"
     ],
-    "raw_license": "NOASSERTION"
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_x119_OpenIHU",
+    "name": "x119/OpenIHU",
+    "description": "Take control of your Volvo.",
+    "url": "https://github.com/x119/OpenIHU",
+    "stars": 170,
+    "growth": 37,
+    "score": 0.6125,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "Python"
   }
 ]

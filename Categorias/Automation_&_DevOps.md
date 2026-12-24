@@ -1,8 +1,8 @@
 # 📂 Automation & DevOps
 
 > [!info] Resumen de Categoría
-> **1 proyectos** · ⭐ Mejor score: **1.00** · Estrellas totales: **11.7k**
-> Actualizado: `2026-12-24 12:04`
+> **4 proyectos** · ⭐ Mejor score: **0.73** · Estrellas totales: **344.1k**
+> Actualizado: `2026-07-06 18:15`
 
 ---
 
@@ -10,6 +10,9 @@
 
 | Proyecto | Score | Stars | Momentum | Descripción |
 | :--- | ---: | ---: | ---: | :--- |
-| [**NOCA**](https://github.com/NVIDIA/NOCA) | **1.00** | 11.7k | `██████████` | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and… |
+| [**tradingview-mcp**](https://github.com/tradesdontlie/tradingview-mcp) | **0.73** | 4.2k | `░░░░░░░░░░` | AI-assisted TradingView chart analysis — connect Claude Code to your TradingView Desktop for… |
+| [**n8n**](https://github.com/n8n-io/n8n) | **0.73** | 195.4k | `░░░░░░░░░░` | Fair-code workflow automation platform with native AI capabilities. Combine visual building… |
+| [**uptime-kuma**](https://github.com/louislam/uptime-kuma) | **0.73** | 88.8k | `░░░░░░░░░░` | A fancy self-hosted monitoring tool |
+| [**n8n-workflows**](https://github.com/Zie619/n8n-workflows) | **0.71** | 55.6k | `░░░░░░░░░░` | all of the workflows of n8n i could find (also from the site itself) |
 
 ---
