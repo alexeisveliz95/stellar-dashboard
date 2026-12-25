@@ -512,3 +512,6 @@
 | 2026-12-24 | **1** | [orca](https://github.com/stablyai/orca) | +3007 | 209.7k | `1.00` |
 | 2026-12-24 | **2** | [NOCA](https://github.com/NVIDIA/NOCA) | +1654 | 11.7k | `1.00` |
 | 2026-12-24 | **3** | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | +1267 | 169.2k | `1.00` |
+| 2026-12-25 | **1** | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | +2386 | 76.5k | `1.00` |
+| 2026-12-25 | **2** | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | +1963 | 171.1k | `1.00` |
+| 2026-12-25 | **3** | [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | +1522 | 10.8k | `1.00` |

@@ -1,8 +1,8 @@
 # 📂 Otros
 
 > [!info] Resumen de Categoría
-> **6 proyectos** · ⭐ Mejor score: **0.83** · Estrellas totales: **130.3k**
-> Actualizado: `2026-05-19 08:19`
+> **4 proyectos** · ⭐ Mejor score: **1.00** · Estrellas totales: **223.0k**
+> Actualizado: `2026-12-25 11:56`
 
 ---
 
@@ -10,11 +10,9 @@
 
 | Proyecto | Score | Stars | Momentum | Descripción |
 | :--- | ---: | ---: | ---: | :--- |
-| [**academic-research-skills**](https://github.com/Imbad0202/academic-research-skills) | **0.83** | 12.9k | `██████████` | Academic Research Skills for Claude Code: research → write → review → revise → finalize |
-| [**CloakBrowser**](https://github.com/CloakHQ/CloakBrowser) | **0.83** | 15.7k | `████████░░` | Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with… |
-| [**Sana**](https://github.com/NVlabs/Sana) | **0.82** | 6.8k | `█████░░░░░` | SANA: Efficient High-Resolution Image Synthesis with Linear Diffusion Transformer |
-| [**analytics**](https://github.com/plausible/analytics) | **0.81** | 26.1k | `██░░░░░░░░` | Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics… |
-| [**RuView**](https://github.com/ruvnet/RuView) | **0.80** | 60.2k | `█░░░░░░░░░` | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign… |
-| [**supertonic**](https://github.com/supertone-inc/supertonic) | **0.73** | 8.5k | `████████░░` | Lightning-Fast, On-Device, Multilingual TTS — running natively via ONNX. |
+| [**dsh-Go**](https://github.com/ccch1mneyyy/dsh-Go) | **1.00** | 76.5k | `██████████` | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 |
+| [**t3code**](https://github.com/pingdotgg/t3code) | **1.00** | 111.6k | `████░░░░░░` | The best way to control Claude Code, Codex and more from any computer or phone |
+| [**openui**](https://github.com/thesysdev/openui) | **0.94** | 25.5k | `████░░░░░░` | The Open Standard for Generative UI |
+| [**dsh-TUI**](https://github.com/ccch1mneyyy/dsh-TUI) | **0.71** | 9.5k | `██░░░░░░░░` | DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel… |
 
 ---
