@@ -4,8 +4,8 @@
     "name": "Thysrael/Horizon",
     "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
     "url": "https://github.com/Thysrael/Horizon",
-    "stars": 17488,
-    "growth": 361,
+    "stars": 18716,
+    "growth": 950,
     "score": 1.0,
     "categories": [
       "AI & Data Science"
@@ -29,124 +29,12 @@
     "raw_license": "MIT"
   },
   {
-    "id": "github_trending_ccch1mneyyy_dsh-Go",
-    "name": "ccch1mneyyy/dsh-Go",
-    "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-    "url": "https://github.com/ccch1mneyyy/dsh-Go",
-    "stars": 76459,
-    "growth": 2386,
-    "score": 1.0,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "Dart",
-    "raw_topics": [
-      "ai-agent",
-      "android",
-      "android-app",
-      "coding-agent",
-      "deepseek",
-      "deepseek-harness",
-      "dsh",
-      "dsh-plugin",
-      "dsh-tui",
-      "flutter",
-      "llm"
-    ],
-    "raw_license": "AGPL-3.0"
-  },
-  {
-    "id": "github_trending_google-gemini_demolab",
-    "name": "google-gemini/demolab",
-    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-    "url": "https://github.com/google-gemini/demolab",
-    "stars": 9792,
-    "growth": 882,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "JavaScript",
-    "tags": [
-      "nlp:ai-data-science"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_alibaba_open-code-review",
-    "name": "alibaba/open-code-review",
-    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-    "url": "https://github.com/alibaba/open-code-review",
-    "stars": 61080,
-    "growth": 455,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Go",
-    "tags": [
-      "nlp:ai-data-science"
-    ],
-    "raw_topics": [
-      "agent",
-      "agent-skills",
-      "code-review",
-      "code-review-assistant",
-      "harness",
-      "repository-level-context"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_mlflow_mlflow",
-    "name": "mlflow/mlflow",
-    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-    "url": "https://github.com/mlflow/mlflow",
-    "stars": 30109,
-    "growth": 95,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "nlp:ai-data-science"
-    ],
-    "raw_topics": [
-      "agentops",
-      "agents",
-      "ai",
-      "ai-governance",
-      "apache-spark",
-      "evaluation",
-      "langchain",
-      "llm-evaluation",
-      "llm-observability",
-      "llmops",
-      "machine-learning",
-      "mlflow",
-      "mlops",
-      "model-management",
-      "observability",
-      "open-source",
-      "openai",
-      "prompt-engineering",
-      "self-hosted",
-      "tracing"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
     "id": "github_trending_nextlevelbuilder_ui-ux-pro-max-skill",
     "name": "nextlevelbuilder/ui-ux-pro-max-skill",
     "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-    "stars": 171063,
-    "growth": 1963,
+    "stars": 172284,
+    "growth": 1962,
     "score": 1.0,
     "categories": [
       "Web Development"
@@ -184,8 +72,8 @@
     "name": "kalil0321/reverse-api-engineer",
     "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
     "url": "https://github.com/kalil0321/reverse-api-engineer",
-    "stars": 10772,
-    "growth": 1522,
+    "stars": 12111,
+    "growth": 1504,
     "score": 1.0,
     "categories": [
       "Python & Backend"
@@ -198,125 +86,13 @@
     "raw_license": "MIT"
   },
   {
-    "id": "github_trending_BerriAI_litellm",
-    "name": "BerriAI/litellm",
-    "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-    "url": "https://github.com/BerriAI/litellm",
-    "stars": 65924,
-    "growth": 267,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "nlp:ai-data-science"
-    ],
-    "raw_topics": [
-      "ai-gateway",
-      "anthropic",
-      "azure-openai",
-      "bedrock",
-      "gateway",
-      "langchain",
-      "litellm",
-      "llm",
-      "llm-gateway",
-      "llmops",
-      "mcp-gateway",
-      "openai",
-      "openai-proxy",
-      "rust",
-      "rust-ai",
-      "vertex-ai"
-    ],
-    "raw_license": "NOASSERTION"
-  },
-  {
-    "id": "github_trending_pingdotgg_t3code",
-    "name": "pingdotgg/t3code",
-    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-    "url": "https://github.com/pingdotgg/t3code",
-    "stars": 111590,
-    "growth": 1283,
-    "score": 1.0,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "TypeScript",
-    "raw_topics": [
-      "agent-orchestration",
-      "agents",
-      "ai",
-      "chatgpt",
-      "claude",
-      "claude-code",
-      "code",
-      "vibe-coding"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_Gamer92000_echo-dot-assist",
-    "name": "Gamer92000/echo-dot-assist",
-    "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-    "url": "https://github.com/Gamer92000/echo-dot-assist",
-    "stars": 3519,
-    "growth": 308,
-    "score": 0.9806,
-    "categories": [
-      "Automation & DevOps"
-    ],
-    "source": "github_trending",
-    "language": "C",
-    "tags": [
-      "nlp:automation-devops"
-    ],
-    "raw_topics": [
-      "assist",
-      "echo-dot",
-      "esphome-api",
-      "home-assistant",
-      "music-assistant",
-      "sendspin",
-      "voice-assistant"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_pydantic_monty",
-    "name": "pydantic/monty",
-    "description": "A secure Python sandbox, written in Rust, for code written by AI.",
-    "url": "https://github.com/pydantic/monty",
-    "stars": 10023,
-    "growth": 281,
-    "score": 0.9726,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Rust",
-    "tags": [
-      "ai"
-    ],
-    "raw_topics": [
-      "python",
-      "rust",
-      "sandbox",
-      "sandboxing"
-    ],
-    "raw_license": "MIT"
-  },
-  {
     "id": "github_trending_thesysdev_openui",
     "name": "thesysdev/openui",
     "description": "The Open Standard for Generative UI",
     "url": "https://github.com/thesysdev/openui",
-    "stars": 25490,
-    "growth": 301,
-    "score": 0.9414,
+    "stars": 26381,
+    "growth": 354,
+    "score": 1.0,
     "categories": [
       "Otros"
     ],
@@ -337,41 +113,250 @@
     "raw_license": "MIT"
   },
   {
-    "id": "github_trending_armanlife_arman-vpn-client",
-    "name": "armanlife/arman-vpn-client",
-    "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
-    "url": "https://github.com/armanlife/arman-vpn-client",
-    "stars": 2170,
-    "growth": 396,
-    "score": 0.8817,
+    "id": "github_trending_alibaba_open-code-review",
+    "name": "alibaba/open-code-review",
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+    "url": "https://github.com/alibaba/open-code-review",
+    "stars": 61482,
+    "growth": 469,
+    "score": 1.0,
     "categories": [
-      "Mobile Development"
+      "AI & Data Science"
     ],
     "source": "github_trending",
     "language": "Go",
     "tags": [
-      "android"
+      "nlp:ai-data-science"
     ],
     "raw_topics": [
-      "android-vpn",
-      "fastly",
-      "firefox-vpn",
-      "free-to-use",
-      "masque",
-      "unofficial",
-      "vpn",
-      "vpn-client"
+      "agent",
+      "agent-skills",
+      "code-review",
+      "code-review-assistant",
+      "harness",
+      "repository-level-context"
     ],
-    "raw_license": "GPL-3.0"
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_google-gemini_demolab",
+    "name": "google-gemini/demolab",
+    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "url": "https://github.com/google-gemini/demolab",
+    "stars": 10502,
+    "growth": 870,
+    "score": 1.0,
+    "categories": [
+      "AI & Data Science"
+    ],
+    "source": "github_trending",
+    "language": "JavaScript",
+    "tags": [
+      "nlp:ai-data-science"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_future-agi_future-agi",
+    "name": "future-agi/future-agi",
+    "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+    "url": "https://github.com/future-agi/future-agi",
+    "stars": 6102,
+    "growth": 1180,
+    "score": 1.0,
+    "categories": [
+      "AI & Data Science"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "ai"
+    ],
+    "raw_topics": [
+      "agent-evaluation",
+      "ai-agents",
+      "ai-evals",
+      "ai-gateway",
+      "ai-observability",
+      "evals",
+      "evaluation-framework",
+      "guardrails",
+      "hallucination-detection",
+      "llm-evaluation",
+      "llm-observability",
+      "llm-tracing",
+      "llmops",
+      "model-evaluation",
+      "observability",
+      "opentelemetry",
+      "rag-evaluation",
+      "simulation",
+      "telemetry",
+      "tracing"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_opendatalab_MinerU",
+    "name": "opendatalab/MinerU",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "url": "https://github.com/opendatalab/MinerU",
+    "stars": 85773,
+    "growth": 51,
+    "score": 1.0,
+    "categories": [
+      "AI & Data Science"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "llm"
+    ],
+    "raw_topics": [
+      "ai4science",
+      "document-analysis",
+      "docx",
+      "extract-data",
+      "layout-analysis",
+      "ocr",
+      "parser",
+      "pdf",
+      "pdf-converter",
+      "pdf-extractor-llm",
+      "pdf-extractor-pretrain",
+      "pdf-extractor-rag",
+      "pdf-parser",
+      "pptx",
+      "python",
+      "xlsx"
+    ],
+    "raw_license": "NOASSERTION"
+  },
+  {
+    "id": "github_trending_meta_astryx",
+    "name": "meta/astryx",
+    "description": "An open source design system that's fully customizable and agent ready",
+    "url": "https://github.com/meta/astryx",
+    "stars": 37610,
+    "growth": 271,
+    "score": 0.9818,
+    "categories": [
+      "Web Development"
+    ],
+    "source": "github_trending",
+    "language": "TypeScript",
+    "tags": [
+      "nlp:web-development"
+    ],
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_google_or-tools",
+    "name": "google/or-tools",
+    "description": "Google's Operations Research tools:",
+    "url": "https://github.com/google/or-tools",
+    "stars": 15007,
+    "growth": 127,
+    "score": 0.9456,
+    "categories": [
+      "Cybersecurity & Hacking"
+    ],
+    "source": "github_trending",
+    "language": "C++",
+    "tags": [
+      "nlp:cybersecurity-hacking"
+    ],
+    "raw_topics": [
+      "combinatorial-optimization",
+      "linear-programming",
+      "operations-research",
+      "optimization",
+      "or-tools"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_RxinnotRstar_Rxinns-video-museum",
+    "name": "RxinnotRstar/Rxinns-video-museum",
+    "description": "收录某些奇怪的视频。",
+    "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+    "stars": 5943,
+    "growth": 1526,
+    "score": 0.8907,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "JavaScript",
+    "raw_topics": [
+      "bilibili",
+      "collection",
+      "video"
+    ]
+  },
+  {
+    "id": "github_trending_sergebulaev_linkedin-skills",
+    "name": "sergebulaev/linkedin-skills",
+    "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "url": "https://github.com/sergebulaev/linkedin-skills",
+    "stars": 6899,
+    "growth": 33,
+    "score": 0.8611,
+    "categories": [
+      "Cybersecurity & Hacking"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "nlp:cybersecurity-hacking"
+    ],
+    "raw_topics": [
+      "agent-skill",
+      "agent-skills",
+      "ai-agents",
+      "ai-content",
+      "ai-marketing",
+      "anthropic",
+      "awesome-claude",
+      "claude-code",
+      "claude-skills",
+      "content-creation",
+      "content-engineering",
+      "linkedin",
+      "linkedin-automation",
+      "linkedin-engineering",
+      "llm-tools",
+      "openclaw-skill",
+      "personal-branding",
+      "prompt-engineering",
+      "skill-md",
+      "social-media-automation"
+    ],
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_anthropics_claude-code-action",
+    "name": "anthropics/claude-code-action",
+    "description": "",
+    "url": "https://github.com/anthropics/claude-code-action",
+    "stars": 10841,
+    "growth": 251,
+    "score": 0.8358,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "TypeScript",
+    "raw_license": "MIT"
   },
   {
     "id": "github_trending_0x0funky_agent-sprite-forge",
     "name": "0x0funky/agent-sprite-forge",
     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
     "url": "https://github.com/0x0funky/agent-sprite-forge",
-    "stars": 7177,
-    "growth": 127,
-    "score": 0.7548,
+    "stars": 7673,
+    "growth": 142,
+    "score": 0.7881,
     "categories": [
       "Web Development"
     ],
@@ -390,32 +375,6 @@
       "grok-build",
       "pixel-art",
       "sprite-generator"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_ccch1mneyyy_dsh-TUI",
-    "name": "ccch1mneyyy/dsh-TUI",
-    "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-    "url": "https://github.com/ccch1mneyyy/dsh-TUI",
-    "stars": 9497,
-    "growth": 55,
-    "score": 0.7079,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "TypeScript",
-    "raw_topics": [
-      "claude-code",
-      "coding-agent",
-      "deepseek",
-      "deepseek-harness",
-      "dsh-plugin",
-      "ink",
-      "react",
-      "terminal",
-      "tui"
     ],
     "raw_license": "MIT"
   }
