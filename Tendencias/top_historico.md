@@ -515,3 +515,6 @@
 | 2026-12-25 | **1** | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | +2386 | 76.5k | `1.00` |
 | 2026-12-25 | **2** | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | +1963 | 171.1k | `1.00` |
 | 2026-12-25 | **3** | [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | +1522 | 10.8k | `1.00` |
+| 2026-12-26 | **1** | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | +1962 | 172.3k | `1.00` |
+| 2026-12-26 | **2** | [Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum) | +1526 | 5.9k | `0.89` |
+| 2026-12-26 | **3** | [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | +1504 | 12.1k | `1.00` |

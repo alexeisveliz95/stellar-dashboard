@@ -1,8 +1,8 @@
 # 🚀 Stellar Content Engine — Dashboard
 
 > [!tip] **Estado del Sistema**
-> 🕒 Última actualización: `2026-12-25 13:26`
-> 📦 **49** proyectos curados en **9** categorías
+> 🕒 Última actualización: `2026-12-26 11:24`
+> 📦 **29** proyectos curados en **9** categorías
 
 ---
 
@@ -12,16 +12,16 @@
 
 | # | Repositorio | ⭐ Stars | 📈 Growth | 🌐 Lang |
 | :---: | :--- | ---: | ---: | :--- |
-| 1 | [**dsh-Go**](https://github.com/ccch1mneyyy/dsh-Go) | 76.5k | +2.4k | Dart |
-| 2 | [**ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 171.1k | +2.0k | Python |
-| 3 | [**reverse-api-engineer**](https://github.com/kalil0321/reverse-api-engineer) | 10.8k | +1.5k | Python |
-| 4 | [**t3code**](https://github.com/pingdotgg/t3code) | 111.6k | +1.3k | TypeScript |
-| 5 | [**demolab**](https://github.com/google-gemini/demolab) | 9.8k | +882 | JavaScript |
-| 6 | [**open-code-review**](https://github.com/alibaba/open-code-review) | 61.1k | +455 | Go |
-| 7 | [**arman-vpn-client**](https://github.com/armanlife/arman-vpn-client) | 2.2k | +396 | Go |
-| 8 | [**Horizon**](https://github.com/Thysrael/Horizon) | 17.5k | +361 | Python |
-| 9 | [**echo-dot-assist**](https://github.com/Gamer92000/echo-dot-assist) | 3.5k | +308 | C |
-| 10 | [**openui**](https://github.com/thesysdev/openui) | 25.5k | +301 | TypeScript |
+| 1 | [**ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 172.3k | +2.0k | Python |
+| 2 | [**Rxinns-video-museum**](https://github.com/RxinnotRstar/Rxinns-video-museum) | 5.9k | +1.5k | JavaScript |
+| 3 | [**reverse-api-engineer**](https://github.com/kalil0321/reverse-api-engineer) | 12.1k | +1.5k | Python |
+| 4 | [**future-agi**](https://github.com/future-agi/future-agi) | 6.1k | +1.2k | Python |
+| 5 | [**Horizon**](https://github.com/Thysrael/Horizon) | 18.7k | +950 | Python |
+| 6 | [**demolab**](https://github.com/google-gemini/demolab) | 10.5k | +870 | JavaScript |
+| 7 | [**open-code-review**](https://github.com/alibaba/open-code-review) | 61.5k | +469 | Go |
+| 8 | [**openui**](https://github.com/thesysdev/openui) | 26.4k | +354 | TypeScript |
+| 9 | [**astryx**](https://github.com/meta/astryx) | 37.6k | +271 | TypeScript |
+| 10 | [**claude-code-action**](https://github.com/anthropics/claude-code-action) | 10.8k | +251 | TypeScript |
 
 ---
 
@@ -31,16 +31,16 @@
 
 | # | Repositorio | Score | ⭐ Stars | 🏷️ Category |
 | :---: | :--- | ---: | ---: | :--- |
-| 🥇 | [**Horizon**](https://github.com/Thysrael/Horizon) | **1.00** | 17.5k | AI & Data Science |
-| 🥈 | [**dsh-Go**](https://github.com/ccch1mneyyy/dsh-Go) | **1.00** | 76.5k | Otros |
-| 🥉 | [**demolab**](https://github.com/google-gemini/demolab) | **1.00** | 9.8k | AI & Data Science |
-| 4 | [**open-code-review**](https://github.com/alibaba/open-code-review) | **1.00** | 61.1k | AI & Data Science |
-| 5 | [**mlflow**](https://github.com/mlflow/mlflow) | **1.00** | 30.1k | AI & Data Science |
-| 6 | [**ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | **1.00** | 171.1k | Web Development |
-| 7 | [**reverse-api-engineer**](https://github.com/kalil0321/reverse-api-engineer) | **1.00** | 10.8k | Python & Backend |
-| 8 | [**litellm**](https://github.com/BerriAI/litellm) | **1.00** | 65.9k | AI & Data Science |
-| 9 | [**t3code**](https://github.com/pingdotgg/t3code) | **1.00** | 111.6k | Otros |
-| 10 | [**echo-dot-assist**](https://github.com/Gamer92000/echo-dot-assist) | **0.98** | 3.5k | Automation & DevOps |
+| 🥇 | [**Horizon**](https://github.com/Thysrael/Horizon) | **1.00** | 18.7k | AI & Data Science |
+| 🥈 | [**ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | **1.00** | 172.3k | Web Development |
+| 🥉 | [**reverse-api-engineer**](https://github.com/kalil0321/reverse-api-engineer) | **1.00** | 12.1k | Python & Backend |
+| 4 | [**openui**](https://github.com/thesysdev/openui) | **1.00** | 26.4k | Otros |
+| 5 | [**open-code-review**](https://github.com/alibaba/open-code-review) | **1.00** | 61.5k | AI & Data Science |
+| 6 | [**demolab**](https://github.com/google-gemini/demolab) | **1.00** | 10.5k | AI & Data Science |
+| 7 | [**future-agi**](https://github.com/future-agi/future-agi) | **1.00** | 6.1k | AI & Data Science |
+| 8 | [**MinerU**](https://github.com/opendatalab/MinerU) | **1.00** | 85.8k | AI & Data Science |
+| 9 | [**astryx**](https://github.com/meta/astryx) | **0.98** | 37.6k | Web Development |
+| 10 | [**or-tools**](https://github.com/google/or-tools) | **0.95** | 15.0k | Cybersecurity & Hacking |
 
 ---
 
@@ -87,14 +87,14 @@
 
 | Categoría | Proyectos | Mejor Score |
 | :--- | ---: | ---: |
-| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 21 | **0.78** |
+| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 5 | **1.00** |
 | [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 4 | **0.73** |
-| [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 5 | **0.75** |
+| [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 2 | **0.95** |
 | [**Mobile Development**](Categorias/Mobile_Development.md) | 5 | **0.50** |
-| [**Otros**](Categorias/Otros.md) | 6 | **0.83** |
+| [**Otros**](Categorias/Otros.md) | 3 | **1.00** |
 | [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **0.34** |
-| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.40** |
-| [**Web Development**](Categorias/Web_Development.md) | 1 | **0.80** |
+| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **1.00** |
+| [**Web Development**](Categorias/Web_Development.md) | 3 | **1.00** |
 | [**Web3 & Blockchain**](Categorias/Web3_&_Blockchain.md) | 4 | **0.50** |
 
 ---
