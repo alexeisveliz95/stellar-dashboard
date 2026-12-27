@@ -518,3 +518,6 @@
 | 2026-12-26 | **1** | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | +1962 | 172.3k | `1.00` |
 | 2026-12-26 | **2** | [Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum) | +1526 | 5.9k | `0.89` |
 | 2026-12-26 | **3** | [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | +1504 | 12.1k | `1.00` |
+| 2026-12-27 | **1** | [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | +1925 | 125.7k | `1.00` |
+| 2026-12-27 | **2** | [Horizon](https://github.com/Thysrael/Horizon) | +1578 | 20.3k | `1.00` |
+| 2026-12-27 | **3** | [everything](https://github.com/HeyPuter/everything) | +1465 | 13.0k | `1.00` |
