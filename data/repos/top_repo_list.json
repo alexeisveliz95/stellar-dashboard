@@ -4,8 +4,8 @@
     "name": "Thysrael/Horizon",
     "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
     "url": "https://github.com/Thysrael/Horizon",
-    "stars": 18716,
-    "growth": 950,
+    "stars": 20262,
+    "growth": 1578,
     "score": 1.0,
     "categories": [
       "AI & Data Science"
@@ -29,51 +29,12 @@
     "raw_license": "MIT"
   },
   {
-    "id": "github_trending_nextlevelbuilder_ui-ux-pro-max-skill",
-    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-    "stars": 172284,
-    "growth": 1962,
-    "score": 1.0,
-    "categories": [
-      "Web Development"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "nlp:web-development"
-    ],
-    "raw_topics": [
-      "ai-skills",
-      "antigravity",
-      "claude",
-      "claude-code",
-      "codex",
-      "command-line",
-      "copilot",
-      "cursor-ai",
-      "html5",
-      "kiro",
-      "landing-page",
-      "mobile-ui",
-      "qoder",
-      "react",
-      "tailwindcss",
-      "trae",
-      "ui-design",
-      "uikit",
-      "windsurf-ai"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_kalil0321_reverse-api-engineer",
-    "name": "kalil0321/reverse-api-engineer",
-    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-    "url": "https://github.com/kalil0321/reverse-api-engineer",
-    "stars": 12111,
-    "growth": 1504,
+    "id": "github_trending_Panniantong_Agent-Reach",
+    "name": "Panniantong/Agent-Reach",
+    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "stars": 125729,
+    "growth": 1925,
     "score": 1.0,
     "categories": [
       "Python & Backend"
@@ -83,225 +44,35 @@
     "tags": [
       "nlp:python-backend"
     ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_thesysdev_openui",
-    "name": "thesysdev/openui",
-    "description": "The Open Standard for Generative UI",
-    "url": "https://github.com/thesysdev/openui",
-    "stars": 26381,
-    "growth": 354,
-    "score": 1.0,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "TypeScript",
     "raw_topics": [
-      "ag-ui",
-      "agent",
-      "agents",
-      "ai",
-      "generative-ui",
-      "javascript",
-      "langchain",
-      "llm",
-      "mastra",
-      "react"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_alibaba_open-code-review",
-    "name": "alibaba/open-code-review",
-    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-    "url": "https://github.com/alibaba/open-code-review",
-    "stars": 61482,
-    "growth": 469,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Go",
-    "tags": [
-      "nlp:ai-data-science"
-    ],
-    "raw_topics": [
-      "agent",
-      "agent-skills",
-      "code-review",
-      "code-review-assistant",
-      "harness",
-      "repository-level-context"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_google-gemini_demolab",
-    "name": "google-gemini/demolab",
-    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-    "url": "https://github.com/google-gemini/demolab",
-    "stars": 10502,
-    "growth": 870,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "JavaScript",
-    "tags": [
-      "nlp:ai-data-science"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_future-agi_future-agi",
-    "name": "future-agi/future-agi",
-    "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-    "url": "https://github.com/future-agi/future-agi",
-    "stars": 6102,
-    "growth": 1180,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "ai"
-    ],
-    "raw_topics": [
-      "agent-evaluation",
-      "ai-agents",
-      "ai-evals",
-      "ai-gateway",
-      "ai-observability",
-      "evals",
-      "evaluation-framework",
-      "guardrails",
-      "hallucination-detection",
-      "llm-evaluation",
-      "llm-observability",
-      "llm-tracing",
-      "llmops",
-      "model-evaluation",
-      "observability",
-      "opentelemetry",
-      "rag-evaluation",
-      "simulation",
-      "telemetry",
-      "tracing"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_opendatalab_MinerU",
-    "name": "opendatalab/MinerU",
-    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-    "url": "https://github.com/opendatalab/MinerU",
-    "stars": 85773,
-    "growth": 51,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "llm"
-    ],
-    "raw_topics": [
-      "ai4science",
-      "document-analysis",
-      "docx",
-      "extract-data",
-      "layout-analysis",
-      "ocr",
-      "parser",
-      "pdf",
-      "pdf-converter",
-      "pdf-extractor-llm",
-      "pdf-extractor-pretrain",
-      "pdf-extractor-rag",
-      "pdf-parser",
-      "pptx",
-      "python",
-      "xlsx"
-    ],
-    "raw_license": "NOASSERTION"
-  },
-  {
-    "id": "github_trending_meta_astryx",
-    "name": "meta/astryx",
-    "description": "An open source design system that's fully customizable and agent ready",
-    "url": "https://github.com/meta/astryx",
-    "stars": 37610,
-    "growth": 271,
-    "score": 0.9818,
-    "categories": [
-      "Web Development"
-    ],
-    "source": "github_trending",
-    "language": "TypeScript",
-    "tags": [
-      "nlp:web-development"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_google_or-tools",
-    "name": "google/or-tools",
-    "description": "Google's Operations Research tools:",
-    "url": "https://github.com/google/or-tools",
-    "stars": 15007,
-    "growth": 127,
-    "score": 0.9456,
-    "categories": [
-      "Cybersecurity & Hacking"
-    ],
-    "source": "github_trending",
-    "language": "C++",
-    "tags": [
-      "nlp:cybersecurity-hacking"
-    ],
-    "raw_topics": [
-      "combinatorial-optimization",
-      "linear-programming",
-      "operations-research",
-      "optimization",
-      "or-tools"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_RxinnotRstar_Rxinns-video-museum",
-    "name": "RxinnotRstar/Rxinns-video-museum",
-    "description": "收录某些奇怪的视频。",
-    "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
-    "stars": 5943,
-    "growth": 1526,
-    "score": 0.8907,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "JavaScript",
-    "raw_topics": [
+      "agent-infrastructure",
+      "ai-agent",
+      "ai-search",
+      "automation",
       "bilibili",
-      "collection",
-      "video"
-    ]
+      "claude-code",
+      "cli",
+      "cursor",
+      "free-api",
+      "llm-tools",
+      "mcp",
+      "python",
+      "reddit-scraper",
+      "twitter-scraper",
+      "web-scraper",
+      "xiaohongshu",
+      "youtube-transcript"
+    ],
+    "raw_license": "MIT"
   },
   {
     "id": "github_trending_sergebulaev_linkedin-skills",
     "name": "sergebulaev/linkedin-skills",
     "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
     "url": "https://github.com/sergebulaev/linkedin-skills",
-    "stars": 6899,
-    "growth": 33,
-    "score": 0.8611,
+    "stars": 7565,
+    "growth": 679,
+    "score": 1.0,
     "categories": [
       "Cybersecurity & Hacking"
     ],
@@ -335,18 +106,124 @@
     "raw_license": "MIT"
   },
   {
-    "id": "github_trending_anthropics_claude-code-action",
-    "name": "anthropics/claude-code-action",
-    "description": "",
-    "url": "https://github.com/anthropics/claude-code-action",
-    "stars": 10841,
-    "growth": 251,
-    "score": 0.8358,
+    "id": "github_trending_google_or-tools",
+    "name": "google/or-tools",
+    "description": "Google's Operations Research tools:",
+    "url": "https://github.com/google/or-tools",
+    "stars": 15656,
+    "growth": 645,
+    "score": 1.0,
+    "categories": [
+      "Cybersecurity & Hacking"
+    ],
+    "source": "github_trending",
+    "language": "C++",
+    "tags": [
+      "nlp:cybersecurity-hacking"
+    ],
+    "raw_topics": [
+      "combinatorial-optimization",
+      "linear-programming",
+      "operations-research",
+      "optimization",
+      "or-tools"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_opendatalab_MinerU",
+    "name": "opendatalab/MinerU",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "url": "https://github.com/opendatalab/MinerU",
+    "stars": 86717,
+    "growth": 962,
+    "score": 1.0,
+    "categories": [
+      "AI & Data Science"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "llm"
+    ],
+    "raw_topics": [
+      "ai4science",
+      "document-analysis",
+      "docx",
+      "extract-data",
+      "layout-analysis",
+      "ocr",
+      "parser",
+      "pdf",
+      "pdf-converter",
+      "pdf-extractor-llm",
+      "pdf-extractor-pretrain",
+      "pdf-extractor-rag",
+      "pdf-parser",
+      "pptx",
+      "python",
+      "xlsx"
+    ],
+    "raw_license": "NOASSERTION"
+  },
+  {
+    "id": "github_trending_google-gemini_demolab",
+    "name": "google-gemini/demolab",
+    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "url": "https://github.com/google-gemini/demolab",
+    "stars": 10998,
+    "growth": 505,
+    "score": 1.0,
+    "categories": [
+      "AI & Data Science"
+    ],
+    "source": "github_trending",
+    "language": "JavaScript",
+    "tags": [
+      "nlp:ai-data-science"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_openai_whisper",
+    "name": "openai/whisper",
+    "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+    "url": "https://github.com/openai/whisper",
+    "stars": 115879,
+    "growth": 148,
+    "score": 1.0,
+    "categories": [
+      "AI & Data Science"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "nlp:ai-data-science"
+    ],
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_HeyPuter_everything",
+    "name": "HeyPuter/everything",
+    "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+    "url": "https://github.com/HeyPuter/everything",
+    "stars": 12990,
+    "growth": 1465,
+    "score": 1.0,
     "categories": [
       "Otros"
     ],
     "source": "github_trending",
-    "language": "TypeScript",
+    "language": "JavaScript",
+    "raw_topics": [
+      "adobe",
+      "cad",
+      "microsoft",
+      "office",
+      "photoshop",
+      "saas",
+      "spreadsheet"
+    ],
     "raw_license": "MIT"
   },
   {
@@ -354,9 +231,9 @@
     "name": "0x0funky/agent-sprite-forge",
     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
     "url": "https://github.com/0x0funky/agent-sprite-forge",
-    "stars": 7673,
-    "growth": 142,
-    "score": 0.7881,
+    "stars": 8448,
+    "growth": 770,
+    "score": 0.9959,
     "categories": [
       "Web Development"
     ],
@@ -375,6 +252,63 @@
       "grok-build",
       "pixel-art",
       "sprite-generator"
+    ],
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_NVIDIA_warp",
+    "name": "NVIDIA/warp",
+    "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+    "url": "https://github.com/NVIDIA/warp",
+    "stars": 7744,
+    "growth": 208,
+    "score": 0.9178,
+    "categories": [
+      "AI & Data Science"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "nlp:ai-data-science"
+    ],
+    "raw_topics": [
+      "cuda",
+      "differentiable-programming",
+      "gpu",
+      "gpu-acceleration",
+      "nvidia",
+      "nvidia-warp",
+      "python"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_lusor-ai_lusor",
+    "name": "lusor-ai/lusor",
+    "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+    "url": "https://github.com/lusor-ai/lusor",
+    "stars": 1281,
+    "growth": 46,
+    "score": 0.683,
+    "categories": [
+      "Mobile Development"
+    ],
+    "source": "github_trending",
+    "language": "TypeScript",
+    "tags": [
+      "nlp:mobile-development"
+    ],
+    "raw_topics": [
+      "android",
+      "android-automation",
+      "blood",
+      "herdr-layout",
+      "herdr-mod",
+      "ios-automation",
+      "iphone",
+      "mobile-automation",
+      "phone-agent",
+      "phone-use"
     ],
     "raw_license": "MIT"
   }
