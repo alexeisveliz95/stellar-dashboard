@@ -1,7 +1,114 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T01:50:15.561251+00:00",
+  "updated_at": "2026-12-28T02:36:51.975643+00:00",
   "weeks": [
+    {
+      "week_id": "2026-W53",
+      "week_start": "2026-12-28",
+      "generated_at": "2026-12-28T02:36:51.975643+00:00",
+      "picks": [
+        {
+          "name": "ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "score": 0.75,
+          "stars": 326000,
+          "growth": 630,
+          "momentum": 0.1,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "NOCA",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "score": 0.0,
+          "stars": 7200,
+          "growth": 3282,
+          "momentum": 1.0,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "orca",
+          "url": "https://github.com/stablyai/orca",
+          "score": 0.0,
+          "stars": 209700,
+          "growth": 3007,
+          "momentum": 0.1,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "dsh-Go",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "score": 0.0,
+          "stars": 76500,
+          "growth": 2386,
+          "momentum": 0.2,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "GNM",
+          "url": "https://github.com/google/GNM",
+          "score": 0.0,
+          "stars": 7700,
+          "growth": 2300,
+          "momentum": 0.7,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "ui-ux-pro-max-skill",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "score": 0.0,
+          "stars": 171100,
+          "growth": 1963,
+          "momentum": 0.1,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "score": 0.0,
+          "stars": 9800,
+          "growth": 1932,
+          "momentum": 0.4,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "score": 0.0,
+          "stars": 125700,
+          "growth": 1925,
+          "momentum": 0.1,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "Horizon",
+          "url": "https://github.com/Thysrael/Horizon",
+          "score": 0.0,
+          "stars": 20300,
+          "growth": 1578,
+          "momentum": 0.7,
+          "language": null,
+          "description": null
+        },
+        {
+          "name": "Rxinns-video-museum",
+          "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+          "score": 0.0,
+          "stars": 5900,
+          "growth": 1526,
+          "momentum": 1.0,
+          "language": null,
+          "description": null
+        }
+      ]
+    },
     {
       "week_id": "2026-W52",
       "week_start": "2026-12-21",
@@ -318,113 +425,6 @@
           "stars": 24400,
           "growth": 833,
           "momentum": 0.8,
-          "language": null,
-          "description": null
-        }
-      ]
-    },
-    {
-      "week_id": "2026-W49",
-      "week_start": "2026-11-30",
-      "generated_at": "2026-11-30T03:54:46.117046+00:00",
-      "picks": [
-        {
-          "name": "Claude-BugHunter",
-          "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "score": 0.0,
-          "stars": 19100,
-          "growth": 2037,
-          "momentum": 0.7,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "diagram-design",
-          "url": "https://github.com/cathrynlavery/diagram-design",
-          "score": 0.0,
-          "stars": 72700,
-          "growth": 1133,
-          "momentum": 0.1,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "firecrawl",
-          "url": "https://github.com/firecrawl/firecrawl",
-          "score": 0.0,
-          "stars": 209700,
-          "growth": 1131,
-          "momentum": 0.1,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "Ghost-Downloader-3",
-          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-          "score": 0.0,
-          "stars": 17100,
-          "growth": 1102,
-          "momentum": 0.4,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "CLI-Anything",
-          "url": "https://github.com/HKUDS/CLI-Anything",
-          "score": 0.0,
-          "stars": 65400,
-          "growth": 1094,
-          "momentum": 0.1,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "superpowers",
-          "url": "https://github.com/obra/superpowers",
-          "score": 0.0,
-          "stars": 325700,
-          "growth": 1006,
-          "momentum": 0.1,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "autoclip",
-          "url": "https://github.com/zhouxiaoka/autoclip",
-          "score": 0.0,
-          "stars": 15100,
-          "growth": 981,
-          "momentum": 0.4,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "last30days-skill",
-          "url": "https://github.com/mvanhorn/last30days-skill",
-          "score": 0.0,
-          "stars": 74800,
-          "growth": 950,
-          "momentum": 0.1,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "app-store-compliance",
-          "url": "https://github.com/mjmirza/app-store-compliance",
-          "score": 0.0,
-          "stars": 5600,
-          "growth": 936,
-          "momentum": 1.0,
-          "language": null,
-          "description": null
-        },
-        {
-          "name": "minimind",
-          "url": "https://github.com/jingyaogong/minimind",
-          "score": 0.0,
-          "stars": 70800,
-          "growth": 828,
-          "momentum": 0.1,
           "language": null,
           "description": null
         }
