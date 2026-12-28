@@ -1,8 +1,8 @@
 # 🚀 Stellar Content Engine — Dashboard
 
 > [!tip] **Estado del Sistema**
-> 🕒 Última actualización: `2026-12-28 02:36`
-> 📦 **49** proyectos curados en **9** categorías
+> 🕒 Última actualización: `2026-12-28 13:47`
+> 📦 **24** proyectos curados en **9** categorías
 
 ---
 
@@ -12,16 +12,15 @@
 
 | # | Repositorio | ⭐ Stars | 📈 Growth | 🌐 Lang |
 | :---: | :--- | ---: | ---: | :--- |
-| 1 | [**Agent-Reach**](https://github.com/Panniantong/Agent-Reach) | 125.7k | +1.9k | Python |
-| 2 | [**Horizon**](https://github.com/Thysrael/Horizon) | 20.3k | +1.6k | Python |
-| 3 | [**everything**](https://github.com/HeyPuter/everything) | 13.0k | +1.5k | JavaScript |
-| 4 | [**MinerU**](https://github.com/opendatalab/MinerU) | 86.7k | +962 | Python |
-| 5 | [**agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge) | 8.4k | +770 | Python |
-| 6 | [**linkedin-skills**](https://github.com/sergebulaev/linkedin-skills) | 7.6k | +679 | Python |
-| 7 | [**or-tools**](https://github.com/google/or-tools) | 15.7k | +645 | C++ |
-| 8 | [**demolab**](https://github.com/google-gemini/demolab) | 11.0k | +505 | JavaScript |
-| 9 | [**warp**](https://github.com/NVIDIA/warp) | 7.7k | +208 | Python |
-| 10 | [**whisper**](https://github.com/openai/whisper) | 115.9k | +148 | Python |
+| 1 | [**Agent-Reach**](https://github.com/Panniantong/Agent-Reach) | 128.0k | +2.2k | Python |
+| 2 | [**Horizon**](https://github.com/Thysrael/Horizon) | 22.2k | +1.9k | Python |
+| 3 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | 27.0k | +1.5k | Python |
+| 4 | [**agent-wechat**](https://github.com/thisnick/agent-wechat) | 3.0k | +1.2k | Rust |
+| 5 | [**MinerU**](https://github.com/opendatalab/MinerU) | 87.9k | +1.1k | Python |
+| 6 | [**lusor**](https://github.com/lusor-ai/lusor) | 2.3k | +922 | TypeScript |
+| 7 | [**linkedin-skills**](https://github.com/sergebulaev/linkedin-skills) | 8.6k | +911 | Python |
+| 8 | [**warp**](https://github.com/NVIDIA/warp) | 8.5k | +680 | Python |
+| 9 | [**or-tools**](https://github.com/google/or-tools) | 16.3k | +604 | C++ |
 
 ---
 
@@ -31,16 +30,15 @@
 
 | # | Repositorio | Score | ⭐ Stars | 🏷️ Category |
 | :---: | :--- | ---: | ---: | :--- |
-| 🥇 | [**Horizon**](https://github.com/Thysrael/Horizon) | **1.00** | 20.3k | AI & Data Science |
-| 🥈 | [**Agent-Reach**](https://github.com/Panniantong/Agent-Reach) | **1.00** | 125.7k | Python & Backend |
-| 🥉 | [**linkedin-skills**](https://github.com/sergebulaev/linkedin-skills) | **1.00** | 7.6k | Cybersecurity & Hacking |
-| 4 | [**or-tools**](https://github.com/google/or-tools) | **1.00** | 15.7k | Cybersecurity & Hacking |
-| 5 | [**MinerU**](https://github.com/opendatalab/MinerU) | **1.00** | 86.7k | AI & Data Science |
-| 6 | [**demolab**](https://github.com/google-gemini/demolab) | **1.00** | 11.0k | AI & Data Science |
-| 7 | [**whisper**](https://github.com/openai/whisper) | **1.00** | 115.9k | AI & Data Science |
-| 8 | [**everything**](https://github.com/HeyPuter/everything) | **1.00** | 13.0k | Otros |
-| 9 | [**agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge) | **1.00** | 8.4k | Web Development |
-| 10 | [**warp**](https://github.com/NVIDIA/warp) | **0.92** | 7.7k | AI & Data Science |
+| 🥇 | [**Horizon**](https://github.com/Thysrael/Horizon) | **1.00** | 22.2k | AI & Data Science |
+| 🥈 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | **1.00** | 27.0k | PlayStation Homebrew & Linux |
+| 🥉 | [**warp**](https://github.com/NVIDIA/warp) | **1.00** | 8.5k | AI & Data Science |
+| 4 | [**or-tools**](https://github.com/google/or-tools) | **1.00** | 16.3k | Cybersecurity & Hacking |
+| 5 | [**Agent-Reach**](https://github.com/Panniantong/Agent-Reach) | **1.00** | 128.0k | Python & Backend |
+| 6 | [**MinerU**](https://github.com/opendatalab/MinerU) | **1.00** | 87.9k | AI & Data Science |
+| 7 | [**linkedin-skills**](https://github.com/sergebulaev/linkedin-skills) | **1.00** | 8.6k | Cybersecurity & Hacking |
+| 8 | [**agent-wechat**](https://github.com/thisnick/agent-wechat) | **0.96** | 3.0k | Python & Backend |
+| 9 | [**lusor**](https://github.com/lusor-ai/lusor) | **0.94** | 2.3k | Mobile Development |
 
 ---
 
@@ -87,13 +85,13 @@
 
 | Categoría | Proyectos | Mejor Score |
 | :--- | ---: | ---: |
-| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 21 | **0.78** |
+| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 3 | **1.00** |
 | [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 4 | **0.73** |
-| [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 5 | **0.75** |
-| [**Mobile Development**](Categorias/Mobile_Development.md) | 5 | **0.50** |
+| [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 2 | **1.00** |
+| [**Mobile Development**](Categorias/Mobile_Development.md) | 1 | **0.94** |
 | [**Otros**](Categorias/Otros.md) | 6 | **0.83** |
-| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **0.34** |
-| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.40** |
+| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 1 | **1.00** |
+| [**Python & Backend**](Categorias/Python_&_Backend.md) | 2 | **1.00** |
 | [**Web Development**](Categorias/Web_Development.md) | 1 | **0.80** |
 | [**Web3 & Blockchain**](Categorias/Web3_&_Blockchain.md) | 4 | **0.50** |
 
