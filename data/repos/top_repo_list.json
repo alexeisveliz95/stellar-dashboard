@@ -2,10 +2,10 @@
   {
     "id": "github_trending_Thysrael_Horizon",
     "name": "Thysrael/Horizon",
-    "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
     "url": "https://github.com/Thysrael/Horizon",
-    "stars": 20262,
-    "growth": 1578,
+    "stars": 22208,
+    "growth": 1851,
     "score": 1.0,
     "categories": [
       "AI & Data Science"
@@ -29,12 +29,97 @@
     "raw_license": "MIT"
   },
   {
+    "id": "github_trending_BitterSecurity_Decepticon",
+    "name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "stars": 27006,
+    "growth": 1547,
+    "score": 1.0,
+    "categories": [
+      "PlayStation Homebrew & Linux"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "nlp:playstation-homebrew-linux"
+    ],
+    "raw_topics": [
+      "agent",
+      "ai",
+      "ai-penetration-testing",
+      "aof",
+      "autonomous-exploit-testing",
+      "cybersecurity",
+      "generative-ai",
+      "hacking",
+      "langchain",
+      "langgraph",
+      "llm",
+      "pentest",
+      "pentesting"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_NVIDIA_warp",
+    "name": "NVIDIA/warp",
+    "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+    "url": "https://github.com/NVIDIA/warp",
+    "stars": 8465,
+    "growth": 680,
+    "score": 1.0,
+    "categories": [
+      "AI & Data Science"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "nlp:ai-data-science"
+    ],
+    "raw_topics": [
+      "cuda",
+      "differentiable-programming",
+      "gpu",
+      "gpu-acceleration",
+      "nvidia",
+      "nvidia-warp",
+      "python"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_google_or-tools",
+    "name": "google/or-tools",
+    "description": "Google's Operations Research tools:",
+    "url": "https://github.com/google/or-tools",
+    "stars": 16301,
+    "growth": 604,
+    "score": 1.0,
+    "categories": [
+      "Cybersecurity & Hacking"
+    ],
+    "source": "github_trending",
+    "language": "C++",
+    "tags": [
+      "nlp:cybersecurity-hacking"
+    ],
+    "raw_topics": [
+      "combinatorial-optimization",
+      "linear-programming",
+      "operations-research",
+      "optimization",
+      "or-tools"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
     "id": "github_trending_Panniantong_Agent-Reach",
     "name": "Panniantong/Agent-Reach",
     "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
     "url": "https://github.com/Panniantong/Agent-Reach",
-    "stars": 125729,
-    "growth": 1925,
+    "stars": 128032,
+    "growth": 2228,
     "score": 1.0,
     "categories": [
       "Python & Backend"
@@ -66,12 +151,48 @@
     "raw_license": "MIT"
   },
   {
+    "id": "github_trending_opendatalab_MinerU",
+    "name": "opendatalab/MinerU",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "url": "https://github.com/opendatalab/MinerU",
+    "stars": 87888,
+    "growth": 1076,
+    "score": 1.0,
+    "categories": [
+      "AI & Data Science"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "llm"
+    ],
+    "raw_topics": [
+      "ai4science",
+      "document-analysis",
+      "docx",
+      "extract-data",
+      "layout-analysis",
+      "ocr",
+      "parser",
+      "pdf",
+      "pdf-converter",
+      "pdf-extractor-llm",
+      "pdf-extractor-pretrain",
+      "pdf-extractor-rag",
+      "pdf-parser",
+      "pptx",
+      "python",
+      "xlsx"
+    ],
+    "raw_license": "NOASSERTION"
+  },
+  {
     "id": "github_trending_sergebulaev_linkedin-skills",
     "name": "sergebulaev/linkedin-skills",
     "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
     "url": "https://github.com/sergebulaev/linkedin-skills",
-    "stars": 7565,
-    "growth": 679,
+    "stars": 8555,
+    "growth": 911,
     "score": 1.0,
     "categories": [
       "Cybersecurity & Hacking"
@@ -106,190 +227,31 @@
     "raw_license": "MIT"
   },
   {
-    "id": "github_trending_google_or-tools",
-    "name": "google/or-tools",
-    "description": "Google's Operations Research tools:",
-    "url": "https://github.com/google/or-tools",
-    "stars": 15656,
-    "growth": 645,
-    "score": 1.0,
+    "id": "github_trending_thisnick_agent-wechat",
+    "name": "thisnick/agent-wechat",
+    "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+    "url": "https://github.com/thisnick/agent-wechat",
+    "stars": 2986,
+    "growth": 1183,
+    "score": 0.9564,
     "categories": [
-      "Cybersecurity & Hacking"
+      "Python & Backend"
     ],
     "source": "github_trending",
-    "language": "C++",
+    "language": "Rust",
     "tags": [
-      "nlp:cybersecurity-hacking"
-    ],
-    "raw_topics": [
-      "combinatorial-optimization",
-      "linear-programming",
-      "operations-research",
-      "optimization",
-      "or-tools"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_opendatalab_MinerU",
-    "name": "opendatalab/MinerU",
-    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-    "url": "https://github.com/opendatalab/MinerU",
-    "stars": 86717,
-    "growth": 962,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "llm"
-    ],
-    "raw_topics": [
-      "ai4science",
-      "document-analysis",
-      "docx",
-      "extract-data",
-      "layout-analysis",
-      "ocr",
-      "parser",
-      "pdf",
-      "pdf-converter",
-      "pdf-extractor-llm",
-      "pdf-extractor-pretrain",
-      "pdf-extractor-rag",
-      "pdf-parser",
-      "pptx",
-      "python",
-      "xlsx"
-    ],
-    "raw_license": "NOASSERTION"
-  },
-  {
-    "id": "github_trending_google-gemini_demolab",
-    "name": "google-gemini/demolab",
-    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-    "url": "https://github.com/google-gemini/demolab",
-    "stars": 10998,
-    "growth": 505,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "JavaScript",
-    "tags": [
-      "nlp:ai-data-science"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_openai_whisper",
-    "name": "openai/whisper",
-    "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
-    "url": "https://github.com/openai/whisper",
-    "stars": 115879,
-    "growth": 148,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "nlp:ai-data-science"
+      "nlp:python-backend"
     ],
     "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_HeyPuter_everything",
-    "name": "HeyPuter/everything",
-    "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
-    "url": "https://github.com/HeyPuter/everything",
-    "stars": 12990,
-    "growth": 1465,
-    "score": 1.0,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "JavaScript",
-    "raw_topics": [
-      "adobe",
-      "cad",
-      "microsoft",
-      "office",
-      "photoshop",
-      "saas",
-      "spreadsheet"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_0x0funky_agent-sprite-forge",
-    "name": "0x0funky/agent-sprite-forge",
-    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-    "url": "https://github.com/0x0funky/agent-sprite-forge",
-    "stars": 8448,
-    "growth": 770,
-    "score": 0.9959,
-    "categories": [
-      "Web Development"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "nlp:web-development"
-    ],
-    "raw_topics": [
-      "agent-skills",
-      "antigravity",
-      "claude-code",
-      "codex",
-      "gemini",
-      "grok",
-      "grok-build",
-      "pixel-art",
-      "sprite-generator"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_NVIDIA_warp",
-    "name": "NVIDIA/warp",
-    "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-    "url": "https://github.com/NVIDIA/warp",
-    "stars": 7744,
-    "growth": 208,
-    "score": 0.9178,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "nlp:ai-data-science"
-    ],
-    "raw_topics": [
-      "cuda",
-      "differentiable-programming",
-      "gpu",
-      "gpu-acceleration",
-      "nvidia",
-      "nvidia-warp",
-      "python"
-    ],
-    "raw_license": "Apache-2.0"
   },
   {
     "id": "github_trending_lusor-ai_lusor",
     "name": "lusor-ai/lusor",
     "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
     "url": "https://github.com/lusor-ai/lusor",
-    "stars": 1281,
-    "growth": 46,
-    "score": 0.683,
+    "stars": 2268,
+    "growth": 922,
+    "score": 0.9438,
     "categories": [
       "Mobile Development"
     ],
