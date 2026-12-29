@@ -1,8 +1,8 @@
 # 📂 Python & Backend
 
 > [!info] Resumen de Categoría
-> **1 proyectos** · ⭐ Mejor score: **0.40** · Estrellas totales: **37.2k**
-> Actualizado: `2026-05-17 09:29`
+> **2 proyectos** · ⭐ Mejor score: **1.00** · Estrellas totales: **134.4k**
+> Actualizado: `2026-12-29 13:14`
 
 ---
 
@@ -10,6 +10,7 @@
 
 | Proyecto | Score | Stars | Momentum | Descripción |
 | :--- | ---: | ---: | ---: | :--- |
-| [**drawdb**](https://github.com/drawdb-io/drawdb) | **0.40** | 37.2k | `░░░░░░░░░░` | Free, simple, and intuitive online database diagram editor and SQL generator. |
+| [**Agent-Reach**](https://github.com/Panniantong/Agent-Reach) | **1.00** | 129.6k | `█░░░░░░░░░` | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube,… |
+| [**agent-wechat**](https://github.com/thisnick/agent-wechat) | **0.92** | 4.8k | `██████████` | Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端 |
 
 ---

@@ -1,8 +1,8 @@
 # 🚀 Stellar Content Engine — Dashboard
 
 > [!tip] **Estado del Sistema**
-> 🕒 Última actualización: `2026-12-28 16:01`
-> 📦 **49** proyectos curados en **9** categorías
+> 🕒 Última actualización: `2026-12-29 13:14`
+> 📦 **29** proyectos curados en **9** categorías
 
 ---
 
@@ -12,15 +12,16 @@
 
 | # | Repositorio | ⭐ Stars | 📈 Growth | 🌐 Lang |
 | :---: | :--- | ---: | ---: | :--- |
-| 1 | [**Agent-Reach**](https://github.com/Panniantong/Agent-Reach) | 128.0k | +2.2k | Python |
-| 2 | [**Horizon**](https://github.com/Thysrael/Horizon) | 22.2k | +1.9k | Python |
-| 3 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | 27.0k | +1.5k | Python |
-| 4 | [**agent-wechat**](https://github.com/thisnick/agent-wechat) | 3.0k | +1.2k | Rust |
-| 5 | [**MinerU**](https://github.com/opendatalab/MinerU) | 87.9k | +1.1k | Python |
-| 6 | [**lusor**](https://github.com/lusor-ai/lusor) | 2.3k | +922 | TypeScript |
-| 7 | [**linkedin-skills**](https://github.com/sergebulaev/linkedin-skills) | 8.6k | +911 | Python |
-| 8 | [**warp**](https://github.com/NVIDIA/warp) | 8.5k | +680 | Python |
-| 9 | [**or-tools**](https://github.com/google/or-tools) | 16.3k | +604 | C++ |
+| 1 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | 29.4k | +2.5k | Python |
+| 2 | [**everything**](https://github.com/HeyPuter/everything) | 16.5k | +2.4k | JavaScript |
+| 3 | [**agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge) | 12.2k | +2.0k | Python |
+| 4 | [**agent-wechat**](https://github.com/thisnick/agent-wechat) | 4.8k | +1.9k | Rust |
+| 5 | [**Agent-Reach**](https://github.com/Panniantong/Agent-Reach) | 129.6k | +1.7k | Python |
+| 6 | [**Horizon**](https://github.com/Thysrael/Horizon) | 23.3k | +1.2k | Python |
+| 7 | [**skills**](https://github.com/mattpocock/skills) | 360.1k | +1.1k | Shell |
+| 8 | [**impeccable**](https://github.com/pbakaus/impeccable) | 132.5k | +528 | Rust |
+| 9 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | 277.2k | +365 | Python |
+| 10 | [**ragflow**](https://github.com/infiniflow/ragflow) | 96.4k | +273 | Go |
 
 ---
 
@@ -30,15 +31,16 @@
 
 | # | Repositorio | Score | ⭐ Stars | 🏷️ Category |
 | :---: | :--- | ---: | ---: | :--- |
-| 🥇 | [**Horizon**](https://github.com/Thysrael/Horizon) | **1.00** | 22.2k | AI & Data Science |
-| 🥈 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | **1.00** | 27.0k | PlayStation Homebrew & Linux |
-| 🥉 | [**warp**](https://github.com/NVIDIA/warp) | **1.00** | 8.5k | AI & Data Science |
-| 4 | [**or-tools**](https://github.com/google/or-tools) | **1.00** | 16.3k | Cybersecurity & Hacking |
-| 5 | [**Agent-Reach**](https://github.com/Panniantong/Agent-Reach) | **1.00** | 128.0k | Python & Backend |
-| 6 | [**MinerU**](https://github.com/opendatalab/MinerU) | **1.00** | 87.9k | AI & Data Science |
-| 7 | [**linkedin-skills**](https://github.com/sergebulaev/linkedin-skills) | **1.00** | 8.6k | Cybersecurity & Hacking |
-| 8 | [**agent-wechat**](https://github.com/thisnick/agent-wechat) | **0.96** | 3.0k | Python & Backend |
-| 9 | [**lusor**](https://github.com/lusor-ai/lusor) | **0.94** | 2.3k | Mobile Development |
+| 🥇 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | **1.00** | 29.4k | PlayStation Homebrew & Linux |
+| 🥈 | [**Horizon**](https://github.com/Thysrael/Horizon) | **1.00** | 23.3k | AI & Data Science |
+| 🥉 | [**Agent-Reach**](https://github.com/Panniantong/Agent-Reach) | **1.00** | 129.6k | Python & Backend |
+| 4 | [**skills**](https://github.com/mattpocock/skills) | **1.00** | 360.1k | Otros |
+| 5 | [**impeccable**](https://github.com/pbakaus/impeccable) | **1.00** | 132.5k | AI & Data Science |
+| 6 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | **1.00** | 277.2k | Otros |
+| 7 | [**everything**](https://github.com/HeyPuter/everything) | **1.00** | 16.5k | Otros |
+| 8 | [**agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge) | **0.97** | 12.2k | Web Development |
+| 9 | [**ragflow**](https://github.com/infiniflow/ragflow) | **0.96** | 96.4k | Otros |
+| 10 | [**agent-wechat**](https://github.com/thisnick/agent-wechat) | **0.92** | 4.8k | Python & Backend |
 
 ---
 
@@ -85,14 +87,14 @@
 
 | Categoría | Proyectos | Mejor Score |
 | :--- | ---: | ---: |
-| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 21 | **0.78** |
+| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 2 | **1.00** |
 | [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 4 | **0.73** |
 | [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 5 | **0.75** |
 | [**Mobile Development**](Categorias/Mobile_Development.md) | 5 | **0.50** |
-| [**Otros**](Categorias/Otros.md) | 6 | **0.83** |
-| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **0.34** |
-| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.40** |
-| [**Web Development**](Categorias/Web_Development.md) | 1 | **0.80** |
+| [**Otros**](Categorias/Otros.md) | 4 | **1.00** |
+| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **1.00** |
+| [**Python & Backend**](Categorias/Python_&_Backend.md) | 2 | **1.00** |
+| [**Web Development**](Categorias/Web_Development.md) | 1 | **0.97** |
 | [**Web3 & Blockchain**](Categorias/Web3_&_Blockchain.md) | 4 | **0.50** |
 
 ---

@@ -524,3 +524,6 @@
 | 2026-12-28 | **1** | [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | +2228 | 128.0k | `1.00` |
 | 2026-12-28 | **2** | [Horizon](https://github.com/Thysrael/Horizon) | +1851 | 22.2k | `1.00` |
 | 2026-12-28 | **3** | [Decepticon](https://github.com/BitterSecurity/Decepticon) | +1547 | 27.0k | `1.00` |
+| 2026-12-29 | **1** | [Decepticon](https://github.com/BitterSecurity/Decepticon) | +2514 | 29.4k | `1.00` |
+| 2026-12-29 | **2** | [everything](https://github.com/HeyPuter/everything) | +2380 | 16.5k | `1.00` |
+| 2026-12-29 | **3** | [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | +2028 | 12.2k | `0.97` |
