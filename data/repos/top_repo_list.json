@@ -1,40 +1,11 @@
 [
   {
-    "id": "github_trending_Thysrael_Horizon",
-    "name": "Thysrael/Horizon",
-    "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-    "url": "https://github.com/Thysrael/Horizon",
-    "stars": 22208,
-    "growth": 1851,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "ai"
-    ],
-    "raw_topics": [
-      "aggregator",
-      "feishu-bot",
-      "llm",
-      "mcp",
-      "news",
-      "openclaw",
-      "personal-assistant",
-      "python",
-      "webhook"
-    ],
-    "raw_license": "MIT"
-  },
-  {
     "id": "github_trending_BitterSecurity_Decepticon",
     "name": "BitterSecurity/Decepticon",
     "description": "Autonomous Hacking Agent for Red Team",
     "url": "https://github.com/BitterSecurity/Decepticon",
-    "stars": 27006,
-    "growth": 1547,
+    "stars": 29401,
+    "growth": 2514,
     "score": 1.0,
     "categories": [
       "PlayStation Homebrew & Linux"
@@ -62,12 +33,12 @@
     "raw_license": "Apache-2.0"
   },
   {
-    "id": "github_trending_NVIDIA_warp",
-    "name": "NVIDIA/warp",
-    "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-    "url": "https://github.com/NVIDIA/warp",
-    "stars": 8465,
-    "growth": 680,
+    "id": "github_trending_Thysrael_Horizon",
+    "name": "Thysrael/Horizon",
+    "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "url": "https://github.com/Thysrael/Horizon",
+    "stars": 23310,
+    "growth": 1223,
     "score": 1.0,
     "categories": [
       "AI & Data Science"
@@ -75,51 +46,28 @@
     "source": "github_trending",
     "language": "Python",
     "tags": [
-      "nlp:ai-data-science"
+      "ai"
     ],
     "raw_topics": [
-      "cuda",
-      "differentiable-programming",
-      "gpu",
-      "gpu-acceleration",
-      "nvidia",
-      "nvidia-warp",
-      "python"
+      "aggregator",
+      "feishu-bot",
+      "llm",
+      "mcp",
+      "news",
+      "openclaw",
+      "personal-assistant",
+      "python",
+      "webhook"
     ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_google_or-tools",
-    "name": "google/or-tools",
-    "description": "Google's Operations Research tools:",
-    "url": "https://github.com/google/or-tools",
-    "stars": 16301,
-    "growth": 604,
-    "score": 1.0,
-    "categories": [
-      "Cybersecurity & Hacking"
-    ],
-    "source": "github_trending",
-    "language": "C++",
-    "tags": [
-      "nlp:cybersecurity-hacking"
-    ],
-    "raw_topics": [
-      "combinatorial-optimization",
-      "linear-programming",
-      "operations-research",
-      "optimization",
-      "or-tools"
-    ],
-    "raw_license": "Apache-2.0"
+    "raw_license": "MIT"
   },
   {
     "id": "github_trending_Panniantong_Agent-Reach",
     "name": "Panniantong/Agent-Reach",
     "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
     "url": "https://github.com/Panniantong/Agent-Reach",
-    "stars": 128032,
-    "growth": 2228,
+    "stars": 129643,
+    "growth": 1682,
     "score": 1.0,
     "categories": [
       "Python & Backend"
@@ -151,89 +99,169 @@
     "raw_license": "MIT"
   },
   {
-    "id": "github_trending_opendatalab_MinerU",
-    "name": "opendatalab/MinerU",
-    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-    "url": "https://github.com/opendatalab/MinerU",
-    "stars": 87888,
-    "growth": 1076,
+    "id": "github_trending_mattpocock_skills",
+    "name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "url": "https://github.com/mattpocock/skills",
+    "stars": 360143,
+    "growth": 1073,
+    "score": 1.0,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "Shell",
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_pbakaus_impeccable",
+    "name": "pbakaus/impeccable",
+    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "url": "https://github.com/pbakaus/impeccable",
+    "stars": 132530,
+    "growth": 528,
     "score": 1.0,
     "categories": [
       "AI & Data Science"
     ],
     "source": "github_trending",
-    "language": "Python",
+    "language": "Rust",
     "tags": [
-      "llm"
+      "ai"
     ],
     "raw_topics": [
-      "ai4science",
-      "document-analysis",
-      "docx",
-      "extract-data",
-      "layout-analysis",
-      "ocr",
-      "parser",
-      "pdf",
-      "pdf-converter",
-      "pdf-extractor-llm",
-      "pdf-extractor-pretrain",
-      "pdf-extractor-rag",
-      "pdf-parser",
-      "pptx",
-      "python",
-      "xlsx"
+      "agent-skills",
+      "ai",
+      "anti-slop",
+      "design",
+      "slop"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_NousResearch_hermes-agent",
+    "name": "NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "stars": 277195,
+    "growth": 365,
+    "score": 1.0,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "raw_topics": [
+      "ai",
+      "ai-agent",
+      "ai-agents",
+      "anthropic",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "codex",
+      "hermes",
+      "hermes-agent",
+      "llm",
+      "nous-research",
+      "openai"
     ],
     "raw_license": "NOASSERTION"
   },
   {
-    "id": "github_trending_sergebulaev_linkedin-skills",
-    "name": "sergebulaev/linkedin-skills",
-    "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-    "url": "https://github.com/sergebulaev/linkedin-skills",
-    "stars": 8555,
-    "growth": 911,
-    "score": 1.0,
+    "id": "github_trending_HeyPuter_everything",
+    "name": "HeyPuter/everything",
+    "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+    "url": "https://github.com/HeyPuter/everything",
+    "stars": 16528,
+    "growth": 2380,
+    "score": 0.9999,
     "categories": [
-      "Cybersecurity & Hacking"
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "JavaScript",
+    "raw_topics": [
+      "adobe",
+      "cad",
+      "microsoft",
+      "office",
+      "photoshop",
+      "saas",
+      "spreadsheet"
+    ],
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_0x0funky_agent-sprite-forge",
+    "name": "0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "stars": 12164,
+    "growth": 2028,
+    "score": 0.9743,
+    "categories": [
+      "Web Development"
     ],
     "source": "github_trending",
     "language": "Python",
     "tags": [
-      "nlp:cybersecurity-hacking"
+      "nlp:web-development"
     ],
     "raw_topics": [
-      "agent-skill",
       "agent-skills",
-      "ai-agents",
-      "ai-content",
-      "ai-marketing",
-      "anthropic",
-      "awesome-claude",
+      "antigravity",
       "claude-code",
-      "claude-skills",
-      "content-creation",
-      "content-engineering",
-      "linkedin",
-      "linkedin-automation",
-      "linkedin-engineering",
-      "llm-tools",
-      "openclaw-skill",
-      "personal-branding",
-      "prompt-engineering",
-      "skill-md",
-      "social-media-automation"
+      "codex",
+      "gemini",
+      "grok",
+      "grok-build",
+      "pixel-art",
+      "sprite-generator"
     ],
     "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_infiniflow_ragflow",
+    "name": "infiniflow/ragflow",
+    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "url": "https://github.com/infiniflow/ragflow",
+    "stars": 96422,
+    "growth": 273,
+    "score": 0.9576,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "Go",
+    "raw_topics": [
+      "agent-harness",
+      "agent-native-database",
+      "agentic-ai",
+      "agentic-retrieval",
+      "agentic-search",
+      "ai",
+      "ai-agents",
+      "context-engine",
+      "context-engineering",
+      "context-management",
+      "harness-engineering",
+      "knowledge-compilation",
+      "rag",
+      "retrieval-augmented-generation",
+      "retrieval-harness",
+      "search-harness"
+    ],
+    "raw_license": "Apache-2.0"
   },
   {
     "id": "github_trending_thisnick_agent-wechat",
     "name": "thisnick/agent-wechat",
     "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
     "url": "https://github.com/thisnick/agent-wechat",
-    "stars": 2986,
-    "growth": 1183,
-    "score": 0.9564,
+    "stars": 4804,
+    "growth": 1875,
+    "score": 0.9165,
     "categories": [
       "Python & Backend"
     ],
@@ -245,33 +273,42 @@
     "raw_license": "MIT"
   },
   {
-    "id": "github_trending_lusor-ai_lusor",
-    "name": "lusor-ai/lusor",
-    "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-    "url": "https://github.com/lusor-ai/lusor",
-    "stars": 2268,
-    "growth": 922,
-    "score": 0.9438,
+    "id": "github_trending_shinyobjectz_raea",
+    "name": "shinyobjectz/raea",
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+    "url": "https://github.com/shinyobjectz/raea",
+    "stars": 7134,
+    "growth": 222,
+    "score": 0.8179,
     "categories": [
-      "Mobile Development"
+      "PlayStation Homebrew & Linux"
     ],
     "source": "github_trending",
     "language": "TypeScript",
     "tags": [
-      "nlp:mobile-development"
+      "nlp:playstation-homebrew-linux"
     ],
     "raw_topics": [
-      "android",
-      "android-automation",
-      "blood",
-      "herdr-layout",
-      "herdr-mod",
-      "ios-automation",
-      "iphone",
-      "mobile-automation",
-      "phone-agent",
-      "phone-use"
+      "3d",
+      "agent-skills",
+      "ai-agents",
+      "ai-video",
+      "bevy",
+      "claude-code",
+      "game-engine",
+      "gpu",
+      "linux",
+      "macos",
+      "motion-design",
+      "motion-graphics",
+      "react",
+      "rust",
+      "typescript",
+      "video-editing",
+      "video-rendering",
+      "wgpu",
+      "windows"
     ],
-    "raw_license": "MIT"
+    "raw_license": "NOASSERTION"
   }
 ]
