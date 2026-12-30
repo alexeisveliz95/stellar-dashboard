@@ -527,3 +527,6 @@
 | 2026-12-29 | **1** | [Decepticon](https://github.com/BitterSecurity/Decepticon) | +2514 | 29.4k | `1.00` |
 | 2026-12-29 | **2** | [everything](https://github.com/HeyPuter/everything) | +2380 | 16.5k | `1.00` |
 | 2026-12-29 | **3** | [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | +2028 | 12.2k | `0.97` |
+| 2026-12-30 | **1** | [plugins](https://github.com/cursor/plugins) | +2631 | 31.6k | `0.95` |
+| 2026-12-30 | **2** | [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | +2252 | 14.3k | `0.97` |
+| 2026-12-30 | **3** | [Decepticon](https://github.com/BitterSecurity/Decepticon) | +2028 | 31.3k | `0.98` |

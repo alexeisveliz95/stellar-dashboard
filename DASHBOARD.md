@@ -1,8 +1,8 @@
 # 🚀 Stellar Content Engine — Dashboard
 
 > [!tip] **Estado del Sistema**
-> 🕒 Última actualización: `2026-12-29 14:48`
-> 📦 **49** proyectos curados en **9** categorías
+> 🕒 Última actualización: `2026-12-30 12:24`
+> 📦 **34** proyectos curados en **9** categorías
 
 ---
 
@@ -12,16 +12,16 @@
 
 | # | Repositorio | ⭐ Stars | 📈 Growth | 🌐 Lang |
 | :---: | :--- | ---: | ---: | :--- |
-| 1 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | 29.4k | +2.5k | Python |
-| 2 | [**everything**](https://github.com/HeyPuter/everything) | 16.5k | +2.4k | JavaScript |
-| 3 | [**agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge) | 12.2k | +2.0k | Python |
-| 4 | [**agent-wechat**](https://github.com/thisnick/agent-wechat) | 4.8k | +1.9k | Rust |
-| 5 | [**Agent-Reach**](https://github.com/Panniantong/Agent-Reach) | 129.6k | +1.7k | Python |
-| 6 | [**Horizon**](https://github.com/Thysrael/Horizon) | 23.3k | +1.2k | Python |
-| 7 | [**skills**](https://github.com/mattpocock/skills) | 360.1k | +1.1k | Shell |
-| 8 | [**impeccable**](https://github.com/pbakaus/impeccable) | 132.5k | +528 | Rust |
-| 9 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | 277.2k | +365 | Python |
-| 10 | [**ragflow**](https://github.com/infiniflow/ragflow) | 96.4k | +273 | Go |
+| 1 | [**plugins**](https://github.com/cursor/plugins) | 31.6k | +2.6k | TypeScript |
+| 2 | [**agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge) | 14.3k | +2.3k | Python |
+| 3 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | 31.3k | +2.0k | Python |
+| 4 | [**skills**](https://github.com/mattpocock/skills) | 361.7k | +1.7k | Shell |
+| 5 | [**jailbreaks**](https://github.com/togg53192-cmd/jailbreaks) | 32.3k | +1.2k | — |
+| 6 | [**impeccable**](https://github.com/pbakaus/impeccable) | 133.5k | +1.1k | Rust |
+| 7 | [**MinerU**](https://github.com/opendatalab/MinerU) | 89.3k | +1.0k | Python |
+| 8 | [**agent-wechat**](https://github.com/thisnick/agent-wechat) | 5.7k | +978 | HTML |
+| 9 | [**VoxCPM**](https://github.com/OpenBMB/VoxCPM) | 46.4k | +864 | Python |
+| 10 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | 277.9k | +779 | Python |
 
 ---
 
@@ -31,16 +31,16 @@
 
 | # | Repositorio | Score | ⭐ Stars | 🏷️ Category |
 | :---: | :--- | ---: | ---: | :--- |
-| 🥇 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | **1.00** | 29.4k | PlayStation Homebrew & Linux |
-| 🥈 | [**Horizon**](https://github.com/Thysrael/Horizon) | **1.00** | 23.3k | AI & Data Science |
-| 🥉 | [**Agent-Reach**](https://github.com/Panniantong/Agent-Reach) | **1.00** | 129.6k | Python & Backend |
-| 4 | [**skills**](https://github.com/mattpocock/skills) | **1.00** | 360.1k | Otros |
-| 5 | [**impeccable**](https://github.com/pbakaus/impeccable) | **1.00** | 132.5k | AI & Data Science |
-| 6 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | **1.00** | 277.2k | Otros |
-| 7 | [**everything**](https://github.com/HeyPuter/everything) | **1.00** | 16.5k | Otros |
-| 8 | [**agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge) | **0.97** | 12.2k | Web Development |
-| 9 | [**ragflow**](https://github.com/infiniflow/ragflow) | **0.96** | 96.4k | Otros |
-| 10 | [**agent-wechat**](https://github.com/thisnick/agent-wechat) | **0.92** | 4.8k | Python & Backend |
+| 🥇 | [**skills**](https://github.com/mattpocock/skills) | **1.00** | 361.7k | Otros |
+| 🥈 | [**VoxCPM**](https://github.com/OpenBMB/VoxCPM) | **1.00** | 46.4k | Web Development |
+| 🥉 | [**impeccable**](https://github.com/pbakaus/impeccable) | **1.00** | 133.5k | AI & Data Science |
+| 4 | [**ragflow**](https://github.com/infiniflow/ragflow) | **1.00** | 97.0k | Otros |
+| 5 | [**marketingskills**](https://github.com/coreyhaines31/marketingskills) | **1.00** | 69.6k | AI & Data Science |
+| 6 | [**MinerU**](https://github.com/opendatalab/MinerU) | **1.00** | 89.3k | AI & Data Science |
+| 7 | [**firecrawl**](https://github.com/firecrawl/firecrawl) | **1.00** | 225.8k | Web Development |
+| 8 | [**superpowers**](https://github.com/obra/superpowers) | **1.00** | 345.8k | Python & Backend |
+| 9 | [**Moltskin-Browser**](https://github.com/yushui2022/Moltskin-Browser) | **1.00** | 2.5k | AI & Data Science |
+| 10 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | **1.00** | 277.9k | Otros |
 
 ---
 
@@ -87,14 +87,14 @@
 
 | Categoría | Proyectos | Mejor Score |
 | :--- | ---: | ---: |
-| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 21 | **0.78** |
+| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 4 | **1.00** |
 | [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 4 | **0.73** |
 | [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 5 | **0.75** |
 | [**Mobile Development**](Categorias/Mobile_Development.md) | 5 | **0.50** |
-| [**Otros**](Categorias/Otros.md) | 6 | **0.83** |
-| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **0.34** |
-| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.40** |
-| [**Web Development**](Categorias/Web_Development.md) | 1 | **0.80** |
+| [**Otros**](Categorias/Otros.md) | 6 | **1.00** |
+| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **0.98** |
+| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **1.00** |
+| [**Web Development**](Categorias/Web_Development.md) | 3 | **1.00** |
 | [**Web3 & Blockchain**](Categorias/Web3_&_Blockchain.md) | 4 | **0.50** |
 
 ---
