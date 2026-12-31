@@ -4,8 +4,8 @@
     "name": "mattpocock/skills",
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "url": "https://github.com/mattpocock/skills",
-    "stars": 361718,
-    "growth": 1703,
+    "stars": 363113,
+    "growth": 1482,
     "score": 1.0,
     "categories": [
       "Otros"
@@ -15,144 +15,12 @@
     "raw_license": "MIT"
   },
   {
-    "id": "github_trending_OpenBMB_VoxCPM",
-    "name": "OpenBMB/VoxCPM",
-    "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-    "url": "https://github.com/OpenBMB/VoxCPM",
-    "stars": 46360,
-    "growth": 864,
-    "score": 1.0,
-    "categories": [
-      "Web Development"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "nlp:web-development"
-    ],
-    "raw_topics": [
-      "audio",
-      "deeplearning",
-      "minicpm",
-      "multilingual",
-      "python",
-      "pytorch",
-      "speech",
-      "speech-synthesis",
-      "text-to-speech",
-      "tts",
-      "tts-model",
-      "voice-cloning",
-      "voice-design",
-      "voxcpm"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_pbakaus_impeccable",
-    "name": "pbakaus/impeccable",
-    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-    "url": "https://github.com/pbakaus/impeccable",
-    "stars": 133534,
-    "growth": 1077,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Rust",
-    "tags": [
-      "ai"
-    ],
-    "raw_topics": [
-      "agent-skills",
-      "ai",
-      "anti-slop",
-      "design",
-      "slop"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_infiniflow_ragflow",
-    "name": "infiniflow/ragflow",
-    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-    "url": "https://github.com/infiniflow/ragflow",
-    "stars": 97002,
-    "growth": 626,
-    "score": 1.0,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "Go",
-    "raw_topics": [
-      "agent-harness",
-      "agent-native-database",
-      "agentic-ai",
-      "agentic-retrieval",
-      "agentic-search",
-      "ai",
-      "ai-agents",
-      "context-engine",
-      "context-engineering",
-      "context-management",
-      "harness-engineering",
-      "knowledge-compilation",
-      "rag",
-      "retrieval-augmented-generation",
-      "retrieval-harness",
-      "search-harness"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_coreyhaines31_marketingskills",
-    "name": "coreyhaines31/marketingskills",
-    "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-    "url": "https://github.com/coreyhaines31/marketingskills",
-    "stars": 69599,
-    "growth": 375,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "JavaScript",
-    "tags": [
-      "ai"
-    ],
-    "raw_topics": [
-      "agent-skills",
-      "ai-agents",
-      "ai-seo",
-      "claude",
-      "claude-code",
-      "claude-code-plugin",
-      "claude-skills",
-      "codex",
-      "content-marketing",
-      "conversion-rate-optimization",
-      "copywriting",
-      "cursor",
-      "email-marketing",
-      "generative-engine-optimization",
-      "growth-marketing",
-      "marketing",
-      "marketing-automation",
-      "saas-marketing",
-      "seo",
-      "skill-md"
-    ],
-    "raw_license": "MIT"
-  },
-  {
     "id": "github_trending_opendatalab_MinerU",
     "name": "opendatalab/MinerU",
     "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
     "url": "https://github.com/opendatalab/MinerU",
-    "stars": 89293,
-    "growth": 1025,
+    "stars": 90238,
+    "growth": 971,
     "score": 1.0,
     "categories": [
       "AI & Data Science"
@@ -189,8 +57,8 @@
     "name": "firecrawl/firecrawl",
     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "url": "https://github.com/firecrawl/firecrawl",
-    "stars": 225802,
-    "growth": 504,
+    "stars": 226930,
+    "growth": 1192,
     "score": 1.0,
     "categories": [
       "Web Development"
@@ -224,164 +92,51 @@
     "raw_license": "AGPL-3.0"
   },
   {
-    "id": "github_trending_obra_superpowers",
-    "name": "obra/superpowers",
-    "description": "An agentic skills framework & software development methodology that works.",
-    "url": "https://github.com/obra/superpowers",
-    "stars": 345834,
-    "growth": 584,
+    "id": "github_trending_bytedance_deer-flow",
+    "name": "bytedance/deer-flow",
+    "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+    "url": "https://github.com/bytedance/deer-flow",
+    "stars": 88026,
+    "growth": 329,
     "score": 1.0,
     "categories": [
       "Python & Backend"
     ],
     "source": "github_trending",
-    "language": "Shell",
+    "language": "Python",
     "tags": [
       "nlp:python-backend"
     ],
     "raw_topics": [
-      "ai",
-      "brainstorming",
-      "coding",
-      "obra",
-      "sdlc",
-      "skills",
-      "subagent-driven-development",
-      "superpowers"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_yushui2022_Moltskin-Browser",
-    "name": "yushui2022/Moltskin-Browser",
-    "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-    "url": "https://github.com/yushui2022/Moltskin-Browser",
-    "stars": 2536,
-    "growth": 480,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "ai"
-    ],
-    "raw_topics": [
-      "ai-agent",
-      "anti-detect-browser",
-      "browser-automation",
-      "claude-code",
-      "fingerprint-browser",
-      "mcp",
-      "mcp-server",
-      "multi-profile"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_NousResearch_hermes-agent",
-    "name": "NousResearch/hermes-agent",
-    "description": "The agent that grows with you",
-    "url": "https://github.com/NousResearch/hermes-agent",
-    "stars": 277881,
-    "growth": 779,
-    "score": 1.0,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "raw_topics": [
-      "ai",
-      "ai-agent",
-      "ai-agents",
-      "anthropic",
-      "chatgpt",
-      "claude",
-      "claude-code",
-      "codex",
-      "hermes",
-      "hermes-agent",
-      "llm",
-      "nous-research",
-      "openai"
-    ],
-    "raw_license": "NOASSERTION"
-  },
-  {
-    "id": "github_trending_BitterSecurity_Decepticon",
-    "name": "BitterSecurity/Decepticon",
-    "description": "Autonomous Hacking Agent for Red Team",
-    "url": "https://github.com/BitterSecurity/Decepticon",
-    "stars": 31302,
-    "growth": 2028,
-    "score": 0.9786,
-    "categories": [
-      "PlayStation Homebrew & Linux"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "nlp:playstation-homebrew-linux"
-    ],
-    "raw_topics": [
       "agent",
+      "agentic",
+      "agentic-framework",
+      "agentic-workflow",
       "ai",
-      "ai-penetration-testing",
-      "aof",
-      "autonomous-exploit-testing",
-      "cybersecurity",
-      "generative-ai",
-      "hacking",
+      "ai-agents",
+      "deep-research",
+      "harness",
       "langchain",
       "langgraph",
+      "langmanus",
       "llm",
-      "pentest",
-      "pentesting"
+      "multi-agent",
+      "nodejs",
+      "podcast",
+      "python",
+      "superagent",
+      "typescript"
     ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_physicsdolphin_nv-uefi-unlocker",
-    "name": "physicsdolphin/nv-uefi-unlocker",
-    "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-    "stars": 5130,
-    "growth": 541,
-    "score": 0.9754,
-    "categories": [
-      "PlayStation Homebrew & Linux"
-    ],
-    "source": "github_trending",
-    "language": "Rust",
-    "tags": [
-      "nlp:playstation-homebrew-linux"
-    ],
-    "raw_topics": [
-      "ada",
-      "ampere",
-      "gpu-unlock",
-      "linux",
-      "nv-uefi-unlocker",
-      "nvidia-gpu",
-      "rebar",
-      "tensor",
-      "tpc",
-      "turing",
-      "uefi",
-      "windows"
-    ],
-    "raw_license": "GPL-2.0"
+    "raw_license": "MIT"
   },
   {
     "id": "github_trending_0x0funky_agent-sprite-forge",
     "name": "0x0funky/agent-sprite-forge",
     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
     "url": "https://github.com/0x0funky/agent-sprite-forge",
-    "stars": 14287,
-    "growth": 2252,
-    "score": 0.9668,
+    "stars": 15519,
+    "growth": 1251,
+    "score": 0.9951,
     "categories": [
       "Web Development"
     ],
@@ -404,45 +159,214 @@
     "raw_license": "MIT"
   },
   {
-    "id": "github_trending_togg53192-cmd_jailbreaks",
-    "name": "togg53192-cmd/jailbreaks",
-    "description": "LIST OF ALL MY JAILBREAKS",
-    "url": "https://github.com/togg53192-cmd/jailbreaks",
-    "stars": 32280,
-    "growth": 1158,
-    "score": 0.9639,
+    "id": "github_trending_shinyobjectz_raea",
+    "name": "shinyobjectz/raea",
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+    "url": "https://github.com/shinyobjectz/raea",
+    "stars": 9010,
+    "growth": 1489,
+    "score": 0.9942,
     "categories": [
-      "Otros"
+      "PlayStation Homebrew & Linux"
     ],
-    "source": "github_trending"
+    "source": "github_trending",
+    "language": "TypeScript",
+    "tags": [
+      "nlp:playstation-homebrew-linux"
+    ],
+    "raw_topics": [
+      "3d",
+      "agent-skills",
+      "ai-agents",
+      "ai-video",
+      "bevy",
+      "claude-code",
+      "game-engine",
+      "gpu",
+      "linux",
+      "macos",
+      "motion-design",
+      "motion-graphics",
+      "react",
+      "rust",
+      "typescript",
+      "video-editing",
+      "video-rendering",
+      "wgpu",
+      "windows"
+    ],
+    "raw_license": "NOASSERTION"
   },
   {
-    "id": "github_trending_cursor_plugins",
-    "name": "cursor/plugins",
-    "description": "Cursor plugin specification and official plugins",
-    "url": "https://github.com/cursor/plugins",
-    "stars": 31638,
-    "growth": 2631,
-    "score": 0.9487,
+    "id": "github_trending_physicsdolphin_nv-uefi-unlocker",
+    "name": "physicsdolphin/nv-uefi-unlocker",
+    "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "stars": 6984,
+    "growth": 1777,
+    "score": 0.9764,
+    "categories": [
+      "PlayStation Homebrew & Linux"
+    ],
+    "source": "github_trending",
+    "language": "Rust",
+    "tags": [
+      "nlp:playstation-homebrew-linux"
+    ],
+    "raw_topics": [
+      "ad10x",
+      "ada",
+      "ampere",
+      "ga10x",
+      "gpc",
+      "gpu-unlock",
+      "linux",
+      "nv-uefi-unlocker",
+      "nvidia-gpu",
+      "rebar",
+      "tensor",
+      "tpc",
+      "tu10x",
+      "tu11x",
+      "turing",
+      "uefi",
+      "uefi-boot",
+      "windows"
+    ],
+    "raw_license": "GPL-2.0"
+  },
+  {
+    "id": "github_trending_KeygraphHQ_shannon",
+    "name": "KeygraphHQ/shannon",
+    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "url": "https://github.com/KeygraphHQ/shannon",
+    "stars": 55773,
+    "growth": 178,
+    "score": 0.9301,
+    "categories": [
+      "Web Development"
+    ],
+    "source": "github_trending",
+    "language": "TypeScript",
+    "tags": [
+      "nlp:web-development"
+    ],
+    "raw_topics": [
+      "ai-penetration-testing",
+      "ai-security",
+      "api-security",
+      "appsec",
+      "ci-cd",
+      "cybersecurity",
+      "devsecops",
+      "ethical-hacking",
+      "offensive-security",
+      "owasp",
+      "penetration-testing",
+      "pentesting",
+      "pentesting-tools",
+      "red-teaming",
+      "sarif",
+      "security",
+      "security-audit",
+      "security-automation",
+      "security-testing",
+      "security-tools"
+    ],
+    "raw_license": "AGPL-3.0"
+  },
+  {
+    "id": "github_trending_OpenBMB_MiniCPM-o",
+    "name": "OpenBMB/MiniCPM-o",
+    "description": "See, listen, and speak while thinking and acting.",
+    "url": "https://github.com/OpenBMB/MiniCPM-o",
+    "stars": 27865,
+    "growth": 208,
+    "score": 0.8509,
     "categories": [
       "Otros"
     ],
     "source": "github_trending",
-    "language": "TypeScript"
+    "language": "Python",
+    "raw_topics": [
+      "minicpm",
+      "minicpm-o",
+      "minicpm-v",
+      "multi-modal"
+    ],
+    "raw_license": "Apache-2.0"
   },
   {
-    "id": "github_trending_thisnick_agent-wechat",
-    "name": "thisnick/agent-wechat",
-    "description": "Paused. Updates: thisnick.me/updates",
-    "url": "https://github.com/thisnick/agent-wechat",
-    "stars": 5697,
-    "growth": 978,
-    "score": 0.9091,
+    "id": "github_trending_soxoj_maigret",
+    "name": "soxoj/maigret",
+    "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+    "url": "https://github.com/soxoj/maigret",
+    "stars": 42613,
+    "growth": 134,
+    "score": 0.8409,
     "categories": [
-      "Otros"
+      "PlayStation Homebrew & Linux"
     ],
     "source": "github_trending",
-    "language": "HTML",
+    "language": "Python",
+    "tags": [
+      "nlp:playstation-homebrew-linux"
+    ],
+    "raw_topics": [
+      "cli",
+      "cybersecurity",
+      "identification",
+      "information-gathering",
+      "infosec",
+      "investigation",
+      "open-source",
+      "osint",
+      "osint-framework",
+      "osint-python",
+      "pentesting",
+      "python",
+      "python3",
+      "reconnaissance",
+      "redteam",
+      "scraping",
+      "sherlock",
+      "social-network",
+      "socmint",
+      "username"
+    ],
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_hatchet-dev_hatchet",
+    "name": "hatchet-dev/hatchet",
+    "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+    "url": "https://github.com/hatchet-dev/hatchet",
+    "stars": 8610,
+    "growth": 22,
+    "score": 0.7757,
+    "categories": [
+      "AI & Data Science"
+    ],
+    "source": "github_trending",
+    "language": "Go",
+    "tags": [
+      "ai"
+    ],
+    "raw_topics": [
+      "concurrency",
+      "dag",
+      "distributed",
+      "distributed-systems",
+      "durable-execution",
+      "event-driven",
+      "fastapi",
+      "golang",
+      "nodejs",
+      "python",
+      "queue",
+      "typescript",
+      "workflow-engine"
+    ],
     "raw_license": "MIT"
   }
 ]
