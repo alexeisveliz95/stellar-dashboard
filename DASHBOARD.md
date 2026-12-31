@@ -1,8 +1,8 @@
 # 🚀 Stellar Content Engine — Dashboard
 
 > [!tip] **Estado del Sistema**
-> 🕒 Última actualización: `2026-12-30 13:56`
-> 📦 **49** proyectos curados en **9** categorías
+> 🕒 Última actualización: `2026-12-31 12:48`
+> 📦 **29** proyectos curados en **9** categorías
 
 ---
 
@@ -12,16 +12,16 @@
 
 | # | Repositorio | ⭐ Stars | 📈 Growth | 🌐 Lang |
 | :---: | :--- | ---: | ---: | :--- |
-| 1 | [**plugins**](https://github.com/cursor/plugins) | 31.6k | +2.6k | TypeScript |
-| 2 | [**agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge) | 14.3k | +2.3k | Python |
-| 3 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon) | 31.3k | +2.0k | Python |
-| 4 | [**skills**](https://github.com/mattpocock/skills) | 361.7k | +1.7k | Shell |
-| 5 | [**jailbreaks**](https://github.com/togg53192-cmd/jailbreaks) | 32.3k | +1.2k | — |
-| 6 | [**impeccable**](https://github.com/pbakaus/impeccable) | 133.5k | +1.1k | Rust |
-| 7 | [**MinerU**](https://github.com/opendatalab/MinerU) | 89.3k | +1.0k | Python |
-| 8 | [**agent-wechat**](https://github.com/thisnick/agent-wechat) | 5.7k | +978 | HTML |
-| 9 | [**VoxCPM**](https://github.com/OpenBMB/VoxCPM) | 46.4k | +864 | Python |
-| 10 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | 277.9k | +779 | Python |
+| 1 | [**nv-uefi-unlocker**](https://github.com/physicsdolphin/nv-uefi-unlocker) | 7.0k | +1.8k | Rust |
+| 2 | [**raea**](https://github.com/shinyobjectz/raea) | 9.0k | +1.5k | TypeScript |
+| 3 | [**skills**](https://github.com/mattpocock/skills) | 363.1k | +1.5k | Shell |
+| 4 | [**agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge) | 15.5k | +1.3k | Python |
+| 5 | [**firecrawl**](https://github.com/firecrawl/firecrawl) | 226.9k | +1.2k | TypeScript |
+| 6 | [**MinerU**](https://github.com/opendatalab/MinerU) | 90.2k | +971 | Python |
+| 7 | [**deer-flow**](https://github.com/bytedance/deer-flow) | 88.0k | +329 | Python |
+| 8 | [**MiniCPM-o**](https://github.com/OpenBMB/MiniCPM-o) | 27.9k | +208 | Python |
+| 9 | [**shannon**](https://github.com/KeygraphHQ/shannon) | 55.8k | +178 | TypeScript |
+| 10 | [**maigret**](https://github.com/soxoj/maigret) | 42.6k | +134 | Python |
 
 ---
 
@@ -31,16 +31,16 @@
 
 | # | Repositorio | Score | ⭐ Stars | 🏷️ Category |
 | :---: | :--- | ---: | ---: | :--- |
-| 🥇 | [**skills**](https://github.com/mattpocock/skills) | **1.00** | 361.7k | Otros |
-| 🥈 | [**VoxCPM**](https://github.com/OpenBMB/VoxCPM) | **1.00** | 46.4k | Web Development |
-| 🥉 | [**impeccable**](https://github.com/pbakaus/impeccable) | **1.00** | 133.5k | AI & Data Science |
-| 4 | [**ragflow**](https://github.com/infiniflow/ragflow) | **1.00** | 97.0k | Otros |
-| 5 | [**marketingskills**](https://github.com/coreyhaines31/marketingskills) | **1.00** | 69.6k | AI & Data Science |
-| 6 | [**MinerU**](https://github.com/opendatalab/MinerU) | **1.00** | 89.3k | AI & Data Science |
-| 7 | [**firecrawl**](https://github.com/firecrawl/firecrawl) | **1.00** | 225.8k | Web Development |
-| 8 | [**superpowers**](https://github.com/obra/superpowers) | **1.00** | 345.8k | Python & Backend |
-| 9 | [**Moltskin-Browser**](https://github.com/yushui2022/Moltskin-Browser) | **1.00** | 2.5k | AI & Data Science |
-| 10 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent) | **1.00** | 277.9k | Otros |
+| 🥇 | [**skills**](https://github.com/mattpocock/skills) | **1.00** | 363.1k | Otros |
+| 🥈 | [**MinerU**](https://github.com/opendatalab/MinerU) | **1.00** | 90.2k | AI & Data Science |
+| 🥉 | [**firecrawl**](https://github.com/firecrawl/firecrawl) | **1.00** | 226.9k | Web Development |
+| 4 | [**deer-flow**](https://github.com/bytedance/deer-flow) | **1.00** | 88.0k | Python & Backend |
+| 5 | [**agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge) | **1.00** | 15.5k | Web Development |
+| 6 | [**raea**](https://github.com/shinyobjectz/raea) | **0.99** | 9.0k | PlayStation Homebrew & Linux |
+| 7 | [**nv-uefi-unlocker**](https://github.com/physicsdolphin/nv-uefi-unlocker) | **0.98** | 7.0k | PlayStation Homebrew & Linux |
+| 8 | [**shannon**](https://github.com/KeygraphHQ/shannon) | **0.93** | 55.8k | Web Development |
+| 9 | [**MiniCPM-o**](https://github.com/OpenBMB/MiniCPM-o) | **0.85** | 27.9k | Otros |
+| 10 | [**maigret**](https://github.com/soxoj/maigret) | **0.84** | 42.6k | PlayStation Homebrew & Linux |
 
 ---
 
@@ -87,14 +87,14 @@
 
 | Categoría | Proyectos | Mejor Score |
 | :--- | ---: | ---: |
-| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 21 | **0.78** |
+| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 2 | **1.00** |
 | [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 4 | **0.73** |
 | [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 5 | **0.75** |
 | [**Mobile Development**](Categorias/Mobile_Development.md) | 5 | **0.50** |
-| [**Otros**](Categorias/Otros.md) | 6 | **0.83** |
-| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **0.34** |
-| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.40** |
-| [**Web Development**](Categorias/Web_Development.md) | 1 | **0.80** |
+| [**Otros**](Categorias/Otros.md) | 2 | **1.00** |
+| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 3 | **0.99** |
+| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **1.00** |
+| [**Web Development**](Categorias/Web_Development.md) | 3 | **1.00** |
 | [**Web3 & Blockchain**](Categorias/Web3_&_Blockchain.md) | 4 | **0.50** |
 
 ---

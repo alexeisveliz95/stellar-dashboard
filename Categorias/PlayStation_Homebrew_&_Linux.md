@@ -1,8 +1,8 @@
 # 📂 PlayStation Homebrew & Linux
 
 > [!info] Resumen de Categoría
-> **2 proyectos** · ⭐ Mejor score: **0.34** · Estrellas totales: **1.7k**
-> Actualizado: `2026-05-17 09:29`
+> **3 proyectos** · ⭐ Mejor score: **0.99** · Estrellas totales: **58.6k**
+> Actualizado: `2026-12-31 12:48`
 
 ---
 
@@ -10,7 +10,8 @@
 
 | Proyecto | Score | Stars | Momentum | Descripción |
 | :--- | ---: | ---: | ---: | :--- |
-| [**ps5-linux-loader**](https://github.com/ps5-linux/ps5-linux-loader) | **0.34** | 1.4k | `░░░░░░░░░░` | Linux payload implementing HV exploits to run a custom bootloader |
-| [**ps5-y2jb-autoloader**](https://github.com/itsPLK/ps5-y2jb-autoloader) | **0.23** | 269 | `░░░░░░░░░░` | An automated payload loader for exploited PS5 consoles |
+| [**raea**](https://github.com/shinyobjectz/raea) | **0.99** | 9.0k | `██████░░░░` | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in… |
+| [**nv-uefi-unlocker**](https://github.com/physicsdolphin/nv-uefi-unlocker) | **0.98** | 7.0k | `██████████` | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and… |
+| [**maigret**](https://github.com/soxoj/maigret) | **0.84** | 42.6k | `█░░░░░░░░░` | 🕵️‍♂️ Collect a dossier on a person by username from 30K websites |
 
 ---

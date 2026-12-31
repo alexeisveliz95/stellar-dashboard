@@ -530,3 +530,6 @@
 | 2026-12-30 | **1** | [plugins](https://github.com/cursor/plugins) | +2631 | 31.6k | `0.95` |
 | 2026-12-30 | **2** | [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | +2252 | 14.3k | `0.97` |
 | 2026-12-30 | **3** | [Decepticon](https://github.com/BitterSecurity/Decepticon) | +2028 | 31.3k | `0.98` |
+| 2026-12-31 | **1** | [nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | +1777 | 7.0k | `0.98` |
+| 2026-12-31 | **2** | [raea](https://github.com/shinyobjectz/raea) | +1489 | 9.0k | `0.99` |
+| 2026-12-31 | **3** | [skills](https://github.com/mattpocock/skills) | +1482 | 363.1k | `1.00` |
