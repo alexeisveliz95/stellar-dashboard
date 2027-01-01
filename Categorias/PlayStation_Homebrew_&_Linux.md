@@ -1,8 +1,8 @@
 # 📂 PlayStation Homebrew & Linux
 
 > [!info] Resumen de Categoría
-> **2 proyectos** · ⭐ Mejor score: **0.34** · Estrellas totales: **1.7k**
-> Actualizado: `2026-05-17 09:29`
+> **3 proyectos** · ⭐ Mejor score: **1.00** · Estrellas totales: **94.2k**
+> Actualizado: `2027-01-01 13:17`
 
 ---
 
@@ -10,7 +10,8 @@
 
 | Proyecto | Score | Stars | Momentum | Descripción |
 | :--- | ---: | ---: | ---: | :--- |
-| [**ps5-linux-loader**](https://github.com/ps5-linux/ps5-linux-loader) | **0.34** | 1.4k | `░░░░░░░░░░` | Linux payload implementing HV exploits to run a custom bootloader |
-| [**ps5-y2jb-autoloader**](https://github.com/itsPLK/ps5-y2jb-autoloader) | **0.23** | 269 | `░░░░░░░░░░` | An automated payload loader for exploited PS5 consoles |
+| [**nv-uefi-unlocker**](https://github.com/physicsdolphin/nv-uefi-unlocker) | **1.00** | 8.6k | `██████████` | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and… |
+| [**maigret**](https://github.com/soxoj/maigret) | **1.00** | 43.3k | `█░░░░░░░░░` | 🕵️‍♂️ Collect a dossier on a person by username from 30K websites |
+| [**llmfit**](https://github.com/AlexsJones/llmfit) | **0.81** | 42.3k | `█░░░░░░░░░` | Hundreds of models & providers. One command to find what runs on your hardware. |
 
 ---

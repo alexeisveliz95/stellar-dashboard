@@ -1,8 +1,8 @@
 # 📂 Web Development
 
 > [!info] Resumen de Categoría
-> **1 proyectos** · ⭐ Mejor score: **0.80** · Estrellas totales: **91.8k**
-> Actualizado: `2026-05-18 08:39`
+> **4 proyectos** · ⭐ Mejor score: **1.00** · Estrellas totales: **413.7k**
+> Actualizado: `2027-01-01 13:17`
 
 ---
 
@@ -10,6 +10,9 @@
 
 | Proyecto | Score | Stars | Momentum | Descripción |
 | :--- | ---: | ---: | ---: | :--- |
-| [**bun**](https://github.com/oven-sh/bun) | **0.80** | 91.8k | `██████████` | Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one |
+| [**firecrawl**](https://github.com/firecrawl/firecrawl) | **1.00** | 227.8k | `█████░░░░░` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents… |
+| [**shannon**](https://github.com/KeygraphHQ/shannon) | **1.00** | 56.2k | `██████████` | Shannon is an AI pentester for web applications and APIs. It analyzes your source code,… |
+| [**react-bits**](https://github.com/DavidHDev/react-bits) | **1.00** | 56.2k | `████████░░` | The largest open-source library of animated, interactive, and customizable React & Next.js… |
+| [**ladybird**](https://github.com/LadybirdBrowser/ladybird) | **0.95** | 73.4k | `█████░░░░░` | Truly independent web browser |
 
 ---
