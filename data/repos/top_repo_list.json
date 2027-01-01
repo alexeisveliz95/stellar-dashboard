@@ -1,11 +1,49 @@
 [
   {
+    "id": "github_trending_physicsdolphin_nv-uefi-unlocker",
+    "name": "physicsdolphin/nv-uefi-unlocker",
+    "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "stars": 8555,
+    "growth": 1568,
+    "score": 1.0,
+    "categories": [
+      "PlayStation Homebrew & Linux"
+    ],
+    "source": "github_trending",
+    "language": "Rust",
+    "tags": [
+      "nlp:playstation-homebrew-linux"
+    ],
+    "raw_topics": [
+      "ad10x",
+      "ada",
+      "ampere",
+      "ga10x",
+      "gpc",
+      "gpu-unlock",
+      "linux",
+      "nv-uefi-unlocker",
+      "nvidia-gpu",
+      "rebar",
+      "tensor",
+      "tpc",
+      "tu10x",
+      "tu11x",
+      "turing",
+      "uefi",
+      "uefi-boot",
+      "windows"
+    ],
+    "raw_license": "GPL-2.0"
+  },
+  {
     "id": "github_trending_mattpocock_skills",
     "name": "mattpocock/skills",
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "url": "https://github.com/mattpocock/skills",
-    "stars": 363113,
-    "growth": 1482,
+    "stars": 364155,
+    "growth": 1052,
     "score": 1.0,
     "categories": [
       "Otros"
@@ -15,50 +53,12 @@
     "raw_license": "MIT"
   },
   {
-    "id": "github_trending_opendatalab_MinerU",
-    "name": "opendatalab/MinerU",
-    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-    "url": "https://github.com/opendatalab/MinerU",
-    "stars": 90238,
-    "growth": 971,
-    "score": 1.0,
-    "categories": [
-      "AI & Data Science"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "llm"
-    ],
-    "raw_topics": [
-      "ai4science",
-      "document-analysis",
-      "docx",
-      "extract-data",
-      "iwork",
-      "layout-analysis",
-      "ocr",
-      "parser",
-      "pdf",
-      "pdf-converter",
-      "pdf-extractor-llm",
-      "pdf-extractor-pretrain",
-      "pdf-extractor-rag",
-      "pdf-parser",
-      "pptx",
-      "python",
-      "wps",
-      "xlsx"
-    ],
-    "raw_license": "NOASSERTION"
-  },
-  {
     "id": "github_trending_firecrawl_firecrawl",
     "name": "firecrawl/firecrawl",
     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "url": "https://github.com/firecrawl/firecrawl",
-    "stars": 226930,
-    "growth": 1192,
+    "stars": 227839,
+    "growth": 912,
     "score": 1.0,
     "categories": [
       "Web Development"
@@ -92,157 +92,13 @@
     "raw_license": "AGPL-3.0"
   },
   {
-    "id": "github_trending_bytedance_deer-flow",
-    "name": "bytedance/deer-flow",
-    "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-    "url": "https://github.com/bytedance/deer-flow",
-    "stars": 88026,
-    "growth": 329,
-    "score": 1.0,
-    "categories": [
-      "Python & Backend"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "nlp:python-backend"
-    ],
-    "raw_topics": [
-      "agent",
-      "agentic",
-      "agentic-framework",
-      "agentic-workflow",
-      "ai",
-      "ai-agents",
-      "deep-research",
-      "harness",
-      "langchain",
-      "langgraph",
-      "langmanus",
-      "llm",
-      "multi-agent",
-      "nodejs",
-      "podcast",
-      "python",
-      "superagent",
-      "typescript"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_0x0funky_agent-sprite-forge",
-    "name": "0x0funky/agent-sprite-forge",
-    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-    "url": "https://github.com/0x0funky/agent-sprite-forge",
-    "stars": 15519,
-    "growth": 1251,
-    "score": 0.9951,
-    "categories": [
-      "Web Development"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "tags": [
-      "nlp:web-development"
-    ],
-    "raw_topics": [
-      "agent-skills",
-      "antigravity",
-      "claude-code",
-      "codex",
-      "gemini",
-      "grok",
-      "grok-build",
-      "pixel-art",
-      "sprite-generator"
-    ],
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_shinyobjectz_raea",
-    "name": "shinyobjectz/raea",
-    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-    "url": "https://github.com/shinyobjectz/raea",
-    "stars": 9010,
-    "growth": 1489,
-    "score": 0.9942,
-    "categories": [
-      "PlayStation Homebrew & Linux"
-    ],
-    "source": "github_trending",
-    "language": "TypeScript",
-    "tags": [
-      "nlp:playstation-homebrew-linux"
-    ],
-    "raw_topics": [
-      "3d",
-      "agent-skills",
-      "ai-agents",
-      "ai-video",
-      "bevy",
-      "claude-code",
-      "game-engine",
-      "gpu",
-      "linux",
-      "macos",
-      "motion-design",
-      "motion-graphics",
-      "react",
-      "rust",
-      "typescript",
-      "video-editing",
-      "video-rendering",
-      "wgpu",
-      "windows"
-    ],
-    "raw_license": "NOASSERTION"
-  },
-  {
-    "id": "github_trending_physicsdolphin_nv-uefi-unlocker",
-    "name": "physicsdolphin/nv-uefi-unlocker",
-    "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-    "stars": 6984,
-    "growth": 1777,
-    "score": 0.9764,
-    "categories": [
-      "PlayStation Homebrew & Linux"
-    ],
-    "source": "github_trending",
-    "language": "Rust",
-    "tags": [
-      "nlp:playstation-homebrew-linux"
-    ],
-    "raw_topics": [
-      "ad10x",
-      "ada",
-      "ampere",
-      "ga10x",
-      "gpc",
-      "gpu-unlock",
-      "linux",
-      "nv-uefi-unlocker",
-      "nvidia-gpu",
-      "rebar",
-      "tensor",
-      "tpc",
-      "tu10x",
-      "tu11x",
-      "turing",
-      "uefi",
-      "uefi-boot",
-      "windows"
-    ],
-    "raw_license": "GPL-2.0"
-  },
-  {
     "id": "github_trending_KeygraphHQ_shannon",
     "name": "KeygraphHQ/shannon",
     "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
     "url": "https://github.com/KeygraphHQ/shannon",
-    "stars": 55773,
-    "growth": 178,
-    "score": 0.9301,
+    "stars": 56216,
+    "growth": 450,
+    "score": 1.0,
     "categories": [
       "Web Development"
     ],
@@ -276,34 +132,13 @@
     "raw_license": "AGPL-3.0"
   },
   {
-    "id": "github_trending_OpenBMB_MiniCPM-o",
-    "name": "OpenBMB/MiniCPM-o",
-    "description": "See, listen, and speak while thinking and acting.",
-    "url": "https://github.com/OpenBMB/MiniCPM-o",
-    "stars": 27865,
-    "growth": 208,
-    "score": 0.8509,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "raw_topics": [
-      "minicpm",
-      "minicpm-o",
-      "minicpm-v",
-      "multi-modal"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
     "id": "github_trending_soxoj_maigret",
     "name": "soxoj/maigret",
     "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
     "url": "https://github.com/soxoj/maigret",
-    "stars": 42613,
-    "growth": 134,
-    "score": 0.8409,
+    "stars": 43337,
+    "growth": 683,
+    "score": 1.0,
     "categories": [
       "PlayStation Homebrew & Linux"
     ],
@@ -337,13 +172,138 @@
     "raw_license": "MIT"
   },
   {
+    "id": "github_trending_google_osv-scanner",
+    "name": "google/osv-scanner",
+    "description": "Vulnerability scanner written in Go which uses the data provided byhttps://osv.dev",
+    "url": "https://github.com/google/osv-scanner",
+    "stars": 12415,
+    "growth": 358,
+    "score": 1.0,
+    "categories": [
+      "Cybersecurity & Hacking"
+    ],
+    "source": "github_trending",
+    "language": "Go",
+    "tags": [
+      "vulnerability"
+    ],
+    "raw_topics": [
+      "osv",
+      "osv-scanner",
+      "osv-schema",
+      "scanner",
+      "security-audit",
+      "security-tools",
+      "vulnerability-scanner"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_unslothai_unsloth",
+    "name": "unslothai/unsloth",
+    "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+    "url": "https://github.com/unslothai/unsloth",
+    "stars": 86370,
+    "growth": 336,
+    "score": 1.0,
+    "categories": [
+      "AI & Data Science"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "nlp:ai-data-science"
+    ],
+    "raw_topics": [
+      "agent",
+      "ai",
+      "chatgpt",
+      "deepseek",
+      "fine-tuning",
+      "gemma",
+      "image-generation",
+      "llama",
+      "llm",
+      "llms",
+      "openai",
+      "python",
+      "qwen",
+      "reinforcement-learning",
+      "self-hosted",
+      "stable-diffusion",
+      "text-to-speech",
+      "tts",
+      "ui",
+      "unsloth"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_DavidHDev_react-bits",
+    "name": "DavidHDev/react-bits",
+    "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+    "url": "https://github.com/DavidHDev/react-bits",
+    "stars": 56189,
+    "growth": 374,
+    "score": 1.0,
+    "categories": [
+      "Web Development"
+    ],
+    "source": "github_trending",
+    "language": "JavaScript",
+    "tags": [
+      "nlp:web-development"
+    ],
+    "raw_topics": [
+      "3d",
+      "animations",
+      "component-library",
+      "components",
+      "components-library",
+      "components-react",
+      "css-animations",
+      "javascript",
+      "react",
+      "react-components",
+      "reactjs",
+      "tailwind",
+      "tailwindcss",
+      "ui-components",
+      "ui-library",
+      "web"
+    ],
+    "raw_license": "NOASSERTION"
+  },
+  {
+    "id": "github_trending_LadybirdBrowser_ladybird",
+    "name": "LadybirdBrowser/ladybird",
+    "description": "Truly independent web browser",
+    "url": "https://github.com/LadybirdBrowser/ladybird",
+    "stars": 73422,
+    "growth": 303,
+    "score": 0.9518,
+    "categories": [
+      "Web Development"
+    ],
+    "source": "github_trending",
+    "language": "Rust",
+    "tags": [
+      "nlp:web-development"
+    ],
+    "raw_topics": [
+      "browser",
+      "browser-engine"
+    ],
+    "raw_license": "BSD-2-Clause"
+  },
+  {
     "id": "github_trending_hatchet-dev_hatchet",
     "name": "hatchet-dev/hatchet",
     "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
     "url": "https://github.com/hatchet-dev/hatchet",
-    "stars": 8610,
-    "growth": 22,
-    "score": 0.7757,
+    "stars": 8928,
+    "growth": 313,
+    "score": 0.9491,
     "categories": [
       "AI & Data Science"
     ],
@@ -366,6 +326,155 @@
       "queue",
       "typescript",
       "workflow-engine"
+    ],
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_OpenBMB_MiniCPM-o",
+    "name": "OpenBMB/MiniCPM-o",
+    "description": "See, listen, and speak while thinking and acting.",
+    "url": "https://github.com/OpenBMB/MiniCPM-o",
+    "stars": 28218,
+    "growth": 365,
+    "score": 0.9335,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "raw_topics": [
+      "minicpm",
+      "minicpm-o",
+      "minicpm-v",
+      "multi-modal"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_NVIDIA_SkillEvaluator",
+    "name": "NVIDIA/SkillEvaluator",
+    "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+    "url": "https://github.com/NVIDIA/SkillEvaluator",
+    "stars": 5465,
+    "growth": 153,
+    "score": 0.8786,
+    "categories": [
+      "Cybersecurity & Hacking"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "tags": [
+      "nlp:cybersecurity-hacking"
+    ],
+    "raw_topics": [
+      "agent-evaluation",
+      "agent-plugins",
+      "agent-security",
+      "agent-skills",
+      "agentic-ai",
+      "ai-agents",
+      "benchmark",
+      "ci-templates",
+      "claude-code",
+      "codex",
+      "evaluation",
+      "github-actions",
+      "harbor-framework",
+      "harness",
+      "plugin",
+      "plugin-evaluation",
+      "security-scanner",
+      "skill-evaluation",
+      "skill-evaluator",
+      "skills"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_huggingface_speech-to-speech",
+    "name": "huggingface/speech-to-speech",
+    "description": "Build voice agents with open-source models",
+    "url": "https://github.com/huggingface/speech-to-speech",
+    "stars": 14473,
+    "growth": 258,
+    "score": 0.8603,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "Python",
+    "raw_topics": [
+      "ai",
+      "assistant",
+      "language-model",
+      "machine-learning",
+      "python",
+      "speech",
+      "speech-synthesis",
+      "speech-to-text",
+      "speech-translation"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_t8y2_motty",
+    "name": "t8y2/motty",
+    "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "url": "https://github.com/t8y2/motty",
+    "stars": 6607,
+    "growth": 271,
+    "score": 0.8086,
+    "categories": [
+      "Mobile Development"
+    ],
+    "source": "github_trending",
+    "language": "Go",
+    "tags": [
+      "nlp:mobile-development"
+    ],
+    "raw_topics": [
+      "ai-assistant",
+      "docker",
+      "golang",
+      "homelab",
+      "nas",
+      "native",
+      "port-forwarding",
+      "rdp",
+      "self-hosted",
+      "sftp",
+      "ssh",
+      "ssh-client",
+      "terminal",
+      "viva",
+      "vnc",
+      "web-terminal"
+    ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_AlexsJones_llmfit",
+    "name": "AlexsJones/llmfit",
+    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "url": "https://github.com/AlexsJones/llmfit",
+    "stars": 42292,
+    "growth": 37,
+    "score": 0.8086,
+    "categories": [
+      "PlayStation Homebrew & Linux"
+    ],
+    "source": "github_trending",
+    "language": "Rust",
+    "tags": [
+      "nlp:playstation-homebrew-linux"
+    ],
+    "raw_topics": [
+      "gguf",
+      "llm",
+      "localai",
+      "mlx",
+      "skill",
+      "unsloth"
     ],
     "raw_license": "MIT"
   }
