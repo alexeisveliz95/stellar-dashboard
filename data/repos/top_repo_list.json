@@ -2,10 +2,10 @@
   {
     "id": "github_trending_physicsdolphin_nv-uefi-unlocker",
     "name": "physicsdolphin/nv-uefi-unlocker",
-    "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+    "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.",
     "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-    "stars": 8555,
-    "growth": 1568,
+    "stars": 10384,
+    "growth": 1978,
     "score": 1.0,
     "categories": [
       "PlayStation Homebrew & Linux"
@@ -25,6 +25,7 @@
       "linux",
       "nv-uefi-unlocker",
       "nvidia-gpu",
+      "pascal",
       "rebar",
       "tensor",
       "tpc",
@@ -38,106 +39,12 @@
     "raw_license": "GPL-2.0"
   },
   {
-    "id": "github_trending_mattpocock_skills",
-    "name": "mattpocock/skills",
-    "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "url": "https://github.com/mattpocock/skills",
-    "stars": 364155,
-    "growth": 1052,
-    "score": 1.0,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "Shell",
-    "raw_license": "MIT"
-  },
-  {
-    "id": "github_trending_firecrawl_firecrawl",
-    "name": "firecrawl/firecrawl",
-    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-    "url": "https://github.com/firecrawl/firecrawl",
-    "stars": 227839,
-    "growth": 912,
-    "score": 1.0,
-    "categories": [
-      "Web Development"
-    ],
-    "source": "github_trending",
-    "language": "TypeScript",
-    "tags": [
-      "nlp:web-development"
-    ],
-    "raw_topics": [
-      "ai",
-      "ai-agents",
-      "ai-crawler",
-      "ai-scraping",
-      "ai-search",
-      "crawler",
-      "data-extraction",
-      "html-to-markdown",
-      "llm",
-      "markdown",
-      "scraper",
-      "scraping",
-      "web-crawler",
-      "web-data",
-      "web-data-extraction",
-      "web-scraper",
-      "web-scraping",
-      "web-search",
-      "webscraping"
-    ],
-    "raw_license": "AGPL-3.0"
-  },
-  {
-    "id": "github_trending_KeygraphHQ_shannon",
-    "name": "KeygraphHQ/shannon",
-    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-    "url": "https://github.com/KeygraphHQ/shannon",
-    "stars": 56216,
-    "growth": 450,
-    "score": 1.0,
-    "categories": [
-      "Web Development"
-    ],
-    "source": "github_trending",
-    "language": "TypeScript",
-    "tags": [
-      "nlp:web-development"
-    ],
-    "raw_topics": [
-      "ai-penetration-testing",
-      "ai-security",
-      "api-security",
-      "appsec",
-      "ci-cd",
-      "cybersecurity",
-      "devsecops",
-      "ethical-hacking",
-      "offensive-security",
-      "owasp",
-      "penetration-testing",
-      "pentesting",
-      "pentesting-tools",
-      "red-teaming",
-      "sarif",
-      "security",
-      "security-audit",
-      "security-automation",
-      "security-testing",
-      "security-tools"
-    ],
-    "raw_license": "AGPL-3.0"
-  },
-  {
     "id": "github_trending_soxoj_maigret",
     "name": "soxoj/maigret",
     "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
     "url": "https://github.com/soxoj/maigret",
-    "stars": 43337,
-    "growth": 683,
+    "stars": 44086,
+    "growth": 832,
     "score": 1.0,
     "categories": [
       "PlayStation Homebrew & Linux"
@@ -172,30 +79,177 @@
     "raw_license": "MIT"
   },
   {
-    "id": "github_trending_google_osv-scanner",
-    "name": "google/osv-scanner",
-    "description": "Vulnerability scanner written in Go which uses the data provided byhttps://osv.dev",
-    "url": "https://github.com/google/osv-scanner",
-    "stars": 12415,
-    "growth": 358,
+    "id": "github_trending_NVIDIA_SkillEvaluator",
+    "name": "NVIDIA/SkillEvaluator",
+    "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+    "url": "https://github.com/NVIDIA/SkillEvaluator",
+    "stars": 6187,
+    "growth": 783,
     "score": 1.0,
     "categories": [
       "Cybersecurity & Hacking"
     ],
     "source": "github_trending",
-    "language": "Go",
+    "language": "Python",
     "tags": [
-      "vulnerability"
+      "nlp:cybersecurity-hacking"
     ],
     "raw_topics": [
-      "osv",
-      "osv-scanner",
-      "osv-schema",
-      "scanner",
-      "security-audit",
-      "security-tools",
-      "vulnerability-scanner"
+      "agent-evaluation",
+      "agent-plugins",
+      "agent-security",
+      "agent-skills",
+      "agentic-ai",
+      "ai-agents",
+      "benchmark",
+      "ci-templates",
+      "claude-code",
+      "codex",
+      "evaluation",
+      "github-actions",
+      "harbor-framework",
+      "harness",
+      "plugin",
+      "plugin-evaluation",
+      "security-scanner",
+      "skill-evaluation",
+      "skill-evaluator",
+      "skills"
     ],
+    "raw_license": "Apache-2.0"
+  },
+  {
+    "id": "github_trending_firecrawl_firecrawl",
+    "name": "firecrawl/firecrawl",
+    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "stars": 228846,
+    "growth": 1120,
+    "score": 1.0,
+    "categories": [
+      "Web Development"
+    ],
+    "source": "github_trending",
+    "language": "TypeScript",
+    "tags": [
+      "nlp:web-development"
+    ],
+    "raw_topics": [
+      "ai",
+      "ai-agents",
+      "ai-crawler",
+      "ai-scraping",
+      "ai-search",
+      "crawler",
+      "data-extraction",
+      "html-to-markdown",
+      "llm",
+      "markdown",
+      "scraper",
+      "scraping",
+      "web-crawler",
+      "web-data",
+      "web-data-extraction",
+      "web-scraper",
+      "web-scraping",
+      "web-search",
+      "webscraping"
+    ],
+    "raw_license": "AGPL-3.0"
+  },
+  {
+    "id": "github_trending_mattpocock_skills",
+    "name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "url": "https://github.com/mattpocock/skills",
+    "stars": 365535,
+    "growth": 1518,
+    "score": 1.0,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "Shell",
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_shinyobjectz_raea",
+    "name": "shinyobjectz/raea",
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+    "url": "https://github.com/shinyobjectz/raea",
+    "stars": 10514,
+    "growth": 1014,
+    "score": 1.0,
+    "categories": [
+      "PlayStation Homebrew & Linux"
+    ],
+    "source": "github_trending",
+    "language": "TypeScript",
+    "tags": [
+      "nlp:playstation-homebrew-linux"
+    ],
+    "raw_topics": [
+      "3d",
+      "agent-skills",
+      "ai-agents",
+      "ai-video",
+      "bevy",
+      "claude-code",
+      "game-engine",
+      "gpu",
+      "linux",
+      "macos",
+      "motion-design",
+      "motion-graphics",
+      "react",
+      "rust",
+      "typescript",
+      "video-editing",
+      "video-rendering",
+      "wgpu",
+      "windows"
+    ],
+    "raw_license": "NOASSERTION"
+  },
+  {
+    "id": "github_trending_AlexsJones_llmfit",
+    "name": "AlexsJones/llmfit",
+    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "url": "https://github.com/AlexsJones/llmfit",
+    "stars": 42641,
+    "growth": 385,
+    "score": 1.0,
+    "categories": [
+      "PlayStation Homebrew & Linux"
+    ],
+    "source": "github_trending",
+    "language": "Rust",
+    "tags": [
+      "nlp:playstation-homebrew-linux"
+    ],
+    "raw_topics": [
+      "gguf",
+      "llm",
+      "localai",
+      "mlx",
+      "skill",
+      "unsloth"
+    ],
+    "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_storytold_craft-anything",
+    "name": "storytold/craft-anything",
+    "description": "Craft Anything: understand how any software works, and craft your own.",
+    "url": "https://github.com/storytold/craft-anything",
+    "stars": 58834,
+    "growth": 848,
+    "score": 1.0,
+    "categories": [
+      "Otros"
+    ],
+    "source": "github_trending",
+    "language": "Rust",
     "raw_license": "Apache-2.0"
   },
   {
@@ -203,8 +257,8 @@
     "name": "unslothai/unsloth",
     "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
     "url": "https://github.com/unslothai/unsloth",
-    "stars": 86370,
-    "growth": 336,
+    "stars": 86776,
+    "growth": 454,
     "score": 1.0,
     "categories": [
       "AI & Data Science"
@@ -239,49 +293,13 @@
     "raw_license": "Apache-2.0"
   },
   {
-    "id": "github_trending_DavidHDev_react-bits",
-    "name": "DavidHDev/react-bits",
-    "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
-    "url": "https://github.com/DavidHDev/react-bits",
-    "stars": 56189,
-    "growth": 374,
-    "score": 1.0,
-    "categories": [
-      "Web Development"
-    ],
-    "source": "github_trending",
-    "language": "JavaScript",
-    "tags": [
-      "nlp:web-development"
-    ],
-    "raw_topics": [
-      "3d",
-      "animations",
-      "component-library",
-      "components",
-      "components-library",
-      "components-react",
-      "css-animations",
-      "javascript",
-      "react",
-      "react-components",
-      "reactjs",
-      "tailwind",
-      "tailwindcss",
-      "ui-components",
-      "ui-library",
-      "web"
-    ],
-    "raw_license": "NOASSERTION"
-  },
-  {
     "id": "github_trending_LadybirdBrowser_ladybird",
     "name": "LadybirdBrowser/ladybird",
     "description": "Truly independent web browser",
     "url": "https://github.com/LadybirdBrowser/ladybird",
-    "stars": 73422,
-    "growth": 303,
-    "score": 0.9518,
+    "stars": 73774,
+    "growth": 399,
+    "score": 0.9999,
     "categories": [
       "Web Development"
     ],
@@ -301,9 +319,9 @@
     "name": "hatchet-dev/hatchet",
     "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
     "url": "https://github.com/hatchet-dev/hatchet",
-    "stars": 8928,
-    "growth": 313,
-    "score": 0.9491,
+    "stars": 9293,
+    "growth": 403,
+    "score": 0.9748,
     "categories": [
       "AI & Data Science"
     ],
@@ -330,100 +348,53 @@
     "raw_license": "MIT"
   },
   {
-    "id": "github_trending_OpenBMB_MiniCPM-o",
-    "name": "OpenBMB/MiniCPM-o",
-    "description": "See, listen, and speak while thinking and acting.",
-    "url": "https://github.com/OpenBMB/MiniCPM-o",
-    "stars": 28218,
-    "growth": 365,
-    "score": 0.9335,
+    "id": "github_trending_anefzaoui_misterdownloadmanager",
+    "name": "anefzaoui/misterdownloadmanager",
+    "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+    "url": "https://github.com/anefzaoui/misterdownloadmanager",
+    "stars": 29229,
+    "growth": 383,
+    "score": 0.9625,
     "categories": [
-      "Otros"
+      "PlayStation Homebrew & Linux"
     ],
     "source": "github_trending",
-    "language": "Python",
-    "raw_topics": [
-      "minicpm",
-      "minicpm-o",
-      "minicpm-v",
-      "multi-modal"
-    ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_NVIDIA_SkillEvaluator",
-    "name": "NVIDIA/SkillEvaluator",
-    "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
-    "url": "https://github.com/NVIDIA/SkillEvaluator",
-    "stars": 5465,
-    "growth": 153,
-    "score": 0.8786,
-    "categories": [
-      "Cybersecurity & Hacking"
-    ],
-    "source": "github_trending",
-    "language": "Python",
+    "language": "Rust",
     "tags": [
-      "nlp:cybersecurity-hacking"
+      "nlp:playstation-homebrew-linux"
     ],
     "raw_topics": [
-      "agent-evaluation",
-      "agent-plugins",
-      "agent-security",
-      "agent-skills",
-      "agentic-ai",
-      "ai-agents",
-      "benchmark",
-      "ci-templates",
-      "claude-code",
-      "codex",
-      "evaluation",
-      "github-actions",
-      "harbor-framework",
-      "harness",
-      "plugin",
-      "plugin-evaluation",
-      "security-scanner",
-      "skill-evaluation",
-      "skill-evaluator",
-      "skills"
+      "bittorrent-client",
+      "debrid",
+      "download-accelerator",
+      "download-manager",
+      "downloadmanager",
+      "egui",
+      "file-downloader",
+      "gallery-dl",
+      "idm",
+      "idm-alternative",
+      "internet-download-manager",
+      "m3u8-downloader",
+      "magnet",
+      "playlist-downloader",
+      "real-debrid",
+      "rust",
+      "torrent-client",
+      "video-downloader",
+      "youtube-downloader",
+      "yt-dlp"
     ],
-    "raw_license": "Apache-2.0"
-  },
-  {
-    "id": "github_trending_huggingface_speech-to-speech",
-    "name": "huggingface/speech-to-speech",
-    "description": "Build voice agents with open-source models",
-    "url": "https://github.com/huggingface/speech-to-speech",
-    "stars": 14473,
-    "growth": 258,
-    "score": 0.8603,
-    "categories": [
-      "Otros"
-    ],
-    "source": "github_trending",
-    "language": "Python",
-    "raw_topics": [
-      "ai",
-      "assistant",
-      "language-model",
-      "machine-learning",
-      "python",
-      "speech",
-      "speech-synthesis",
-      "speech-to-text",
-      "speech-translation"
-    ],
-    "raw_license": "Apache-2.0"
+    "raw_license": "GPL-3.0"
   },
   {
     "id": "github_trending_t8y2_motty",
     "name": "t8y2/motty",
     "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
     "url": "https://github.com/t8y2/motty",
-    "stars": 6607,
-    "growth": 271,
-    "score": 0.8086,
+    "stars": 7220,
+    "growth": 644,
+    "score": 0.9267,
     "categories": [
       "Mobile Development"
     ],
@@ -453,29 +424,48 @@
     "raw_license": "Apache-2.0"
   },
   {
-    "id": "github_trending_AlexsJones_llmfit",
-    "name": "AlexsJones/llmfit",
-    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-    "url": "https://github.com/AlexsJones/llmfit",
-    "stars": 42292,
-    "growth": 37,
-    "score": 0.8086,
+    "id": "github_trending_stanfordnlp_dspy",
+    "name": "stanfordnlp/dspy",
+    "description": "DSPy: The framework for programming—not prompting—language models",
+    "url": "https://github.com/stanfordnlp/dspy",
+    "stars": 40216,
+    "growth": 50,
+    "score": 0.8951,
     "categories": [
-      "PlayStation Homebrew & Linux"
+      "AI & Data Science"
     ],
     "source": "github_trending",
-    "language": "Rust",
+    "language": "Python",
     "tags": [
-      "nlp:playstation-homebrew-linux"
-    ],
-    "raw_topics": [
-      "gguf",
-      "llm",
-      "localai",
-      "mlx",
-      "skill",
-      "unsloth"
+      "nlp:ai-data-science"
     ],
     "raw_license": "MIT"
+  },
+  {
+    "id": "github_trending_monicahq_monica",
+    "name": "monicahq/monica",
+    "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+    "url": "https://github.com/monicahq/monica",
+    "stars": 26603,
+    "growth": 149,
+    "score": 0.8249,
+    "categories": [
+      "Python & Backend"
+    ],
+    "source": "github_trending",
+    "language": "PHP",
+    "tags": [
+      "nlp:python-backend"
+    ],
+    "raw_topics": [
+      "crm",
+      "family",
+      "friends",
+      "laravel",
+      "php",
+      "prm",
+      "social"
+    ],
+    "raw_license": "AGPL-3.0"
   }
 ]
