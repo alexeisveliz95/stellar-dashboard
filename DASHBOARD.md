@@ -1,8 +1,8 @@
 # 🚀 Stellar Content Engine — Dashboard
 
 > [!tip] **Estado del Sistema**
-> 🕒 Última actualización: `2027-01-01 14:46`
-> 📦 **49** proyectos curados en **9** categorías
+> 🕒 Última actualización: `2027-01-02 11:50`
+> 📦 **23** proyectos curados en **9** categorías
 
 ---
 
@@ -12,16 +12,16 @@
 
 | # | Repositorio | ⭐ Stars | 📈 Growth | 🌐 Lang |
 | :---: | :--- | ---: | ---: | :--- |
-| 1 | [**nv-uefi-unlocker**](https://github.com/physicsdolphin/nv-uefi-unlocker) | 8.6k | +1.6k | Rust |
-| 2 | [**skills**](https://github.com/mattpocock/skills) | 364.2k | +1.1k | Shell |
-| 3 | [**firecrawl**](https://github.com/firecrawl/firecrawl) | 227.8k | +912 | TypeScript |
-| 4 | [**maigret**](https://github.com/soxoj/maigret) | 43.3k | +683 | Python |
-| 5 | [**shannon**](https://github.com/KeygraphHQ/shannon) | 56.2k | +450 | TypeScript |
-| 6 | [**react-bits**](https://github.com/DavidHDev/react-bits) | 56.2k | +374 | JavaScript |
-| 7 | [**MiniCPM-o**](https://github.com/OpenBMB/MiniCPM-o) | 28.2k | +365 | Python |
-| 8 | [**osv-scanner**](https://github.com/google/osv-scanner) | 12.4k | +358 | Go |
-| 9 | [**unsloth**](https://github.com/unslothai/unsloth) | 86.4k | +336 | Python |
-| 10 | [**hatchet**](https://github.com/hatchet-dev/hatchet) | 8.9k | +313 | Go |
+| 1 | [**nv-uefi-unlocker**](https://github.com/physicsdolphin/nv-uefi-unlocker) | 10.4k | +2.0k | Rust |
+| 2 | [**skills**](https://github.com/mattpocock/skills) | 365.5k | +1.5k | Shell |
+| 3 | [**firecrawl**](https://github.com/firecrawl/firecrawl) | 228.8k | +1.1k | TypeScript |
+| 4 | [**raea**](https://github.com/shinyobjectz/raea) | 10.5k | +1.0k | TypeScript |
+| 5 | [**craft-anything**](https://github.com/storytold/craft-anything) | 58.8k | +848 | Rust |
+| 6 | [**maigret**](https://github.com/soxoj/maigret) | 44.1k | +832 | Python |
+| 7 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | 6.2k | +783 | Python |
+| 8 | [**motty**](https://github.com/t8y2/motty) | 7.2k | +644 | Go |
+| 9 | [**unsloth**](https://github.com/unslothai/unsloth) | 86.8k | +454 | Python |
+| 10 | [**hatchet**](https://github.com/hatchet-dev/hatchet) | 9.3k | +403 | Go |
 
 ---
 
@@ -31,16 +31,16 @@
 
 | # | Repositorio | Score | ⭐ Stars | 🏷️ Category |
 | :---: | :--- | ---: | ---: | :--- |
-| 🥇 | [**nv-uefi-unlocker**](https://github.com/physicsdolphin/nv-uefi-unlocker) | **1.00** | 8.6k | PlayStation Homebrew & Linux |
-| 🥈 | [**skills**](https://github.com/mattpocock/skills) | **1.00** | 364.2k | Otros |
-| 🥉 | [**firecrawl**](https://github.com/firecrawl/firecrawl) | **1.00** | 227.8k | Web Development |
-| 4 | [**shannon**](https://github.com/KeygraphHQ/shannon) | **1.00** | 56.2k | Web Development |
-| 5 | [**maigret**](https://github.com/soxoj/maigret) | **1.00** | 43.3k | PlayStation Homebrew & Linux |
-| 6 | [**osv-scanner**](https://github.com/google/osv-scanner) | **1.00** | 12.4k | Cybersecurity & Hacking |
-| 7 | [**unsloth**](https://github.com/unslothai/unsloth) | **1.00** | 86.4k | AI & Data Science |
-| 8 | [**react-bits**](https://github.com/DavidHDev/react-bits) | **1.00** | 56.2k | Web Development |
-| 9 | [**ladybird**](https://github.com/LadybirdBrowser/ladybird) | **0.95** | 73.4k | Web Development |
-| 10 | [**hatchet**](https://github.com/hatchet-dev/hatchet) | **0.95** | 8.9k | AI & Data Science |
+| 🥇 | [**nv-uefi-unlocker**](https://github.com/physicsdolphin/nv-uefi-unlocker) | **1.00** | 10.4k | PlayStation Homebrew & Linux |
+| 🥈 | [**maigret**](https://github.com/soxoj/maigret) | **1.00** | 44.1k | PlayStation Homebrew & Linux |
+| 🥉 | [**SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | **1.00** | 6.2k | Cybersecurity & Hacking |
+| 4 | [**firecrawl**](https://github.com/firecrawl/firecrawl) | **1.00** | 228.8k | Web Development |
+| 5 | [**skills**](https://github.com/mattpocock/skills) | **1.00** | 365.5k | Otros |
+| 6 | [**raea**](https://github.com/shinyobjectz/raea) | **1.00** | 10.5k | PlayStation Homebrew & Linux |
+| 7 | [**llmfit**](https://github.com/AlexsJones/llmfit) | **1.00** | 42.6k | PlayStation Homebrew & Linux |
+| 8 | [**craft-anything**](https://github.com/storytold/craft-anything) | **1.00** | 58.8k | Otros |
+| 9 | [**unsloth**](https://github.com/unslothai/unsloth) | **1.00** | 86.8k | AI & Data Science |
+| 10 | [**ladybird**](https://github.com/LadybirdBrowser/ladybird) | **1.00** | 73.8k | Web Development |
 
 ---
 
@@ -87,14 +87,14 @@
 
 | Categoría | Proyectos | Mejor Score |
 | :--- | ---: | ---: |
-| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 21 | **0.78** |
+| [**AI & Data Science**](Categorias/AI_&_Data_Science.md) | 3 | **1.00** |
 | [**Automation & DevOps**](Categorias/Automation_&_DevOps.md) | 4 | **0.73** |
-| [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 5 | **0.75** |
-| [**Mobile Development**](Categorias/Mobile_Development.md) | 5 | **0.50** |
-| [**Otros**](Categorias/Otros.md) | 6 | **0.83** |
-| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 2 | **0.34** |
-| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.40** |
-| [**Web Development**](Categorias/Web_Development.md) | 1 | **0.80** |
+| [**Cybersecurity & Hacking**](Categorias/Cybersecurity_&_Hacking.md) | 1 | **1.00** |
+| [**Mobile Development**](Categorias/Mobile_Development.md) | 1 | **0.93** |
+| [**Otros**](Categorias/Otros.md) | 2 | **1.00** |
+| [**PlayStation Homebrew & Linux**](Categorias/PlayStation_Homebrew_&_Linux.md) | 5 | **1.00** |
+| [**Python & Backend**](Categorias/Python_&_Backend.md) | 1 | **0.82** |
+| [**Web Development**](Categorias/Web_Development.md) | 2 | **1.00** |
 | [**Web3 & Blockchain**](Categorias/Web3_&_Blockchain.md) | 4 | **0.50** |
 
 ---

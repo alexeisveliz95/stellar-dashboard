@@ -536,3 +536,6 @@
 | 2027-01-01 | **1** | [nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | +1568 | 8.6k | `1.00` |
 | 2027-01-01 | **2** | [skills](https://github.com/mattpocock/skills) | +1052 | 364.2k | `1.00` |
 | 2027-01-01 | **3** | [firecrawl](https://github.com/firecrawl/firecrawl) | +912 | 227.8k | `1.00` |
+| 2027-01-02 | **1** | [nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | +1978 | 10.4k | `1.00` |
+| 2027-01-02 | **2** | [skills](https://github.com/mattpocock/skills) | +1518 | 365.5k | `1.00` |
+| 2027-01-02 | **3** | [firecrawl](https://github.com/firecrawl/firecrawl) | +1120 | 228.8k | `1.00` |
